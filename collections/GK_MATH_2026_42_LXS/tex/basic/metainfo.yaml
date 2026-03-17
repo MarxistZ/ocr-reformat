@@ -1,0 +1,44 @@
+id: basic
+collection_id: GK_MATH_2026_42_LXS
+title: 2026 高考数学必刷卷（初级）
+entry: main.tex
+papers:
+  - id: paper1
+    title: "卷 5：山西省大同市 2025 年高三第一次学情调研测试"
+    file: paper1.tex
+  - id: paper2
+    title: "卷 6：陕西省宝鸡市 2025 年高考模拟检测（一）"
+    file: paper2.tex
+  - id: paper3
+    title: "卷 7：昆明市 2025 年高三“三诊一模”摸底诊断测试"
+    file: paper3.tex
+  - id: paper4
+    title: "卷 8：广东省广州市 2025 年普通高中毕业班综合测试（一）"
+    file: paper4.tex
+  - id: paper5
+    title: "卷 9：吉林省长春市 2025 年高三质量监测（一）"
+    file: paper5.tex
+  - id: paper6
+    title: "卷 10：安徽省合肥市 2025 年高三第一次教学质量检测"
+    file: paper6.tex
+  - id: paper7
+    title: "卷 11：浙江省杭州市 2025 年高三年级教学质量检测"
+    file: paper7.tex
+  - id: paper8
+    title: "卷 12：广西南宁市 2025 年高中毕业班第一次适应性测试"
+    file: paper8.tex
+  - id: paper9
+    title: "卷 13：贵州省贵阳市 2025 年高三年级适应性考试（一）"
+    file: paper9.tex
+  - id: paper10
+    title: "卷 14：东北三省三校 2025 年高三第一次联合模拟考试"
+    file: paper10.tex
+  - id: paper11
+    title: "卷 15：十一校 2025 年高三第一次联考"
+    file: paper11.tex
+  - id: paper12
+    title: "卷 16：河南、四川、陕西等八省（区）2025 年高考综合改革适应性演练"
+    file: paper12.tex
+question_index: questions.jsonl
+risks_file: RISKS.md
+output_pdf: ../../dist/basic.pdf

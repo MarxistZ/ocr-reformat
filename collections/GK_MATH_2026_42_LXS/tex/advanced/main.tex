@@ -1,0 +1,104 @@
+\documentclass{exam-zh}
+\usepackage{amsmath,esint,stmaryrd}
+\usepackage{array,booktabs,multirow,tabularx}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{wasysym}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{lastpage}
+
+\examsetup{
+  paren/show-paren = true,
+  fillin/show-answer = false,
+  solution/show-solution = hide,
+}
+
+\graphicspath{{../../sources/assets/images/}}
+
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.2pt] (char) {\small #1};}}
+\newcommand{\ding}[1]{\ifnum#1=51 √\else\ifnum#1=56 ×\else ?\fi\fi}
+\newcommand{\PaperTitle}[2]{%
+  \begin{center}
+    {\zihao{3}\bfseries \parbox{0.9\textwidth}{\centering #1}\par}
+    \if\relax\detokenize{#2}\relax\else
+      \vspace{0.5em}{\zihao{-4}#2\par}
+    \fi
+  \end{center}
+  \vspace{1em}
+}
+
+\newcommand{\CurrentPaperFooterTitle}{目录}
+\newcommand{\SetPaperFooterTitle}[1]{\gdef\CurrentPaperFooterTitle{#1}}
+\newcommand{\ObjectiveScratchSpace}{\par\vspace{10\baselineskip}}
+\newcommand{\ProblemPageBreak}{\par\vspace*{\fill}\clearpage}
+\newcommand{\PaperDirectoryItem}[2]{\item \hyperlink{#1}{#2}}
+\newcommand{\ApplyPaperFooterStyle}{%
+  \fancypagestyle{plain}{%
+    \fancyhf{}
+    \fancyfoot[L]{\small 2026 高考数学必刷卷（高级）}
+    \fancyfoot[C]{\small \CurrentPaperFooterTitle}
+    \fancyfoot[R]{\small 第 \thepage\ 页（共 \pageref{LastPage}\ 页）}
+    \renewcommand{\headrulewidth}{0pt}
+    \renewcommand{\footrulewidth}{0.4pt}
+  }%
+  \pagestyle{plain}%
+}
+
+\begin{document}
+\ApplyPaperFooterStyle
+
+\begin{center}
+  {\Huge\bfseries 2026 高考数学必刷卷（高级）\par}
+  \vspace{0.8em}
+  {\large 原卷 29--38\par}
+\end{center}
+
+\SetPaperFooterTitle{目录}
+\section*{目录}
+\begin{itemize}
+  \PaperDirectoryItem{paper:advanced:1}{卷 29：安徽省江南十校 2025 年新高三第一次综合素质检测}
+  \PaperDirectoryItem{paper:advanced:2}{卷 30：重庆市九龙坡区高 2025 年学业质量调研抽测（第一次）}
+  \PaperDirectoryItem{paper:advanced:3}{卷 31：广东省佛山市 2025 年普通高中教学质量检测（一）}
+  \PaperDirectoryItem{paper:advanced:4}{卷 32：江苏省南京市、盐城市 2025 年高三年级第二次模拟考试}
+  \PaperDirectoryItem{paper:advanced:5}{卷 33：四川省九市 2025 年高三第一次诊断性考试}
+  \PaperDirectoryItem{paper:advanced:6}{卷 34：河北省石家庄市 2025 年普通高中毕业年级教学质量检测（一）}
+  \PaperDirectoryItem{paper:advanced:7}{卷 35：山东省济南市 2025 年高三模拟考试}
+  \PaperDirectoryItem{paper:advanced:8}{卷 36：四川省成都市 2025 年高中毕业班第二次诊断性检测}
+  \PaperDirectoryItem{paper:advanced:9}{卷 37：广东省深圳市 2025 年高三年级第一次调研考试}
+  \PaperDirectoryItem{paper:advanced:10}{卷 38：东北三省四城市联考暨沈阳市 2025 年高三质量监测（二）}
+\end{itemize}
+
+\clearpage
+\SetPaperFooterTitle{卷 29：安徽省江南十校 2025 年新高三第一次综合素质检测}
+\input{paper1.tex}
+\clearpage
+\SetPaperFooterTitle{卷 30：重庆市九龙坡区高 2025 年学业质量调研抽测（第一次）}
+\input{paper2.tex}
+\clearpage
+\SetPaperFooterTitle{卷 31：广东省佛山市 2025 年普通高中教学质量检测（一）}
+\input{paper3.tex}
+\clearpage
+\SetPaperFooterTitle{卷 32：江苏省南京市、盐城市 2025 年高三年级第二次模拟考试}
+\input{paper4.tex}
+\clearpage
+\SetPaperFooterTitle{卷 33：四川省九市 2025 年高三第一次诊断性考试}
+\input{paper5.tex}
+\clearpage
+\SetPaperFooterTitle{卷 34：河北省石家庄市 2025 年普通高中毕业年级教学质量检测（一）}
+\input{paper6.tex}
+\clearpage
+\SetPaperFooterTitle{卷 35：山东省济南市 2025 年高三模拟考试}
+\input{paper7.tex}
+\clearpage
+\SetPaperFooterTitle{卷 36：四川省成都市 2025 年高中毕业班第二次诊断性检测}
+\input{paper8.tex}
+\clearpage
+\SetPaperFooterTitle{卷 37：广东省深圳市 2025 年高三年级第一次调研考试}
+\input{paper9.tex}
+\clearpage
+\SetPaperFooterTitle{卷 38：东北三省四城市联考暨沈阳市 2025 年高三质量监测（二）}
+\input{paper10.tex}
+
+\end{document}

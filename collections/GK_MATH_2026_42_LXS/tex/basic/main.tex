@@ -1,0 +1,112 @@
+\documentclass{exam-zh}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{geometry}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage[export]{adjustbox}
+\usepackage{makecell}
+
+\geometry{a4paper, margin=2.2cm}
+\setmonofont{DejaVu Sans Mono}
+
+\examsetup{
+  paren/show-paren = true,
+  paren/show-answer = false,
+  fillin/show-answer = false,
+  solution/show-solution = hide,
+}
+
+\makeatletter
+\newcommand{\ObjectiveScratchSpace}{\par\vspace{10\baselineskip}}
+\newcommand{\ProblemPageBreak}{\par\vspace*{\fill}\clearpage}
+\newcommand{\CurrentPaperFooterTitle}{}
+\newcommand{\SetPaperFooterTitle}[1]{\gdef\CurrentPaperFooterTitle{#1}}
+\newcommand{\ApplyPaperFooterStyle}{%
+  \fancypagestyle{plain}{%
+    \fancyhf{}
+    \fancyfoot[C]{\small \CurrentPaperFooterTitle\ 第 \thepage\ 页（共 \pageref{LastPage}\ 页）}
+    \renewcommand{\headrulewidth}{0pt}
+    \renewcommand{\footrulewidth}{0.4pt}
+  }%
+  \pagestyle{plain}%
+}
+\newcommand{\PaperTitle}[2]{%
+  \clearpage
+  \begin{center}
+    {\zihao{3}\bfseries \parbox{0.9\textwidth}{\centering #1}\par}
+    \vspace{0.5em}
+    {\zihao{-4}#2\par}
+  \end{center}
+  \vspace{1em}
+}
+\newcommand{\PaperDirectoryItem}[2]{\item \hyperlink{#1}{#2}}
+\newcommand{\circled}[1]{(#1)}
+\makeatother
+
+\title{2026 高考数学必刷卷（初级）}
+\subject{数学}
+
+\begin{document}
+\ApplyPaperFooterStyle
+\maketitle
+
+\SetPaperFooterTitle{目录}
+\section*{试卷目录}
+\begin{itemize}
+  \PaperDirectoryItem{paper:basic:1}{卷 5：山西省大同市 2025 年高三第一次学情调研测试}
+  \PaperDirectoryItem{paper:basic:2}{卷 6：陕西省宝鸡市 2025 年高考模拟检测（一）}
+  \PaperDirectoryItem{paper:basic:3}{卷 7：昆明市 2025 年高三“三诊一模”摸底诊断测试}
+  \PaperDirectoryItem{paper:basic:4}{卷 8：广东省广州市 2025 年普通高中毕业班综合测试（一）}
+  \PaperDirectoryItem{paper:basic:5}{卷 9：吉林省长春市 2025 年高三质量监测（一）}
+  \PaperDirectoryItem{paper:basic:6}{卷 10：安徽省合肥市 2025 年高三第一次教学质量检测}
+  \PaperDirectoryItem{paper:basic:7}{卷 11：浙江省杭州市 2025 年高三年级教学质量检测}
+  \PaperDirectoryItem{paper:basic:8}{卷 12：广西南宁市 2025 年高中毕业班第一次适应性测试}
+  \PaperDirectoryItem{paper:basic:9}{卷 13：贵州省贵阳市 2025 年高三年级适应性考试（一）}
+  \PaperDirectoryItem{paper:basic:10}{卷 14：东北三省三校 2025 年高三第一次联合模拟考试}
+  \PaperDirectoryItem{paper:basic:11}{卷 15：十一校 2025 年高三第一次联考}
+  \PaperDirectoryItem{paper:basic:12}{卷 16：河南、四川、陕西等八省（区）2025 年高考综合改革适应性演练}
+\end{itemize}
+\clearpage
+
+\SetPaperFooterTitle{卷 5：山西省大同市 2025 年高三第一次学情调研测试}
+\input{paper1.tex}
+
+\SetPaperFooterTitle{卷 6：陕西省宝鸡市 2025 年高考模拟检测（一）}
+\input{paper2.tex}
+
+\SetPaperFooterTitle{卷 7：昆明市 2025 年高三“三诊一模”摸底诊断测试}
+\input{paper3.tex}
+
+\SetPaperFooterTitle{卷 8：广东省广州市 2025 年普通高中毕业班综合测试（一）}
+\input{paper4.tex}
+
+\SetPaperFooterTitle{卷 9：吉林省长春市 2025 年高三质量监测（一）}
+\input{paper5.tex}
+
+\SetPaperFooterTitle{卷 10：安徽省合肥市 2025 年高三第一次教学质量检测}
+\input{paper6.tex}
+
+\SetPaperFooterTitle{卷 11：浙江省杭州市 2025 年高三年级教学质量检测}
+\input{paper7.tex}
+
+\SetPaperFooterTitle{卷 12：广西南宁市 2025 年高中毕业班第一次适应性测试}
+\input{paper8.tex}
+
+\SetPaperFooterTitle{卷 13：贵州省贵阳市 2025 年高三年级适应性考试（一）}
+\input{paper9.tex}
+
+\SetPaperFooterTitle{卷 14：东北三省三校 2025 年高三第一次联合模拟考试}
+\input{paper10.tex}
+
+\SetPaperFooterTitle{卷 15：十一校 2025 年高三第一次联考}
+\input{paper11.tex}
+
+\SetPaperFooterTitle{卷 16：河南、四川、陕西等八省（区）2025 年高考综合改革适应性演练}
+\input{paper12.tex}
+
+\end{document}

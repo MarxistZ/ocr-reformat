@@ -1,0 +1,38 @@
+id: advanced
+collection_id: GK_MATH_2026_42_LXS
+title: 2026 高考数学必刷卷（高级）
+entry: main.tex
+papers:
+  - id: paper1
+    title: "卷 29：安徽省江南十校 2025 年新高三第一次综合素质检测"
+    file: paper1.tex
+  - id: paper2
+    title: "卷 30：重庆市九龙坡区高 2025 年学业质量调研抽测（第一次）"
+    file: paper2.tex
+  - id: paper3
+    title: "卷 31：广东省佛山市 2025 年普通高中教学质量检测（一）"
+    file: paper3.tex
+  - id: paper4
+    title: "卷 32：江苏省南京市、盐城市 2025 年高三年级第二次模拟考试"
+    file: paper4.tex
+  - id: paper5
+    title: "卷 33：四川省九市 2025 年高三第一次诊断性考试"
+    file: paper5.tex
+  - id: paper6
+    title: "卷 34：河北省石家庄市 2025 年普通高中毕业年级教学质量检测（一）"
+    file: paper6.tex
+  - id: paper7
+    title: "卷 35：山东省济南市 2025 年高三模拟考试"
+    file: paper7.tex
+  - id: paper8
+    title: "卷 36：四川省成都市 2025 年高中毕业班第二次诊断性检测"
+    file: paper8.tex
+  - id: paper9
+    title: "卷 37：广东省深圳市 2025 年高三年级第一次调研考试"
+    file: paper9.tex
+  - id: paper10
+    title: "卷 38：东北三省四城市联考暨沈阳市 2025 年高三质量监测（二）"
+    file: paper10.tex
+question_index: questions.jsonl
+risks_file: RISKS.md
+output_pdf: ../../dist/advanced.pdf

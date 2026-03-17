@@ -1,0 +1,103 @@
+\documentclass{exam-zh}
+
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage[export]{adjustbox}
+\usepackage{tikz}
+\usepackage{makecell}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{lastpage}
+
+\examsetup{
+  font = none,
+  math-font = none,
+  paren/show-paren = true,
+  fillin/show-answer = false,
+  solution/show-solution = hide,
+}
+
+\graphicspath{{../../sources/assets/images/}}
+\setlength{\headheight}{14pt}
+
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.2pt] (char) {\small #1};}}
+\newcommand{\ObjectiveScratchSpace}{\par\vspace{10\baselineskip}}
+\newcommand{\ProblemPageBreak}{\par\vspace*{\fill}\clearpage}
+\newcommand{\CurrentPaperFooterTitle}{}
+\newcommand{\SetPaperFooterTitle}[1]{\gdef\CurrentPaperFooterTitle{#1}}
+\newcommand{\ApplyPaperFooterStyle}{%
+  \fancypagestyle{plain}{%
+    \fancyhf{}
+    \fancyfoot[C]{\small \CurrentPaperFooterTitle\ 第 \thepage\ 页（共 \pageref{LastPage}\ 页）}
+    \renewcommand{\headrulewidth}{0pt}
+    \renewcommand{\footrulewidth}{0.4pt}
+  }%
+  \pagestyle{plain}%
+}
+
+\newcommand{\PaperTitle}[2]{%
+  \clearpage
+  \begin{center}
+    {\Large\bfseries #1\par}
+    \vspace{0.5em}
+    {\normalsize #2\par}
+  \end{center}
+  \vspace{0.75em}
+}
+
+\newcommand{\PaperDirectoryItem}[2]{\item \hyperlink{#1}{#2}}
+
+\begin{document}
+\ApplyPaperFooterStyle
+
+\begin{center}
+  {\Huge\bfseries 2026 高考数学必刷卷（中级）\par}
+  \vspace{0.5em}
+  {\large GK\_MATH\_2026\_42\_LXS / intermediate\par}
+\end{center}
+
+\SetPaperFooterTitle{目录}
+\section*{试卷目录}
+\begin{itemize}
+  \PaperDirectoryItem{paper:intermediate:1}{卷 17：四川省绵阳市 2025 年高中第二次诊断性考试}
+  \PaperDirectoryItem{paper:intermediate:2}{卷 18：叶肃省兰州市 2025 年高三诊断考试}
+  \PaperDirectoryItem{paper:intermediate:3}{卷 19：山东省青岛市 2025 年高三年级调研检测}
+  \PaperDirectoryItem{paper:intermediate:4}{卷 20：河南省郑州市 2025 年高中毕业年级第一次质量预测}
+  \PaperDirectoryItem{paper:intermediate:5}{卷 21：辽宁省大连市 2025 年高三双基测试}
+  \PaperDirectoryItem{paper:intermediate:6}{卷 22：湖南省岳阳市一中湘潭市一中常德市一中九校联盟 2025 年高三第一次联考}
+  \PaperDirectoryItem{paper:intermediate:7}{卷 23：湖北省八市 2025 年高三联考}
+  \PaperDirectoryItem{paper:intermediate:8}{卷 24：陕西省 2025 年高考适应性检测(二)}
+  \PaperDirectoryItem{paper:intermediate:9}{卷 25：题方案有南京市、盐城市 2025 年高三年级第一次模拟考试}
+  \PaperDirectoryItem{paper:intermediate:10}{卷 26：江西省南昌市 2025 年高三模拟测试}
+  \PaperDirectoryItem{paper:intermediate:11}{卷 27：山西省 2025 年高考考前适应性测试}
+  \PaperDirectoryItem{paper:intermediate:12}{卷 28：湖北省武汉市 2025 年高中毕业生调研考试}
+\end{itemize}
+
+\clearpage
+
+\SetPaperFooterTitle{卷 17：四川省绵阳市 2025 年高中第二次诊断性考试}
+\input{paper1.tex}
+\SetPaperFooterTitle{卷 18：叶肃省兰州市 2025 年高三诊断考试}
+\input{paper2.tex}
+\SetPaperFooterTitle{卷 19：山东省青岛市 2025 年高三年级调研检测}
+\input{paper3.tex}
+\SetPaperFooterTitle{卷 20：河南省郑州市 2025 年高中毕业年级第一次质量预测}
+\input{paper4.tex}
+\SetPaperFooterTitle{卷 21：辽宁省大连市 2025 年高三双基测试}
+\input{paper5.tex}
+\SetPaperFooterTitle{卷 22：湖南省岳阳市一中湘潭市一中常德市一中九校联盟 2025 年高三第一次联考}
+\input{paper6.tex}
+\SetPaperFooterTitle{卷 23：湖北省八市 2025 年高三联考}
+\input{paper7.tex}
+\SetPaperFooterTitle{卷 24：陕西省 2025 年高考适应性检测(二)}
+\input{paper8.tex}
+\SetPaperFooterTitle{卷 25：题方案有南京市、盐城市 2025 年高三年级第一次模拟考试}
+\input{paper9.tex}
+\SetPaperFooterTitle{卷 26：江西省南昌市 2025 年高三模拟测试}
+\input{paper10.tex}
+\SetPaperFooterTitle{卷 27：山西省 2025 年高考考前适应性测试}
+\input{paper11.tex}
+\SetPaperFooterTitle{卷 28：湖北省武汉市 2025 年高中毕业生调研考试}
+\input{paper12.tex}
+
+\end{document}

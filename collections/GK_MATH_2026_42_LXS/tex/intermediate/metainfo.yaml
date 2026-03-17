@@ -1,0 +1,44 @@
+id: intermediate
+collection_id: GK_MATH_2026_42_LXS
+title: 2026 高考数学必刷卷（中级）
+entry: main.tex
+papers:
+  - id: paper1
+    title: "卷 17：四川省绵阳市 2025 年高中第二次诊断性考试"
+    file: paper1.tex
+  - id: paper2
+    title: "卷 18：叶肃省兰州市 2025 年高三诊断考试"
+    file: paper2.tex
+  - id: paper3
+    title: "卷 19：山东省青岛市 2025 年高三年级调研检测"
+    file: paper3.tex
+  - id: paper4
+    title: "卷 20：河南省郑州市 2025 年高中毕业年级第一次质量预测"
+    file: paper4.tex
+  - id: paper5
+    title: "卷 21：辽宁省大连市 2025 年高三双基测试"
+    file: paper5.tex
+  - id: paper6
+    title: "卷 22：湖南省岳阳市一中湘潭市一中常德市一中九校联盟 2025 年高三第一次联考"
+    file: paper6.tex
+  - id: paper7
+    title: "卷 23：湖北省八市 2025 年高三联考"
+    file: paper7.tex
+  - id: paper8
+    title: "卷 24：陕西省 2025 年高考适应性检测(二)"
+    file: paper8.tex
+  - id: paper9
+    title: "卷 25：题方案有南京市、盐城市 2025 年高三年级第一次模拟考试"
+    file: paper9.tex
+  - id: paper10
+    title: "卷 26：江西省南昌市 2025 年高三模拟测试"
+    file: paper10.tex
+  - id: paper11
+    title: "卷 27：山西省 2025 年高考考前适应性测试"
+    file: paper11.tex
+  - id: paper12
+    title: "卷 28：湖北省武汉市 2025 年高中毕业生调研考试"
+    file: paper12.tex
+question_index: questions.jsonl
+risks_file: RISKS.md
+output_pdf: ../../dist/intermediate.pdf
