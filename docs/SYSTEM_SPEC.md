@@ -21,9 +21,10 @@
 
 对当前主 collection：
 
-- `collection_id`: `gaokao_math_10y`
+- `collection_id`: `GK_MATH_2026_10YREAL_LXS`
 - `subcollection_key`: `year`
 - 模板：`exam-zh`
+- 写作协议：`exam-zh` 仓库子协议，见 [EXAM_ZH_AUTHORING_CONTRACT.md](/home/ray/lixiang_gaokao/docs/EXAM_ZH_AUTHORING_CONTRACT.md)
 
 ## 核心概念
 
@@ -157,7 +158,8 @@ collections/
 
 - `main.tex` 只做导言、目录、公共宏、`\input`
 - 正文必须写在 `paper*.tex`
-- `questions.jsonl` 用于题目级索引
+- `metainfo.yaml` 由重排 agent 生成，但必须满足共享协议并通过脚本校验
+- `questions.jsonl` 用于题目级索引，且只由索引脚本生成
 
 ### `dist/`
 
@@ -174,15 +176,17 @@ collection 专属 prompt。
 
 - `automation/prompt-templates/reformat.md`
 - `automation/prompt-templates/review.md`
-- `automation/prompt-templates/extract-questions.md`
 - `automation/prompt-templates/annotate.md`
 
 其中：
 
 - `reformat` 用于 OCR 重排
 - `review` 用于共享质检
-- `extract-questions` 用于题目基础记录抽取
 - `annotate` 用于标注交互层设计与约束
+
+对于 `template: exam-zh` 的 collection，重排产物还必须满足：
+
+- [EXAM_ZH_AUTHORING_CONTRACT.md](/home/ray/lixiang_gaokao/docs/EXAM_ZH_AUTHORING_CONTRACT.md)
 
 ### `scripts/`
 
@@ -225,15 +229,17 @@ tex/<subcollection_id>/
 1. 扫描 / OCR
 2. 将 OCR 结果整理进 `sources/`
 3. 将 OCR 内容整理为 LaTeX 或其他可结构化文本
-4. 通过 LLM 重排到 `tex/`，并在重排过程中写入便于后续抽取的结构化信息
+4. 通过 LLM 重排到 `tex/`，生成 `main.tex`、`paper*.tex`、`metainfo.yaml`、`RISKS.md`
 5. 进行人工审阅（交互式），修正明显结构问题和 OCR 问题
-6. 提取元信息，并按 collection 自己的处理流生成交付物，例如 PDF
+6. 按 collection 自己的处理流生成交付物，例如 PDF
 7. 从 `paper*.tex` 抽取题目基础记录
 8. 将题目同步进数据库
 9. 通过前端对题目进行人工标注
 
 说明：
 
+- 第 4 步中的 `metainfo.yaml` 由 agent 生成，但必须通过 Python 严格校验
+- 第 7 步生成 `questions.jsonl`，不要求 LLM 直接维护题目索引文件
 - 第 6 步的实现方式是 collection-specific 的
 - 不同类型资料可以有不同的编译、导出、构建或整理流程
 - 系统规范只要求“能从结构化 `tex` / 文本进入可交付产物与可抽取元信息阶段”，不规定统一命令或统一脚本接口

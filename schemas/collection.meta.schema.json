@@ -5,6 +5,9 @@
   "required": [
     "id",
     "title",
+    "subject",
+    "stage",
+    "origin_type",
     "template",
     "source_type",
     "subcollection_key",
@@ -14,6 +17,9 @@
   "properties": {
     "id": {"type": "string"},
     "title": {"type": "string"},
+    "subject": {"type": "string"},
+    "stage": {"type": "string"},
+    "origin_type": {"type": "string"},
     "template": {"type": "string"},
     "source_type": {"type": "string"},
     "subcollection_key": {"type": "string"},

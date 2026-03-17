@@ -20,7 +20,7 @@
 ## 已完成
 
 1. 仓库已迁移为 `collection` 结构
-2. `gaokao_math_10y` 已整理到 `collections/gaokao_math_10y/`
+2. `GK_MATH_2026_10YREAL_LXS` 已整理到 `collections/GK_MATH_2026_10YREAL_LXS/`
 3. `tex/<subcollection>/` 已具备：
    - `main.tex`
    - `paper*.tex`
@@ -32,38 +32,14 @@
    - `subcollections`
    - `question_core`
    - `question_annotation`
+5. 顶层题目索引 CLI 已落地：
+   - `index` 负责严格校验 `metainfo.yaml` 并生成 `questions.jsonl`
+   - `sync` 负责建表并同步 `collections / subcollections / question_core`
+6. `GK_MATH_2026_10YREAL_LXS/prompts/` 已改为共享模板 + 年份薄实例
 
 ## 待实现模块
 
-### 1. Question Extraction
-
-目标：
-
-- 从 `collections/<collection_id>/tex/<subcollection_id>/paper*.tex` 中抽取题目基础信息
-
-输出：
-
-- `questions.jsonl`
-- 后续用于同步数据库的结构化记录
-
-要求：
-
-- 先做规则驱动抽取
-- 保证 `question_id` 稳定
-- 能提取 LaTeX 原文片段
-
-### 2. Sync To DB
-
-目标：
-
-- 将 collection / subcollection / question core 信息同步到数据库
-
-要求：
-
-- `question_core` 可反复 upsert
-- 不覆盖 `question_annotation`
-
-### 3. Annotation API
+### 1. Annotation API
 
 目标：
 
@@ -77,7 +53,7 @@
 - 列出某卷 questions
 - 更新 `question_annotation`
 
-### 4. Annotation Frontend
+### 2. Annotation Frontend
 
 目标：
 
@@ -90,6 +66,19 @@
 - 点击后显示题目 LaTeX 原文
 - 修改 `status / tags / note / importance`
 
+### 3. 可选增强
+
+目标：
+
+- 在不破坏现有稳定协议的前提下补强体验
+
+候选项：
+
+- 检索
+- 页码映射
+- 截图预览
+- 更细粒度的资源索引
+
 ## 当前约束
 
 - 前端不做实时排版预览
@@ -100,9 +89,6 @@
 
 ## 建议顺序
 
-1. 实现 `index_questions.py`
-2. 实现 `sync_questions_to_db.py`
-3. 实现最小 API
-4. 实现最小前端
-5. 再考虑检索、页码映射、截图预览
-
+1. 实现最小 API
+2. 实现最小前端
+3. 再考虑检索、页码映射、截图预览

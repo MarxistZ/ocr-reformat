@@ -1,0 +1,24 @@
+id: GK_MATH_2026_10YREAL_LXS
+title: 理想树-必刷卷-数学-10年真题
+subject: math
+stage: senior_high
+origin_type: exam
+template: exam-zh
+source_type: ocr_latex
+subcollection_key: year
+entry_format: tex
+source_files:
+  - sources/original/master.pdf
+  - sources/original/book_scan.pdf
+  - sources/ocr/master.tex
+subcollections:
+  - 2016
+  - 2017
+  - 2018
+  - 2019
+  - 2020
+  - 2021
+  - 2022
+  - 2023
+  - 2024
+  - 2025

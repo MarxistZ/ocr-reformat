@@ -55,6 +55,7 @@
 - `paper*.tex`
 - `metainfo.yaml`
 - collection 元信息
+- `questions.jsonl` 只是上述信息经索引脚本归一化后的中间产物
 
 它是“结构化事实层”，理论上可以通过脚本重新抽取和同步。
 
@@ -83,7 +84,7 @@
 
 - `collection_id`
   - 主键
-  - 例如 `gaokao_math_10y`
+  - 例如 `GK_MATH_2026_10YREAL_LXS`
 - `title`
   - collection 标题
 - `subject`
@@ -279,9 +280,9 @@
 
 后续建议的数据流：
 
-1. `index_questions.py`
+1. `automation/question_indexing.py index --collection <collection_id>`
    - 从 `paper*.tex` 抽出 `question_core` 记录
-2. `sync_questions_to_db.py`
+2. `automation/question_indexing.py sync --collection <collection_id>`
    - upsert `collections`
    - upsert `subcollections`
    - upsert `question_core`

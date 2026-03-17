@@ -16,6 +16,8 @@
 *.synctex.gz
 *.xdv
 *.pdf
+/db/*.sqlite3
+/db/*.sqlite3-journal
 
 # Python caches and virtualenv-style artifacts.
 __pycache__/
@@ -36,4 +38,3 @@ venv/
 # OS/editor noise.
 .DS_Store
 Thumbs.db
-

@@ -12,5 +12,7 @@
 - 目录结构是否稳定
 - `main.tex` 是否只做入口
 - `RISKS.md`、`metainfo.yaml`、`questions.jsonl` 是否齐全
+- `metainfo.yaml` 是否被明确定义为 agent 生成但受 Python 严格校验
+- `questions.jsonl` 是否被明确定义为索引脚本生成，而不是重排 agent 生成
 - prompt 是否只允许访问本 subcollection
 - collection-specific 流程是否被错误写成全局统一流程
