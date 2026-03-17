@@ -1,0 +1,1177 @@
+\documentclass[10pt]{article}
+\usepackage[verbose, a4paper, hmargin=2.5cm, vmargin=2.5cm]{geometry}
+
+\usepackage{fontspec}
+\usepackage{ctex}
+\usepackage{paratype}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{esint}
+\usepackage{stmaryrd}
+
+\usepackage[mathbf=sym]{unicode-math}
+\setmainfont{STIX Two Text}
+\setmathfont{STIX Two Math}
+
+\setsansfont{Arial}
+\setmonofont{Courier New}
+
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{mdframed}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, filecolor=magenta, urlcolor=cyan,}
+\urlstyle{same}
+\usepackage[most]{tcolorbox}
+\definecolor{mygray}{RGB}{240,240,240}
+\tcbset{
+  colback=mygray,
+  boxrule=0pt,
+}
+\graphicspath{ {./images/} }
+\newcommand{\HRule}{\begin{center}\rule{0.9\linewidth}{0.2mm}\end{center}}
+\newcommand{\customfootnote}[1]{
+  \let\thefootnote\relax\footnotetext{#1}
+}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\setcounter{MaxMatrixCols}{256}
+\begin{document}
+\section*{卷 8-2022 年普通高等学校招生全国统一考试(全国新高考 I 卷)}
+
+答案见 D35
+
+数 学
+
+本试卷满分 150 分, 考试时间 120 分钟.
+
+\section*{一、选择题(本大题共 8 小题, 每小题 5 分, 共 40 分. 在 每小题给出的四个选项中, 只有一项是符合题目要 求的)}
+
+1. 若集合 \(M = \{ x \mid  \sqrt{x} < 4\} ,N = \{ x \mid  {3x} \geq  1\}\) ，则 \(M \cap  N =\) ( )
+
+A. \(\{ x \mid  0 \leq  x < 2\}\) B. \(\{ x \mid  \frac{1}{3} \leq  x < 2\}\)
+
+C. \(\{ x \mid  3 \leq  x < {16}\}\) D. \(\left\{  {x\left| {\;\frac{1}{3} \leq  x < {16}}\right. }\right\}\)
+
+2. 若 \(\mathrm{i}\left( {1 - z}\right)  = 1\) ,则 \(z + \bar{z} =\) ( )
+
+A. -2 B. -1 C. 1 D. 2
+
+3. 在 \(\bigtriangleup {ABC}\) 中,点 \(D\) 在边 \({AB}\) 上, \({BD} = {2DA}\) . 记 \(\overrightarrow{CA} = m\) , \(\overrightarrow{CD} = \mathbf{n}\) ,则 \(\overrightarrow{CB} =\) ( )
+
+A. \({3m} - {2n}\) B. \(- {2m} + {3n}\)
+
+C. \({3m} + {2n}\) D. \({2m} + {3n}\)
+
+4. 南水北调工程缓解了北方一些地区水资源短缺问题, 其中一部分水蓄入某水库. 已知该水库水位为海拔 \({148.5}\mathrm{\;m}\) 时,相应水面的面积为 \({140.0}{\mathrm{\;{km}}}^{2}\) ; 水位为海拔 \({157.5}\mathrm{\;m}\) 时,相应水面的面积为 \({180.0}{\mathrm{\;{km}}}^{2}\) . 将该水库在这两个水位间的形状看作一个棱台, 则该水库水位从海拔 \({148.5}\mathrm{\;m}\) 上升到 \({157.5}\mathrm{\;m}\) 时,增加的水量约为 \(\left( {\sqrt{7} \approx  {2.65}}\right)\) ( )
+
+A. \({1.0} \times  {10}^{9}{\mathrm{\;m}}^{3}\) B. \({1.2} \times  {10}^{9}{\mathrm{\;m}}^{3}\)
+
+C. \({1.4} \times  {10}^{9}{\mathrm{\;m}}^{3}\) D. \({1.6} \times  {10}^{9}{\mathrm{\;m}}^{3}\)
+
+5. 从 2 至 8 的 7 个整数中随机取 2 个不同的数, 则这 2 个数互质的概率为 ( )
+
+A. \(\frac{1}{6}\) B. \(\frac{1}{3}\) C. \(\frac{1}{2}\) D. \(\frac{2}{3}\)
+
+6. 记函数 \(f\left( x\right)  = \sin \left( {{\omega x} + \frac{\pi }{4}}\right)  + b\left( {\omega  > 0}\right)\) 的最小正周期为 T. 若 \(\frac{2\pi }{3} < T < \pi\) ,且 \(y = f\left( x\right)\) 的图像关于点 \(\left( {\frac{3\pi }{2},2}\right)\) 中心对称,则 \(f\left( \frac{\pi }{2}\right)  =\) ( )
+
+A. 1 B. \(\frac{3}{2}\) C. \(\frac{5}{2}\) D. 3
+
+7. 设 \(a = {0.1}{\mathrm{e}}^{0.1},b = \frac{1}{9},c =  - \ln {0.9}\) ,则 ( )
+
+A. \(a < b < c\) B. \(c < b < a\)
+
+C. \(c < a < b\) D. \(a < c < b\)
+
+8. 已知正四棱锥的侧棱长为 \(l\) ,其各顶点都在同一球面上. 若该球的体积为 \({36\pi }\) ,且 \(3 \leq  l \leq  3\sqrt{3}\) ,则该正四棱锥体积的取值范围是 ( )
+
+A. \(\left\lbrack  {{18},\frac{81}{4}}\right\rbrack\) B. \(\left\lbrack  {\frac{27}{4},\frac{81}{4}}\right\rbrack\)
+
+C. \(\left\lbrack  {\frac{27}{4},\frac{64}{3}}\right\rbrack\) D. \(\left\lbrack  {{18},{27}}\right\rbrack\)
+
+二、选择题(本大题共 4 小题, 每小题 5 分, 共 20 分. 在每小题给出的选项中, 有多项符合题目要求. 全部选对的得 5 分, 部分选对的得 2 分, 有选错的得 0 分)
+
+9. 已知正方体 \({ABCD} - {A}_{1}{B}_{1}{C}_{1}{D}_{1}\) ,则 ( )
+
+A. 直线 \(B{C}_{1}\) 与 \(D{A}_{1}\) 所成的角为 \({90}^{ \circ  }\)
+
+B. 直线 \(B{C}_{1}\) 与 \(C{A}_{1}\) 所成的角为 \({90}^{ \circ  }\)
+
+C. 直线 \(B{C}_{1}\) 与平面 \(B{B}_{1}{D}_{1}D\) 所成的角为 \({45}^{ \circ  }\)
+
+D. 直线 \(B{C}_{1}\) 与平面 \({ABCD}\) 所成的角为 \({45}^{ \circ  }\)
+
+10. 已知函数 \(f\left( x\right)  = {x}^{3} - x + 1\) ,则 ( )
+
+A. \(f\left( x\right)\) 有两个极值点
+
+B. \(f\left( x\right)\) 有三个零点
+
+C. 点 \(\left( {0,1}\right)\) 是曲线 \(y = f\left( x\right)\) 的对称中心
+
+D. 直线 \(y = {2x}\) 是曲线 \(y = f\left( x\right)\) 的切线
+
+11. 已知 \(O\) 为坐标原点,点 \(A\left( {1,1}\right)\) 在抛物线 \(C : {x}^{2} = \; {2py}\left( {p > 0}\right)\) 上,过点 \(B\left( {0, - 1}\right)\) 的直线交 \(C\) 于 \(P,Q\) 两点, 则 ( )
+
+A. \(C\) 的准线为 \(y =  - 1\) B. 直线 \({AB}\) 与 \(C\) 相切
+
+C. \(\left| {OP}\right|  \cdot  \left| {OQ}\right|  > {\left| OA\right| }^{2}\) D. \(\left| {BP}\right|  \cdot  \left| {BQ}\right|  > {\left| BA\right| }^{2}\)
+
+12. 已知函数 \(f\left( x\right)\) 及其导函数 \({f}^{\prime }\left( x\right)\) 的定义域均为 \(\mathbf{R}\) , 记 \(g\left( x\right)  = {f}^{\prime }\left( x\right)\) . 若 \(f\left( {\frac{3}{2} - {2x}}\right) ,g\left( {2 + x}\right)\) 均为偶函数,则 ( )
+
+A. \(f\left( 0\right)  = 0\) B. \(g\left( {-\frac{1}{2}}\right)  = 0\)
+
+C. \(f\left( {-1}\right)  = f\left( 4\right)\) D. \(g\left( {-1}\right)  = g\left( 2\right)\)
+
+\section*{三、填空题(本大题共 4 小题, 每小题 5 分, 共 20 分)}
+
+13. \(\left( {1 - \frac{y}{x}}\right) {\left( x + y\right) }^{8}\) 的展开式中 \({x}^{2}{y}^{6}\) 的系数为\_\_\_\_\_ (用数字作答).
+
+14. 写出与圆 \({x}^{2} + {y}^{2} = 1\) 和 \({\left( x - 3\right) }^{2} + {\left( y - 4\right) }^{2} = {16}\) 都相切的一条直线的方程\_\_\_\_\_.
+
+15. 若曲线 \(y = \left( {x + a}\right) {\mathrm{e}}^{x}\) 有两条过坐标原点的切线,则 \(a\) 的取值范围是\_\_\_\_\_.
+
+16. 已知椭圆 \(C : \frac{{x}^{2}}{{a}^{2}} + \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > b > 0}\right) ,C\) 的上顶点为 \(A\) ,两个焦点为 \({F}_{1},{F}_{2}\) ,离心率为 \(\frac{1}{2}\) . 过 \({F}_{1}\) 且垂直于 \(A{F}_{2}\) 的直线与 \(C\) 交于 \(D,E\) 两点, \(\left| {DE}\right|  = 6\) ,则 \(\bigtriangleup {ADE}\) 的周长是\_\_\_\_\_.
+
+\section*{四、解答题(本大题共 6 小题, 共 70 分. 解答应写出文字 说明、证明过程或演算步骤)}
+
+17. (本小题满分 10 分) 记 \({S}_{n}\) 为数列 \(\left\{  {a}_{n}\right\}\) 的前 \(n\) 项和, 已知 \({a}_{1} = 1,\left\{  \frac{{S}_{n}}{{a}_{n}}\right\}\) 是公差为 \(\frac{1}{3}\) 的等差数列.
+
+(1)求 \(\left\{  {a}_{n}\right\}\) 的通项公式；
+
+(2) 证明: \(\frac{1}{{a}_{1}} + \frac{1}{{a}_{2}} + \cdots  + \frac{1}{{a}_{n}} < 2\) .
+
+18. (本小题满分 12 分) 记 \(\bigtriangleup {ABC}\) 的内角 \(A,B,C\) 的对边分别为 \(a,b,c\) ,已知 \(\frac{\cos A}{1 + \sin A} = \frac{\sin {2B}}{1 + \cos {2B}}\) .
+
+(1)若 \(C = \frac{2\pi }{3}\) ，求 \(B\) ；
+
+(2)求 \(\frac{{a}^{2} + {b}^{2}}{{c}^{2}}\) 的最小值.
+
+19. (本小题满分 12 分) 如图,直三棱柱 \({ABC} - {A}_{1}{B}_{1}{C}_{1}\) 的体积为 \(4,\bigtriangleup {A}_{1}{BC}\) 的面积为 \(2\sqrt{2}\) .
+
+(1)求 \(A\) 到平面 \({A}_{1}{BC}\) 的距离；
+
+(2)设 \(D\) 为 \({A}_{1}C\) 的中点， \(A{A}_{1} = {AB}\) ，平面 \({A}_{1}{BC} \bot\) 平面 \({AB}{B}_{1}{A}_{1}\) ,求二面角 \(A - {BD} - C\) 的正弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_71_418_205_192_158_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+20. (本小题满分 12 分) 一医疗团队为研究某地的一种地方性疾病与当地居民的卫生习惯 (卫生习惯分为良好和不够良好两类)的关系, 在已患该疾病的病例中随机调查了 100 例 (称为病例组), 同时在未患该疾病的人群中随机调查了 100 人(称为对照组)，得到如下数据:
+
+\begin{center}
+\adjustbox{max width=\textwidth}{
+\begin{tabular}{|c|c|c|}
+\hline
+\phantom{X} & 不够良好 & 良好 \\
+\cline{1-3}
+病例组 & 40 & 60 \\
+\cline{1-3}
+对照组 & 10 & 90 \\
+\cline{1-3}
+\hline
+\end{tabular}
+}
+\end{center}
+
+(1)能否有 99\% 的把握认为患该疾病群体与未患该疾病群体的卫生习惯有差异？
+
+(2)从该地的人群中任选一人， \(A\) 表示事件“选到的人卫生习惯不够良好”， \(B\) 表示事件“选到的人患有该疾病”, \(\frac{P\left( {B \mid  A}\right) }{P\left( {\bar{B} \mid  A}\right) }\) 与 \(\frac{P\left( {B \mid  \bar{A}}\right) }{P\left( {\bar{B} \mid  \bar{A}}\right) }\) 的比值是卫生习惯不够良好对患该疾病风险程度的一项度量指标，记该指标为 \(R\) .
+
+( i ) 证明: \(R = \frac{P\left( {A \mid  B}\right) }{P\left( {\bar{A} \mid  B}\right) } \cdot  \frac{P\left( {\bar{A} \mid  \bar{B}}\right) }{P\left( {A \mid  \bar{B}}\right) }\) ;
+
+(ii) 利用该调查数据,给出 \(P\left( {A \mid  B}\right) ,P\left( {A \mid  \bar{B}}\right)\) 的估计值,并利用 \(\left( \mathrm{i}\right)\) 的结果给出 \(R\) 的估计值.
+
+附: \({K}^{2} = \frac{n{\left( ad - bc\right) }^{2}}{\left( {a + b}\right) \left( {c + d}\right) \left( {a + c}\right) \left( {b + d}\right) }\) ,
+
+\(\begin{matrix} P\left( {{K}^{2} \geq  k}\right) & {0.050} & {0.010} & {0.001} \\  k & {3.841} & {6.635} & {10.828} \end{matrix}.\)
+
+21. (本小题满分 12 分) 已知点 \(A\left( {2,1}\right)\) 在双曲线 \(C : \frac{{x}^{2}}{{a}^{2}} - \; \frac{{y}^{2}}{{a}^{2} - 1} = 1\left( {a > 1}\right)\) 上,直线 \(l\) 交 \(C\) 于 \(P,Q\) 两点,直线 \({AP}\) , \({AQ}\) 的斜率之和为 0 .
+
+(1)求 \(l\) 的斜率；
+
+(2)若 \(\tan \angle {PAQ} = 2\sqrt{2}\) ，求 \(\bigtriangleup  {PAQ}\) 的面积.
+
+22. (本小题满分 12 分) 已知函数 \(f\left( x\right)  = {\mathrm{e}}^{x} - {ax}\) 和 \(g\left( x\right)  = {ax} - \ln x\) 有相同的最小值.
+
+(1) 求 \(a\) ;
+
+(2)证明:存在直线 \(y = b\) ，其与两条曲线 \(y = f\left( x\right)\) 和 \(y = g\left( x\right)\) 共有三个不同的交点,并且从左到右的三个交点的横坐标成等差数列.
+
+\section*{卷 9-2022 年普通高等学校招生全国统一考试(全国新高考 II 卷) 答案见 D42 数 学}
+
+本试卷满分 150 分, 考试时间 120 分钟.
+
+\section*{一、选择题(本大题共 8 小题，每小题 5 分，共 40 分. 在 每小题给出的四个选项中, 只有一项是符合题目要 求的)}
+
+1. 已知集合 \(A = \{  - 1,1,2,4\} ,B = \{ x\left| \right| x - 1 \mid   \leq  1\}\) ,则 \(A \cap  B =\) ( )
+
+A. \(\{  - 1,2\}\) B. \(\{ 1,2\}\)
+
+C. \(\{ 1,4\}\) D. \(\{  - 1,4\}\)
+
+2. \(\left( {2 + 2\mathrm{i}}\right) \left( {1 - 2\mathrm{i}}\right)  =\) ( )
+
+A. \(- 2 + 4\mathrm{i}\) B. \(- 2 - 4\mathrm{i}\)
+
+C. \(6 + {2i}\) D. \(6 - 2\mathrm{i}\)
+
+3. 图 1 是中国古代建筑中的举架结构, \(A{A}^{\prime },B{B}^{\prime },C{C}^{\prime }\) , \(D{D}^{\prime }\) 是桁,相邻桁的水平距离称为步,垂直距离称为举. 图 2 是某古代建筑屋顶截面的示意图,其中 \(D{D}_{1}\) , \(C{C}_{1},B{B}_{1},A{A}_{1}\) 是举, \(O{D}_{1},D{C}_{1},C{B}_{1},B{A}_{1}\) 是相等的步, 相邻桁的举步之比分别为 \(\frac{D{D}_{1}}{O{D}_{1}} = {0.5},\frac{C{C}_{1}}{D{C}_{1}} = {k}_{1},\frac{B{B}_{1}}{C{B}_{1}} = \; {k}_{2},\frac{A{A}_{1}}{B{A}_{1}} = {k}_{3}\) . 已知 \({k}_{1},{k}_{2},{k}_{3}\) 成公差为 0.1 的等差数列, 且直线 \({OA}\) 的斜率为 0.725,则 \({k}_{3} =\) ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_72_39_1036_246_170_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+图 1
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_72_278_1055_293_148_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+图 2
+
+A. 0.75 B. 0.8 C. 0.85 D.0.9
+
+4. 已知向量 \(\mathbf{a} = \left( {3,4}\right) ,\mathbf{b} = \left( {1,0}\right) ,\mathbf{c} = \mathbf{a} + \mathbf{{tb}}\) ,若 \(\langle \mathbf{a},\mathbf{c}\rangle  = \langle \mathbf{b},\mathbf{c}\rangle\) , 则 \(t =\) ( )
+
+A. -6 B. -5 C. 5 D. 6
+
+5. 甲、乙、丙、丁、戊 5 名同学站成一排参加文艺汇演,若甲不站在两端，丙和丁相邻，则不同的排列方式共有( )
+
+A. 12 种 B. 24 种 C. 36 种 D. 48 种
+
+6. 若 \(\sin \left( {\alpha  + \beta }\right)  + \cos \left( {\alpha  + \beta }\right)  = 2\sqrt{2}\cos \left( {\alpha  + \frac{\pi }{4}}\right) \sin \beta\) ,则(   )
+
+A. \(\tan \left( {\alpha  - \beta }\right)  = 1\) B. \(\tan \left( {\alpha  + \beta }\right)  = 1\)
+
+C. \(\tan \left( {\alpha  - \beta }\right)  =  - 1\) D. \(\tan \left( {\alpha  + \beta }\right)  =  - 1\)
+
+7. 已知正三棱台的高为 1 ，上、下底面边长分别为 3 、3 和 4、3，其顶点都在同一球面上，则该球的表面积为
+
+( )
+
+A. \({100\pi }\) B. \({128\pi }\) C. \({144\pi }\) D. \({192\pi }\)
+
+8. 已知函数 \(f\left( x\right)\) 的定义域为 \(\mathbf{R}\) ,且 \(f\left( {x + y}\right)  + f\left( {x - y}\right)  = \; f\left( x\right) f\left( y\right) ,f\left( 1\right)  = 1\) ,则 \(\mathop{\sum }\limits_{{k = 1}}^{{22}}f\left( k\right)  =\) ( )
+
+A. -3 B. -2 C. 0 D. 1
+
+二、选择题(本大题共 4 小题, 每小题 5 分, 共 20 分. 在每小题给出的选项中, 有多项符合题目要求. 全部选对的得 5 分, 部分选对的得 2 分, 有选错的得 0 分)
+
+9. 已知函数 \(f\left( x\right)  = \sin \left( {{2x} + \varphi }\right) \left( {0 < \varphi  < \pi }\right)\) 的图像关于点 \(\left( {\frac{2\pi }{3},0}\right)\) 中心对称,则 ( )
+
+A. \(f\left( x\right)\) 在区间 \(\left( {0,\frac{5\pi }{12}}\right)\) 单调递减
+
+B. \(f\left( x\right)\) 在区间 \(\left( {-\frac{\pi }{12},\frac{11\pi }{12}}\right)\) 有两个极值点
+
+C. 直线 \(x = \frac{7\pi }{6}\) 是曲线 \(y = f\left( x\right)\) 的对称轴
+
+D. 直线 \(y = \frac{\sqrt{3}}{2} - x\) 是曲线 \(y = f\left( x\right)\) 的切线
+
+10. 已知 \(O\) 为坐标原点,过抛物线 \(C : {y}^{2} = {2px}\left( {p > 0}\right)\) 焦点 \(F\) 的直线与 \(C\) 交于 \(A,B\) 两点,其中 \(A\) 在第一象限,点 \(M\left( {p,0}\right)\) . 若 \(\left| {AF}\right|  = \left| {AM}\right|\) ,则 ( )
+
+A. 直线 \({AB}\) 的斜率为 \(2\sqrt{6}\)
+
+B. \(\left| {OB}\right|  = \left| {OF}\right|\)
+
+C. \(\left| {AB}\right|  > 4\left| {OF}\right|\)
+
+D. \(\angle {OAM} + \angle {OBM} < {180}^{ \circ  }\)
+
+11. 如图, 四边形 \({ABCD}\) 为正方形, \({ED} \bot\) 平面 \({ABCD},{FB}//{ED},{AB} = \; {ED} = {2FB}\) . 记三棱锥 \(E - {ACD}\) , \(F - {ABC},F - {ACE}\) 的体积分别为 \({V}_{1}\) , \({V}_{2},{V}_{3}\) ,则 ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_72_1509_40_179_183_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+A. \({V}_{3} = 2{V}_{2}\) B. \({V}_{3} = {V}_{1}\)
+
+C. \({V}_{3} = {V}_{1} + {V}_{2}\) D. \(2{V}_{3} = 3{V}_{1}\)
+
+12. 若 \(x,y\) 满足 \({x}^{2} + {y}^{2} - {xy} = 1\) ,则 ( )
+
+A. \(x + y \leq  1\) B. \(x + y \geq   - 2\)
+
+C. \({x}^{2} + {y}^{2} \leq  2\) D. \({x}^{2} + {y}^{2} \geq  1\)
+
+\section*{三、填空题(本大题共 4 小题,每小题 5 分, 共 20 分)}
+
+13. 已知随机变量 \(X\) 服从正态分布 \(N\left( {2,{\sigma }^{2}}\right)\) ,且 \(P\left( {2 < X \leq  {2.5}}\right)  = {0.36}\) ,则 \(P\left( {X > {2.5}}\right)  =\) \_\_\_\_\_.
+
+14. 曲线 \(y = \ln \left| x\right|\) 过坐标原点的两条切线的方程为\_\_\_\_\_，\_\_\_\_\_。
+
+15. 设点 \(A\left( {-2,3}\right) ,B\left( {0,a}\right)\) ,若直线 \({AB}\) 关于 \(y = a\) 对称的直线与圆 \({\left( x + 3\right) }^{2} + {\left( y + 2\right) }^{2} = 1\) 有公共点,则 \(a\) 的取值范围是
+
+16. 已知直线 \(l\) 与椭圆 \(\frac{{x}^{2}}{6} + \frac{{y}^{2}}{3} = 1\) 在第一象限交于 \(A,B\) 两点, \(l\) 与 \(x\) 轴 \(y\) 轴分别交于 \(M,N\) 两点,且 \(\left| {MA}\right|  = \left| {NB}\right|\) , \(\left| {MN}\right|  = 2\sqrt{3}\) ，则 \(l\) 的方程为\_\_\_\_\_.
+
+\section*{四、解答题(本大题共 6 小题, 共 70 分. 解答应写出文字 说明、证明过程或演算步骤)}
+
+17. (本小题满分 10 分) 已知 \(\left\{  {a}_{n}\right\}\) 是等差数列， \(\left\{  {b}_{n}\right\}\) 是公比为 2 的等比数列,且 \({a}_{2} - {b}_{2} = {a}_{3} - {b}_{3} = {b}_{4} - {a}_{4}\) .
+
+(1)证明: \({a}_{1} = {b}_{1}\) ；
+
+(2)求集合 \(\left\{  {k \mid  {b}_{k} = {a}_{m} + {a}_{1},1 \leq  m \leq  {500}}\right\}\) 中元素的个数.
+
+18. (本小题满分 12 分) 记 \(\bigtriangleup {ABC}\) 的内角 \(A,B,C\) 的对边分别为 \(a,b,c\) ,分别以 \(a,b,c\) 为边长的三个正三角形的面积依次为 \({S}_{1},{S}_{2},{S}_{3}\) . 已知 \({S}_{1} - {S}_{2} + {S}_{3} = \frac{\sqrt{3}}{2}\) , \(\sin B = \frac{1}{3}\) .
+
+(1)求 \(\bigtriangleup  {ABC}\) 的面积；
+
+(2)若 \(\sin A\sin C = \frac{\sqrt{2}}{3}\) ，求 \(b\) .
+
+19. (本小题满分 12 分) 在某地区进行流行病学调查, 随机调查了 100 位某种疾病患者的年龄, 得到如下的样本数据的频率分布直方图:
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_73_190_140_330_243_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+(1)估计该地区这种疾病患者的平均年龄(同一组中的数据用该组区间的中点值为代表)；
+
+(2)估计该地区一位这种疾病患者的年龄位于区间 [20,70)的概率;
+
+(3)已知该地区这种疾病的患病率为 0.1\%，该地区年龄位于区间 \(\lbrack {40},{50})\) 的人口占该地区总人口的 16\%. 从该地区中任选一人，若此人的年龄位于区间 \(\lbrack {40},{50})\) ,求此人患这种疾病的概率 (以样本数据中患者的年龄位于各区间的频率作为患者的年龄位于该区间的概率,精确到 0.0001 ).
+
+20. (本小题满分 12 分) 如图, \({PO}\) 是三棱锥 \(P - {ABC}\) 的高, \({PA} = {PB},{AB} \bot  {AC},E\) 为 \({PB}\) 的中点.
+
+(1)证明: \({OE}//\) 平面 \({PAC}\) ；
+
+(2)若 \(\angle {ABO} = \angle {CBO} = {30}^{ \circ  },{PO} = 3,{PA} = 5\) ，求二面角 \(C - {AE} - B\) 的正弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_73_891_222_295_138_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+21. (本小题满分 12 分) 已知双曲线 \(C : \frac{{x}^{2}}{{a}^{2}} - \frac{{y}^{2}}{{b}^{2}} = 1(a > 0\) , \(b > 0)\) 的右焦点为 \(F\left( {2,0}\right)\) ,渐近线方程为 \(y =  \pm  \sqrt{3}x\) .
+
+(1)求 \(C\) 的方程；
+
+(2)过 \(F\) 的直线与 \(C\) 的两条渐近线分别交于 \(A,B\) 两点,点 \(P\left( {{x}_{1},{y}_{1}}\right) ,Q\left( {{x}_{2},{y}_{2}}\right)\) 在 \(C\) 上,且 \({x}_{1} > {x}_{2} > 0\) , \({y}_{1} > 0\) . 过 \(P\) 且斜率为 \(- \sqrt{3}\) 的直线与过 \(Q\) 且斜率为 \(\sqrt{3}\) 的直线交于点 \(M\) . 从下面 \circled{1}  \circled{2}  \circled{3} 中选取两个作为条件, 证明另外一个成立.
+
+\({OM}\) 在 \({AB}\) 上;  \circled{2}  \({PQ}//{AB}\) ;  \circled{3}  \(\left| {MA}\right|  = \left| {MB}\right|\) .
+
+注:若选择不同的组合分别解答，则按第一个解答计分.
+
+22. (本小题满分 12 分) 已知函数 \(f\left( x\right)  = x{\mathrm{e}}^{ax} - {\mathrm{e}}^{x}\) .
+
+(1)当 \(a = 1\) 时,讨论 \(f\left( x\right)\) 的单调性;
+
+(2)当 \(x > 0\) 时， \(f\left( x\right)  <  - 1\) ，求 \(a\) 的取值范围；
+
+(3)设 \(n \in  {\mathbf{N}}^{ * }\) ，证明: \(\frac{1}{\sqrt{{1}^{2} + 1}} + \frac{1}{\sqrt{{2}^{2} + 2}} + \cdots  + \frac{1}{\sqrt{{n}^{2} + n}} > \; \ln \left( {n + 1}\right)\) .
+
+卷 10.2022 年普通高等学校招生全国统一考试(全国乙卷) 数 学(理科)
+
+本试卷满分 150 分, 考试时间 120 分钟.
+
+凸刷卷提示:本卷第 6、22、23 题新高考不作要求.
+
+\section*{一、选择题(本大题共 12 小题, 每小题 5 分, 共 60 分. 在 每小题给出的四个选项中, 只有一项是符合题目要 求的)}
+
+1. 设全集 \(U = \{ 1,2,3,4,5\}\) ，集合 \(M\) 满足 \({\complement }_{U}M = \{ 1,3\}\) ，则 ( )
+
+A. \(2 \in  M\) B. \(3 \in  M\) C. \(4 \notin  M\) D. \(5 \notin  M\)
+
+2. 已知 \(z = 1 - 2\mathrm{i}\) ,且 \(z + a\bar{z} + b = 0\) ,其中 \(a,b\) 为实数,则 ( )
+
+A. \(a = 1,b =  - 2\) B. \(a =  - 1,b = 2\)
+
+C. \(a = 1,b = 2\) D. \(a =  - 1,b =  - 2\)
+
+3. 已知向量 \(\mathbf{a},\mathbf{b}\) 满足 \(\left| \mathbf{a}\right|  = 1,\left| \mathbf{b}\right|  = \sqrt{3},\left| {\mathbf{a} - 2\mathbf{b}}\right|  = 3\) ,则 \(\mathbf{a} \cdot  \mathbf{b} =\) ( )
+
+A. -2 B. -1 C. 1 D. 2
+
+4. 嫦娥二号卫星在完成探月任务后, 继续进行深空探测, 成为我国第一颗环绕太阳飞行的人造行星. 为研究嫦娥二号绕日周期与地球绕日周期的比值, 用到数列 \(\left\{  {b}_{n}\right\}   : {b}_{1} = 1 + \frac{1}{{\alpha }_{1}},{b}_{2} = 1 + \frac{1}{{\alpha }_{1} + \frac{1}{{\alpha }_{2}}},{b}_{3} = 1 + \frac{1}{{\alpha }_{1} + \frac{1}{{\alpha }_{2} + \frac{1}{{\alpha }_{3}}}},\cdots\) , 依此类推,其中 \({\alpha }_{k} \in  {\mathbf{N}}^{ * }\left( {k = 1,2,\cdots }\right)\) . 则 ( )
+
+A. \({b}_{1} < {b}_{5}\) B. \({b}_{3} < {b}_{8}\) C. \({b}_{6} < {b}_{2}\) D. \({b}_{4} < {b}_{7}\)
+
+5. 设 \(F\) 为抛物线 \(C : {y}^{2} = {4x}\) 的焦点,点 \(A\) 在 \(C\) 上,点 \(B(3\) , \(0)\) ,若 \(\left| {AF}\right|  = \left| {BF}\right|\) ,则 \(\left| {AB}\right|  =\) ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_74_355_1140_219_366_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+A. 2
+
+B. \(2\sqrt{2}\)
+
+C. 3
+
+D. \(3\sqrt{2}\)
+
+A. 执行右边的程序框图，输出的 \(n =\) ( )
+
+A. 3
+
+B. 4
+
+C. 5
+
+D. 6
+
+7. 在正方体 \({ABCD} - {A}_{1}{B}_{1}{C}_{1}{D}_{1}\) 中, \(E,F\) 分别为 \({AB},{BC}\) 的中点,则 ( )
+
+A. 平面 \({B}_{1}{EF} \bot\) 平面 \({BD}{D}_{1}\)
+
+B. 平面 \({B}_{1}{EF} \bot\) 平面 \({A}_{1}{BD}\)
+
+C. 平面 \({B}_{1}{EF}//\) 平面 \({A}_{1}{AC}\)
+
+D. 平面 \({B}_{1}{EF}//\) 平面 \({A}_{1}{C}_{1}D\)
+
+8. 已知等比数列 \(\left\{  {a}_{n}\right\}\) 的前 3 项和为 \({168},{a}_{2} - {a}_{5} = {42}\) ,则 \({a}_{6} =\) ( )
+
+A. 14 B. 12 C. 6 D. 3
+
+9. 已知球 \(O\) 的半径为 1,四棱锥的顶点为 \(O\) ,底面的四个顶点均在球 \(O\) 的球面上,则当该四棱锥的体积最大时, 其高为 ( )
+
+A. \(\frac{1}{3}\) B. \(\frac{1}{2}\) C. \(\frac{\sqrt{3}}{3}\) D. \(\frac{\sqrt{2}}{2}\)
+
+10. 某棋手与甲、乙、丙三位棋手各比赛一盘, 各盘比赛结果相互独立. 已知该棋手与甲、乙、丙比赛获胜的概率分别为 \({p}_{1},{p}_{2},{p}_{3}\) ,且 \({p}_{3} > {p}_{2} > {p}_{1} > 0\) . 记该棋手连胜两盘的概率为 \(p\) ,则 ( )
+
+A. \(p\) 与该棋手和甲、乙、丙的比赛次序无关
+
+B. 该棋手在第二盘与甲比赛, \(p\) 最大
+
+C. 该棋手在第二盘与乙比赛, \(p\) 最大
+
+D. 该棋手在第二盘与丙比赛, \(p\) 最大
+
+11. 双曲线 \(C\) 的两个焦点为 \({F}_{1},{F}_{2}\) ,以 \(C\) 的实轴为直径的圆记为 \(D\) ,过 \({F}_{1}\) 作 \(D\) 的切线与 \(C\) 交于 \(M,N\) 两点, 且 \(\cos \angle {F}_{1}N{F}_{2} = \frac{3}{5}\) ,则 \(C\) 的离心率为 ( )
+
+A. \(\frac{\sqrt{5}}{2}\) B. \(\frac{3}{2}\) C. \(\frac{\sqrt{13}}{2}\) D. \(\frac{\sqrt{17}}{2}\)
+
+12. 已知函数 \(f\left( x\right) ,g\left( x\right)\) 的定义域均为 \(\mathbf{R}\) ,且 \(f\left( x\right)  + g\left( {2 - x}\right)  =\) 5, \(g\left( x\right)  - f\left( {x - 4}\right)  = 7\) . 若 \(y = g\left( x\right)\) 的图像关于直线 \(x =\) 2 对称, \(g\left( 2\right)  = 4\) ,则 \(\mathop{\sum }\limits_{{k = 1}}^{{22}}f\left( k\right)  =\) ( )
+
+A. -21 B. -22 C. -23 D. -24
+
+\section*{二、填空题(本大题共 4 小题, 每小题 5 分, 共 20 分)}
+
+13. 从甲、乙等 5 名同学中随机选 3 名参加社区服务工作，则甲、乙都入选的概率为\_\_\_\_\_.
+
+14. 过四点 \(\left( {0,0}\right) ,\left( {4,0}\right) ,\left( {-1,1}\right) ,\left( {4,2}\right)\) 中的三点的一个圆的方程为\_\_\_\_\_.
+
+15. 记函数 \(f\left( x\right)  = \cos \left( {{\omega x} + \varphi }\right) \left( {\omega  > 0,0 < \varphi  < \pi }\right)\) 的最小正周期为 \(T\) . 若 \(f\left( T\right)  = \frac{\sqrt{3}}{2},x = \frac{\pi }{9}\) 为 \(f\left( x\right)\) 的零点,则 \(\omega\) 的最小值为\_\_\_\_\_.
+
+16. 已知 \(x = {x}_{1}\) 和 \(x = {x}_{2}\) 分别是函数 \(f\left( x\right)  = 2{a}^{x} - \mathrm{e}{x}^{2}(a > 0\) 且 \(a \neq  1)\) 的极小值点和极大值点. 若 \({x}_{1} < {x}_{2}\) ,则 \(a\) 的取值范围是\_\_\_\_\_.
+
+三、解答题(共 70 分. 解答应写出文字说明、证明过程或演算步骤. 第 17\textasciitilde 21 题为必考题，每个试题考生都必须作答. 第 22,23 题为选考题,考生根据要求作答)
+
+(一) 必考题:共 60 分.
+
+17. (本小题满分 12 分) 记 \(\bigtriangleup {ABC}\) 的内角 \(A,B,C\) 的对边分别为 \(a,b,c\) ,已知 \(\sin C\sin \left( {A - B}\right)  = \sin B\) . \(\sin \left( {C - A}\right)\) .
+
+(1)证明: \(2{a}^{2} = {b}^{2} + {c}^{2}\) ；
+
+(2)若 \(a = 5,\cos A = \frac{25}{31}\) ，求 \(\bigtriangleup  {ABC}\) 的周长.
+
+18. (本小题满分 12 分) 如图,四面体 \({ABCD}\) 中, \({AD} \bot \; {CD},{AD} = {CD},\angle {ADB} = \angle {BDC},E\) 为 \({AC}\) 的中点.
+
+(1)证明:平面 \({BED} \bot\) 平面 \({ACD}\) ；
+
+(2)设 \({AB} = {BD} = 2,\angle {ACB} = {60}^{ \circ  }\) ，点 \(F\) 在 \({BD}\) 上，当 \(\bigtriangleup {AFC}\) 的面积最小时,求 \({CF}\) 与平面 \({ABD}\) 所成的角的正弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_74_1967_247_302_213_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+19. (本小题满分 12 分) 某地经过多年的环境治理, 已将荒山改造成了绿水青山. 为估计一林区某种树木的总材积量，随机选取了 10 棵这种树木，测量每棵树的根部横截面积 (单位: \({\mathrm{m}}^{2}\) ) 和材积量 (单位: \({\mathrm{m}}^{3}\) ),得到如下数据:
+
+\begin{center}
+\adjustbox{max width=\textwidth}{
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|}
+\hline
+样本号 \(i\) & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 10 & 总和 \\
+\cline{1-11}
+\makecell{ 根部横截 \\ 面积 \({x}_{\mathrm{i}}\) } & 0.04 & 0.06 & 0.04 & 0.08 & 0.08 & 0.05 & 0.05 & 0.07 0.07 & 0.06 & 0.6 \\
+\cline{1-11}
+材积量 \({y}_{i}\) & 0.25 & 0.40 & 0.22 & 0.54 & 0.51 & 0.34 & 0.36 & 0.46 & 0.420.40 & 3.9 \\
+\cline{1-11}
+\hline
+\end{tabular}
+}
+\end{center}
+
+并计算得 \(\mathop{\sum }\limits_{{i = 1}}^{{10}}{x}_{i}^{2} = {0.038},\mathop{\sum }\limits_{{i = 1}}^{{10}}{y}_{i}^{2} = {1.6158},\mathop{\sum }\limits_{{i = 1}}^{{10}}{x}_{i}{y}_{i} =\) 0.2474 .
+
+(1)估计该林区这种树木平均一棵的根部横截面积与平均一棵的材积量;
+
+(2)求该林区这种树木的根部横截面积与材积量的样本相关系数(精确到 0.01)；
+
+(3)现测量了该林区所有这种树木的根部横截面积， 并得到所有这种树木的根部横截面积总和为 \({186}{\mathrm{\;m}}^{2}\) . 已知树木的材积量与其根部横截面积近似成正比. 利用以上数据给出该林区这种树木的总材积量的估计值.
+
+附:相关系数 \(r = \frac{\mathop{\sum }\limits_{{i = 1}}^{n}\left( {{x}_{i} - \bar{x}}\right) \left( {{y}_{i} - \bar{y}}\right) }{\sqrt{\mathop{\sum }\limits_{{i = 1}}^{n}{\left( {x}_{i} - \bar{x}\right) }^{2}\mathop{\sum }\limits_{{i = 1}}^{n}{\left( {y}_{i} - \bar{y}\right) }^{2}}}\) ,
+
+\(\sqrt{1.896} \approx  {1.377}\) .
+
+20. (本小题满分 12 分) 已知椭圆 \(E\) 的中心为坐标原点, 对称轴为 \(x\) 轴、 \(y\) 轴,且过 \(A\left( {0, - 2}\right) ,B\left( {\frac{3}{2}, - 1}\right)\) 两点.
+
+(1)求 \(E\) 的方程；
+
+(2)设过点 \(P\left( {1, - 2}\right)\) 的直线交 \(E\) 于 \(M\) ， \(N\) 两点，过 \(M\) 且平行于 \(x\) 轴的直线与线段 \({AB}\) 交于点 \(T\) ，点 \(H\) 满足 \(\overrightarrow{MT} = \overrightarrow{TH}\) . 证明: 直线 \({HN}\) 过定点.
+
+21. (本小题满分 12 分) 已知函数 \(f\left( x\right)  = \ln \left( {1 + x}\right)  + {ax}{\mathrm{e}}^{-x}\) . (1)当 \(a = 1\) 时,求曲线 \(y = f\left( x\right)\) 在点 \(\left( {0,f\left( 0\right) }\right)\) 处的切线方程;
+
+(2)若 \(f\left( x\right)\) 在区间 \(\left( {-1,0}\right) ,\left( {0, + \infty }\right)\) 各恰有一个零点,求 \(a\) 的取值范围.
+
+(二) 选考题: 共 10 分. 请考生在第 22,23 题中任选一题作答. 如果多做,则按所做的第一题计分.
+
+食 22. (本小题满分 10 分) 选修 4-4: 坐标系与参数方程在直角坐标系 \({xOy}\) 中,曲线 \(C\) 的参数方程为 \(\left\{  {\begin{array}{l} x = \sqrt{3}\cos {2t}, \\  y = 2\sin t \end{array}\text{ ( }t}\right.\) 为参数). 以坐标原点为极点, \(x\) 轴正半轴为极轴建立极坐标系,已知直线 \(l\) 的极坐标方程为 \(\rho \sin \left( {\theta  + \frac{\pi }{3}}\right)  + m = 0\) .
+
+(1)写出 \(l\) 的直角坐标方程;
+
+(2)若 \(l\) 与 \(C\) 有公共点，求 \(m\) 的取值范围.
+
+823. (本小题满分 10 分) 选修 4-5 :不等式选讲
+
+已知 \(a,b,c\) 都是正数,且 \({a}^{\frac{3}{2}} + {b}^{\frac{3}{2}} + {c}^{\frac{3}{2}} = 1\) ,证明: (1) \({abc} \leq  \frac{1}{9}\) ;
+
+(2) \(\frac{a}{b + c} + \frac{b}{a + c} + \frac{c}{a + b} \leq  \frac{1}{2\sqrt{abc}}\) .
+
+\section*{卷 11-2022 年普通高等学校招生全国统一考试(全国甲卷) 数学(理科)}
+
+本试卷满分 150 分, 考试时间 120 分钟.
+
+ \circled{1}  刷卷提示:本卷第 4、22、23 题新高考不作要求.
+
+\section*{一、选择题(本大题共 12 小题, 每小题 5 分, 共 60 分. 在 每小题给出的四个选项中, 只有一项是符合题目要 求的)}
+
+1. 若 \(z =  - 1 + \sqrt{3}\mathrm{i}\) ,则 \(\frac{z}{z\bar{z} - 1} =\) ( )
+
+A. \(- 1 + \sqrt{3}\mathrm{i}\) B. \(- 1 - \sqrt{3}\mathrm{i}\)
+
+C. \(- \frac{1}{3} + \frac{\sqrt{3}}{3}\mathrm{i}\) D. \(- \frac{1}{3} - \frac{\sqrt{3}}{3}\mathrm{i}\)
+
+2. 某社区通过公益讲座以普及社区居民的垃圾分类知识. 为了解讲座效果, 随机抽取 10 位社区居民, 让他们在讲座前和讲座后各回答一份垃圾分类知识问卷, 这 10 位社区居民在讲座前和讲座后问卷答题的正确率如图:
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_76_68_854_470_215_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+则 ( )
+
+A. 讲座前问卷答题的正确率的中位数小于 70\%
+
+B. 讲座后问卷答题的正确率的平均数大于 85\%
+
+C. 讲座前问卷答题的正确率的标准差小于讲座后正确率的标准差
+
+D. 讲座后问卷答题的正确率的极差大于讲座前正确率的极差
+
+3. 设全集 \(U = \{  - 2, - 1,0,1,2,3\}\) ,集合 \(A = \{  - 1,2\} ,B = \; \left\{  {x \mid  {x}^{2} - {4x} + 3 = 0}\right\}\) ,则 \({\mathrm{C}}_{U}\left( {A \cup  B}\right)  =\) ( )
+
+A. \(\{ 1,3\}\) B. \(\{ 0,3\}\)
+
+C. \(\{  - 2,1\}\) D. \(\{  - 2,0\}\)
+
+14. 如图, 网格纸上绘制的是一个多面体的三视图, 网格小正方形的边长为 1, 则该多面体的体积为 ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_76_773_390_208_63_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_76_773_466_95_61_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+A. 8 B. 12 C. 16 D. 20
+
+5. 函数 \(y = \left( {{3}^{x} - {3}^{-x}}\right) \cos x\) 在区间 \(\left\lbrack  {-\frac{\pi }{2},\frac{\pi }{2}}\right\rbrack\) 的图像大致为 ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_76_647_672_171_120_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+A
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_76_919_669_166_122_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+B
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_76_648_830_168_120_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+C
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_76_920_827_166_123_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+D
+
+6. 当 \(x = 1\) 时,函数 \(f\left( x\right)  = a\ln x + \frac{b}{x}\) 取得最大值 -2,则 \({f}^{\prime }\left( 2\right)  =\) ( )
+
+A. -1 B. \(- \frac{1}{2}\) C. \(\frac{1}{2}\) D. 1
+
+7. 在长方体 \({ABCD} - {A}_{1}{B}_{1}{C}_{1}{D}_{1}\) 中,已知 \({B}_{1}D\) 与平面 \({ABCD}\) 和平面 \(A{A}_{1}{B}_{1}B\) 所成的角均为 \({30}^{ \circ  }\) ,则 ( )
+
+A. \({AB} = {2AD}\)
+
+B. \({AB}\) 与平面 \(A{B}_{1}{C}_{1}D\) 所成的角为 \({30}^{ \circ  }\)
+
+C. \({AC} = C{B}_{1}\)
+
+D. \({B}_{1}D\) 与平面 \(B{B}_{1}{C}_{1}C\) 所成的角为 \({45}^{ \circ  }\)
+
+8. 沈括的《梦溪笔谈》是中国古代科技史上的杰作，其中收录了计算圆弧长度的 “会圆术”. 如图, \(\overset{\text{ ⏜ }}{AB}\) 是以 \(O\) 为圆心, \({OA}\) 为半径的圆弧, \(C\) 是 \({AB}\) 的中点, \(D\) 在 \(\overset{\text{ ⏜ }}{AB}\) 上, \({CD} \bot  {AB}\) .
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_76_1008_1350_129_132_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+“会圆术” 给出 \(\overset{\text{ ⏜ }}{AB}\) 的弧长的近似值 \(s\) 的计算公式: \(s = \; {AB} + \frac{C{D}^{2}}{OA}\) . 当 \({OA} = 2,\angle {AOB} = {60}^{ \circ  }\) 时， \(s =\) ( )
+
+A. \(\frac{{11} - 3\sqrt{3}}{2}\) B. \(\frac{{11} - 4\sqrt{3}}{2}\)
+
+C. \(\frac{9 - 3\sqrt{3}}{2}\) D. \(\frac{9 - 4\sqrt{3}}{2}\)
+
+9. 甲、乙两个圆锥的母线长相等, 侧面展开图的圆心角之和为 \({2\pi }\) ,侧面积分别为 \({S}_{\text{ 甲 }}\) 和 \({S}_{\text{ 乙 }}\) ,体积分别为 \({V}_{\text{ 甲 }}\) 和 \({V}_{Z}\) . 若 \(\frac{{S}_{\text{ 甲 }}}{{S}_{Z}} = 2\) ,则 \(\frac{{V}_{\text{ 甲 }}}{{V}_{Z}} =\) ( )
+
+A. \(\sqrt{5}\) B. \(2\sqrt{2}\) C. \(\sqrt{10}\) D. \(\frac{5\sqrt{10}}{4}\)
+
+10. 椭圆 \(C : \frac{{x}^{2}}{{a}^{2}} + \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > b > 0}\right)\) 的左顶点为 \(A\) ,点 \(P,Q\) 均在 \(C\) 上,且关于 \(y\) 轴对称. 若直线 \({AP},{AQ}\) 的斜率之积为 \(\frac{1}{4}\) ,则 \(C\) 的离心率为 ( )
+
+A. \(\frac{\sqrt{3}}{2}\) B. \(\frac{\sqrt{2}}{2}\) C. \(\frac{1}{2}\) D. \(\frac{1}{3}\)
+
+11. 设函数 \(f\left( x\right)  = \sin \left( {{\omega x} + \frac{\pi }{3}}\right)\) 在区间 \(\left( {0,\pi }\right)\) 恰有三个极值点、两个零点,则 \(\omega\) 的取值范围是 ( )
+
+A. \(\left\lbrack  {\frac{5}{3},\frac{13}{6}}\right)\) B. \(\left\lbrack  {\frac{5}{3},\frac{19}{6}}\right)\)
+
+C. \(\left( {\frac{13}{6},\frac{8}{3}}\right\rbrack\) D. \(\left( {\frac{13}{6},\frac{19}{6}}\right\rbrack\)
+
+12. 已知 \(a = \frac{31}{32},b = \cos \frac{1}{4},c = 4\sin \frac{1}{4}\) ,则 ( )
+
+A. \(c > b > a\) B. \(b > a > c\)
+
+C. \(a > b > c\) D. \(a > c > b\)
+
+\section*{二、填空题(本大题共 4 小题, 每小题 5 分, 共 20 分)}
+
+13. 设向量 \(\mathbf{a},\mathbf{b}\) 的夹角的余弦值为 \(\frac{1}{3}\) ，且 \(\left| \mathbf{a}\right|  = 1,\left| \mathbf{b}\right|  = 3\) ， 则 \(\left( {{2a} + b}\right)  \cdot  b =\) \_\_\_\_\_.
+
+14. 若双曲线 \({y}^{2} - \frac{{x}^{2}}{{m}^{2}} = 1\left( {m > 0}\right)\) 的渐近线与圆 \({x}^{2} + {y}^{2} - \; {4y} + 3 = 0\) 相切,则 \(m =\)
+
+15. 从正方体的 8 个顶点中任选 4 个,则这 4 个点在同一个平面的概率为\_\_\_\_\_.
+
+16. 已知 \(\bigtriangleup {ABC}\) 中,点 \(D\) 在边 \({BC}\) 上, \(\angle {ADB} = {120}^{ \circ  },{AD} =\) 2, \({CD} = {2BD}\) . 当 \(\frac{AC}{AB}\) 取得最小值时， \({BD} =\) \_\_\_\_\_.
+
+\section*{三、解答题(共 70 分. 解答应写出文字说明、证明过程或 演算步骤. 第 17\textasciitilde 21 题为必考题，每个试题考生都必 须作答. 第 22,23 题为选考题,考生根据要求作答)}
+
+(一) 必考题: 共 60 分.
+
+17. (本小题满分 12 分) 记 \({S}_{n}\) 为数列 \(\left\{  {a}_{n}\right\}\) 的前 \(n\) 项和. 已知 \(\frac{2{S}_{n}}{n} + n = 2{a}_{n} + 1\) .
+
+(1)证明: \(\left\{  {a}_{n}\right\}\) 是等差数列；
+
+(2)若 \({a}_{4},{a}_{7},{a}_{9}\) 成等比数列,求 \({S}_{n}\) 的最小值.
+
+18. (本小题满分 12 分) 在四棱锥 \(P - {ABCD}\) 中, \({PD} \bot\) 底面 \({ABCD},{CD}//{AB},{AD} = {DC} = {CB} = 1,{AB} = 2,{DP} = \sqrt{3}\) .
+
+(1)证明: \({BD}\bot {PA}\) ；
+
+(2)求 \({PD}\) 与平面 \({PAB}\) 所成的角的正弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_77_460_186_157_145_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+19. (本小题满分 12 分) 甲、乙两个学校进行体育比赛, 比赛共设三个项目, 每个项目胜方得 10 分, 负方得 0 分, 没有平局. 三个项目比赛结束后, 总得分高的学校获得冠军. 已知甲学校在三个项目中获胜的概率分别为0.5,0.4,0.8,各项目的比赛结果相互独立.
+
+(1)求甲学校获得冠军的概率；
+
+(2)用 \(X\) 表示乙学校的总得分，求 \(X\) 的分布列与期望.
+
+20. (本小题满分 12 分) 设抛物线 \(C : {y}^{2} = {2px}\left( {p > 0}\right)\) 的焦点为 \(F\) ,点 \(D\left( {p,0}\right)\) ,过 \(F\) 的直线交 \(C\) 于 \(M,N\) 两点. 当直线 \({MD}\) 垂直于 \(x\) 轴时, \(\left| {MF}\right|  = 3\) .
+
+(1)求 \(C\) 的方程；
+
+(2)设直线 \({MD},{ND}\) 与 \(C\) 的另一个交点分别为 \(A,B\) ， 记直线 \({MN},{AB}\) 的倾斜角分别为 \(\alpha ,\beta\) . 当 \(\alpha  - \beta\) 取得最大值时,求直线 \({AB}\) 的方程.
+
+21. (本小题满分 12 分) 已知函数 \(f\left( x\right)  = \frac{{\mathrm{e}}^{x}}{x} - \ln x + x - a\) .
+
+(1)若 \(f\left( x\right)  \geq  0\) ，求 \(a\) 的取值范围；
+
+(2)证明:若 \(f\left( x\right)\) 有两个零点 \({x}_{1},{x}_{2}\) ，则 \({x}_{1}{x}_{2} < 1\) .
+
+(二) 选考题: 共 10 分. 请考生在第 22,23 题中任选一题作答. 如果多做, 则按所做的第一题计分.
+
+血22. (本小题满分 10 分) 选修 4-4: 坐标系与参数方程在直角坐标系 \({xOy}\) 中,曲线 \({C}_{1}\) 的参数方程为 \(\left\{  {\begin{array}{l} x = \frac{2 + t}{6}, \\  y = \sqrt{t} \end{array}\left( {t\text{ 为参数 }}\right) ,\text{ 曲线 }{C}_{2}}\right.\) 的参数方程为 \(\left\{  {\begin{array}{l} x =  - \frac{2 + s}{6}, \\  y =  - \sqrt{s} \end{array}\left( {s\text{ 为参数 }}\right) .}\right.\)
+
+(1)写出 \({C}_{1}\) 的普通方程；
+
+(2)以坐标原点为极点, \(x\) 轴正半轴为极轴建立极坐标系,曲线 \({C}_{3}\) 的极坐标方程为 \(2\cos \theta  - \sin \theta  = 0\) , 求 \({C}_{3}\) 与 \({C}_{1}\) 交点的直角坐标,及 \({C}_{3}\) 与 \({C}_{2}\) 交点的直角坐标.
+
+自23. (本小题满分 10 分) 选修 4-5: 不等式选讲
+
+已知 \(a,b,c\) 均为正数,且 \({a}^{2} + {b}^{2} + 4{c}^{2} = 3\) ,证明: (1) \(a + b + {2c} \leq  3\) ；
+
+(2)若 \(b = {2c}\) ，则 \(\frac{1}{a} + \frac{1}{c} \geq  3\) .
+
+\section*{卷 12.2022 年普通高等学校招生全国统一考试(北京卷) 答案见 D59 数 学}
+
+本试卷满分 150 分, 考试时间 120 分钟.
+
+\section*{第一部分 (选择题 共 40 分)}
+
+\section*{一、选择题(本大题共 10 小题, 每小题 4 分, 共 40 分. 在 每小题给出的四个选项中, 只有一项是符合题目要 求的)}
+
+1. 已知全集 \(U = \{ x \mid   - 3 < x < 3\}\) ，集合 \(A = \{ x \mid   - 2 < x \leq  1\}\) ，则 \({\complement }_{U}A =\) ( )
+
+A. \(( - 2,1\rbrack\) B. \(\left( {-3, - 2}\right)  \cup  \lbrack 1,3)\)
+
+C. \(\lbrack  - 2,1)\) D. \(\left( {-3, - 2\rbrack \cup (1,3}\right)\)
+
+2. 若复数 \(z\) 满足 \(\mathrm{i} \cdot  z = 3 - 4\mathrm{i}\) ,则 \(\left| z\right|  =\) ( )
+
+A. 1 B. 5 C. 7 D. 25
+
+3. 若直线 \({2x} + y - 1 = 0\) 是圆 \({\left( x - a\right) }^{2} + {y}^{2} = 1\) 的一条对称轴, 则 \(a =\) ( )
+
+A. \(\frac{1}{2}\) B. \(- \frac{1}{2}\) C. 1 D. -1
+
+4. 已知函数 \(f\left( x\right)  = \frac{1}{1 + {2}^{x}}\) ,则对任意实数 \(x\) ,有 ( )
+
+A. \(f\left( {-x}\right)  + f\left( x\right)  = 0\) B. \(f\left( {-x}\right)  - f\left( x\right)  = 0\)
+
+C. \(f\left( {-x}\right)  + f\left( x\right)  = 1\) D. \(f\left( {-x}\right)  - f\left( x\right)  = \frac{1}{3}\)
+
+5. 已知函数 \(f\left( x\right)  = {\cos }^{2}x - {\sin }^{2}x\) ,则 ( )
+
+A. \(f\left( x\right)\) 在 \(\left( {-\frac{\pi }{2}, - \frac{\pi }{6}}\right)\) 上单调递减
+
+B. \(f\left( x\right)\) 在 \(\left( {-\frac{\pi }{4},\frac{\pi }{12}}\right)\) 上单调递增
+
+C. \(f\left( x\right)\) 在 \(\left( {0,\frac{\pi }{3}}\right)\) 上单调递减
+
+D. \(f\left( x\right)\) 在 \(\left( {\frac{\pi }{4},\frac{7\pi }{12}}\right)\) 上单调递增
+
+6. 设 \(\left\{  {a}_{n}\right\}\) 是公差不为 0 的无穷等差数列,则“ \(\left\{  {a}_{n}\right\}\) 为递增数列”是“存在正整数 \({N}_{0}\) ,当 \(n > {N}_{0}\) 时, \({a}_{n} > 0\) ” 的 ( )
+
+A. 充分而不必要条件 B. 必要而不充分条件
+
+C. 充分必要条件 D. 既不充分也不必要条件
+
+7. 在北京冬奥会上，国家速滑馆“冰丝带”使用高效环保的二氧化碳跨临界直冷制冰技术, 为实现绿色冬奥作出了贡献. 如图描述了一定条件下二氧化碳所处的状态与 \(T\) 和 \(\lg P\) 的关系,其中 \(T\) 表示温度,单位是 \(\mathrm{K}\) ; \(P\) 表示压强,单位是 bar. 下列结论中正确的是 ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_78_740_398_246_197_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+A. 当 \(T = {220},P = {1026}\) 时,二氧化碳处于液态
+
+B. 当 \(T = {270},P = {128}\) 时,二氧化碳处于气态
+
+C. 当 \(T = {300},P = {9987}\) 时,二氧化碳处于超临界状态
+
+D. 当 \(T = {360},P = {729}\) 时,二氧化碳处于超临界状态
+
+8. 若 \({\left( 2x - 1\right) }^{4} = {a}_{4}{x}^{4} + {a}_{3}{x}^{3} + {a}_{2}{x}^{2} + {a}_{1}x + {a}_{0}\) ,则 \({a}_{0} + {a}_{2} + {a}_{4} =\) ( )
+
+A. 40 B. 41 C. -40 D. -41
+
+9. 已知正三棱锥 \(P - {ABC}\) 的六条棱长均为 \(6,S\) 是 \(\bigtriangleup {ABC}\) 及其内部的点构成的集合. 设集合 \(T = \{ Q \in  S \mid  {PQ} \leq  5\}\) ,则 \(T\) 表示的区域的面积为 ( )
+
+A. \(\frac{3\pi }{4}\) B. \(\pi\) C. \({2\pi }\) D. \({3\pi }\)
+
+10. 在 \(\bigtriangleup {ABC}\) 中, \({AC} = 3,{BC} = 4,\angle C = {90}^{ \circ  }.P\) 为 \(\bigtriangleup {ABC}\) 所在平面内的动点,且 \({PC} = 1\) ,则 \(\overrightarrow{PA} \cdot  \overrightarrow{PB}\) 的取值范围是 ( )
+
+A. \(\left\lbrack  {-5,3}\right\rbrack\) B. \(\left\lbrack  {-3,5}\right\rbrack\)
+
+C. \(\left\lbrack  {-6,4}\right\rbrack\) D. \(\left\lbrack  {-4,6}\right\rbrack\)
+
+\section*{第二部分 (非选择题 共 110 分)}
+
+\section*{二、填空题(本大题共 5 小题, 每小题 5 分, 共 25 分. 把 答案填在题中的横线上)}
+
+11. 函数 \(f\left( x\right)  = \frac{1}{x} + \sqrt{1 - x}\) 的定义域是\_\_\_\_\_.
+
+12. 已知双曲线 \({y}^{2} + \frac{{x}^{2}}{m} = 1\) 的渐近线方程为 \(y =  \pm  \frac{\sqrt{3}}{3}x\) ,则 \(m =\)
+
+13. 若函数 \(f\left( x\right)  = A\sin x - \sqrt{3}\cos x\) 的一个零点为 \(\frac{\pi }{3}\) ,则 \(A =\) \_\_\_\_\_； \(f\left( \frac{\pi }{12}\right)  =\) \_\_\_\_\_.
+
+14. 设函数 \(f\left( x\right)  = \left\{  \begin{array}{l}  - {ax} + 1,x < a, \\  {\left( x - 2\right) }^{2},x \geq  a. \end{array}\right.\) 若 \(f\left( x\right)\) 存在最小值,则 \(a\) 的一个取值为\_\_\_\_\_； \(a\) 的最大值为\_\_\_\_\_.
+
+15. 已知数列 \(\left\{  {a}_{n}\right\}\) 的各项均为正数,其前 \(n\) 项和 \({S}_{n}\) 满足 \({a}_{n} \cdot  {S}_{n} = 9\left( {n = 1,2,\cdots }\right)\) . 给出下列四个结论:
+
+ \circled{1}  \(\left\{  {a}_{n}\right\}\) 的第 2 项小于 3 ； \circled{2}  \(\left\{  {a}_{n}\right\}\) 为等比数列； \circled{3}  \(\left\{  {a}_{n}\right\}\) 为递减数列;  \circled{4}  \(\left\{  {a}_{n}\right\}\) 中存在小于 \(\frac{1}{100}\) 的项.
+
+其中所有正确结论的序号是\_\_\_\_\_.
+
+\section*{三、解答题(本大题共 6 小题, 共 85 分. 解答应写出文字 说明、证明过程或演算步骤)}
+
+16. (本小题满分 13 分) 在 \(\bigtriangleup {ABC}\) 中, \(\sin {2C} = \sqrt{3}\sin C\) .
+
+(1)求 \(\angle C\) ；
+
+(2)若 \(b = 6\) ，且 \(\bigtriangleup  {ABC}\) 的面积为 \(6\sqrt{3}\) ，求 \(\bigtriangleup  {ABC}\) 的周长.
+
+17. (本小题满分 14 分) 如图,在三棱柱 \({ABC} - {A}_{1}{B}_{1}{C}_{1}\) 中,侧面 \({BC}{C}_{1}{B}_{1}\) 为正方形,平面 \({BC}{C}_{1}{B}_{1} \bot\) 平面 \({AB}{B}_{1}{A}_{1},{AB} = {BC} = 2,M,N\) 分别为 \({A}_{1}{B}_{1},{AC}\) 的中点.
+
+(1)求证: \({MN}//\) 平面 \({BC}{C}_{1}{B}_{1}\) ；
+
+(2)再从条件 \circled{1} 、条件 \circled{2} 这两个条件中选择一个作为已知,求直线 \({AB}\) 与平面 \({BMN}\) 所成角的正弦值.
+
+条件 \circled{1} : \({AB}\bot {MN}\) ；
+
+条件 \circled{2} : \({BM} = {MN}\) .
+
+注:如果选择条件 \circled{1} 和条件 \circled{2} 分别解答，按第一个解答计分.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_78_2057_378_204_185_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+18. (本小题满分 13 分) 在校运动会上,只有甲、乙、丙三名同学参加铅球比赛,比赛成绩达到 \({9.50}\mathrm{\;m}\) 以上 (含 \({9.50}\mathrm{\;m}\) ) 的同学将获得优秀奖. 为预测获得优秀奖的人数及冠军得主，收集了甲、乙、丙以往的比赛成绩，并整理得到如下数据(单位:m):
+
+甲:9.80,9.70,9.55,9.54,9.48,9.42,9.40,9.35, 9.30,9.25;
+
+乙:9.78,9.56,9.51,9.36,9.32,9.23;
+
+丙:9.85,9.65,9.20,9.16.
+
+假设用频率估计概率, 且甲、乙、丙的比赛成绩相互独立.
+
+(1)估计甲在校运动会铅球比赛中获得优秀奖的概率;
+
+(2)设 \(X\) 是甲、乙、丙在校运动会铅球比赛中获得优秀奖的总人数,估计 \(X\) 的数学期望 \({EX}\) ;
+
+(3)在校运动会铅球比赛中，甲、乙、丙谁获得冠军的概率估计值最大? (结论不要求证明)
+
+19. (本小题满分 15 分) 已知椭圆 \(E : \frac{{x}^{2}}{{a}^{2}} + \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > b > 0}\right)\) 的一个顶点为 \(A\left( {0,1}\right)\) ,焦距为 \(2\sqrt{3}\) .
+
+(1)求椭圆 \(E\) 的方程；
+
+(2)过点 \(P\left( {-2,1}\right)\) 作斜率为 \(k\) 的直线与椭圆 \(E\) 交于不同的两点 \(B,C\) ,直线 \({AB},{AC}\) 分别与 \(x\) 轴交于点 \(M,N\) . 当 \(\left| {MN}\right|  = 2\) 时,求 \(k\) 的值.
+
+20. (本小题满分 15 分) 已知函数 \(f\left( x\right)  = {\mathrm{e}}^{x}\ln \left( {1 + x}\right)\) .
+
+(1)求曲线 \(y = f\left( x\right)\) 在点 \(\left( {0,f\left( 0\right) }\right)\) 处的切线方程；
+
+(2) 设 \(g\left( x\right)  = {f}^{\prime }\left( x\right)\) ,讨论函数 \(g\left( x\right)\) 在 \(\lbrack 0, + \infty )\) 上的单调性;
+
+(3) 证明: 对任意的 \(s,t \in  \left( {0, + \infty }\right)\) ,有 \(f\left( {s + t}\right)  > \; f\left( s\right)  + f\left( t\right)\) .
+
+21. (本小题满分 15 分) 已知 \(Q : {a}_{1},{a}_{2},\cdots ,{a}_{k}\) 为有穷整数数列. 给定正整数 \(m\) ,若对任意的 \(n \in  \{ 1,2,\cdots\) , \(m\}\) ,在 \(Q\) 中存在 \({a}_{i},{a}_{i + 1},{a}_{i + 2},\cdots ,{a}_{i + j}\left( {j \geq  0}\right)\) ,使得 \({a}_{i} + \; {a}_{i + 1} + {a}_{i + 2} + \cdots  + {a}_{i + j} = n\) ,则称 \(Q\) 为 \(m\) -连续可表数列.
+
+(1)判断 \(Q : {2,1,4}\) 是否为 5-连续可表数列? 是否为 6-连续可表数列? 说明理由.
+
+(2)若 \(Q : {a}_{1},{a}_{2},\cdots ,{a}_{k}\) 为 8-连续可表数列,求证: \(k\) 的最小值为 4 .
+
+(3)若 \(Q : {a}_{1},{a}_{2},\cdots ,{a}_{k}\) 为 20-连续可表数列，且 \({a}_{1} + \; {a}_{2} + \cdots  + {a}_{k} < {20}\) ,求证: \(k \geq  7\) .
+
+\section*{卷 13-2022 年普通高等学校招生全国统一考试(天津卷) 数 学}
+
+本试卷分第 I 卷和第 II 卷两部分. 本卷满分 150 分, 考试时间 120 分钟.
+
+\section*{第 I 卷}
+
+\section*{一、选择题(本大题共 9 小题, 每小题 5 分, 共 45 分. 在 每小题给出的四个选项中, 只有一项是符合题目要 求的)}
+
+1. 设全集 \(U = \{  - 2, - 1,0,1,2\}\) ，集合 \(A = \{ 0,1,2\} ,B = \; \{  - 1,2\}\) ,则 \(A \cap  \left( {{\complement }_{U}B}\right)  =\) ( )
+
+A. \(\{ 0,1\}\) B. \(\{ 0,1,2\}\)
+
+C. \(\{  - 1,1,2\}\) D. \(\{  - 1,0,1,2\}\)
+
+2. “ \(x\) 为整数” 是 “ \({2x} + 1\) 为整数” 的 ( )
+
+A. 充分不必要条件
+
+B. 必要不充分条件
+
+C. 充要条件
+
+D. 既不充分也不必要条件
+
+3. 函数 \(y = \frac{\left| {x}^{2} - 1\right| }{x}\) 的图像大致为 ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_80_46_1149_131_126_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+A
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_80_289_1145_133_129_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+B
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_80_47_1348_131_131_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+C
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_80_289_1354_135_124_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+D
+
+4. 将 1916 年到 2015 年的全球年平均气温(单位: \({}^{ \circ  }\mathrm{C}\) ), 共 100 个数据, 分成 6 组: [13.55, 13.75), [13.75, 13.95),[13.95,14.15),[14.15,14.35),[14.35, 14. 55),[14.55,14.75],并整理得到如下的频率分布直方图, 则全球年平均气温在区间 \(\left\lbrack  {{14.35},{14.75}}\right\rbrack\) 内的有 ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_80_635_527_460_284_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+A. 22 年 B. 23 年 C. 25 年 D. 35 年
+
+5. 设 \(a = {2}^{0.7},b = {\left( \frac{1}{3}\right) }^{0.7},c = {\log }_{2}\frac{1}{3}\) ,则 \(a,b,c\) 的大小关系为 ( )
+
+A. \(a < b < c\) B. \(c < a < b\) C. \(b < c < a\) D. \(c < b < a\)
+
+6. 化简 \(\left( {2{\log }_{4}3 + {\log }_{8}3}\right) \left( {{\log }_{3}2 + {\log }_{9}2}\right)  =\) ( )
+
+A. 1
+
+B. \(\frac{5}{4}\) C. 2
+
+D. \(\frac{5}{2}\)
+
+7. 已知双曲线 \(\frac{{x}^{2}}{{a}^{2}} - \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > 0,b > 1}\right)\) 的左、右焦点分别为 \({F}_{1},{F}_{2}\) ,抛物线 \({y}^{2} = 4\sqrt{5}x\) 的准线 \(l\) 经过 \({F}_{1}\) ,且 \(l\) 与双曲线的一条渐近线交于点 \(A\) . 若 \(\angle {F}_{1}{F}_{2}A = \frac{\pi }{4}\) ,则双曲线的方程为 ( )
+
+A. \(\frac{{x}^{2}}{16} - \frac{{y}^{2}}{4} = 1\) B. \(\frac{{x}^{2}}{4} - \frac{{y}^{2}}{16} = 1\)
+
+C. \(\frac{{x}^{2}}{4} - {y}^{2} = 1\) D. \({x}^{2} - \frac{{y}^{2}}{4} = 1\)
+
+8. 十字歇山顶是中国古代建筑屋顶的经典样式之一, 图 1 中的故宫角楼的顶部即为十字歇山顶. 其上部可视为由两个相同的直三棱柱交叠而成的几何体 (图 2). 这两个直三棱柱有一个公共侧面 \({ABCD}\) . 在底面 \({BCE}\) 中,若 \({BE} = {CE} = 3,\angle {BEC} = {120}^{ \circ  }\) ,则该几何体的体积为 ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_80_1181_303_221_168_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+图 1
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_80_1416_306_275_162_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+图 2
+
+A. \(\frac{27}{2}\) B. \(\frac{{27}\sqrt{3}}{2}\) C. 27 D. \({27}\sqrt{3}\)
+
+9. 关于函数 \(f\left( x\right)  = \frac{1}{2}\sin {2x}\) ,给出下列结论:
+
+ \circled{1}  \(f\left( x\right)\) 的最小正周期是 \({2\pi }\) ；
+
+ \circled{2}  \(f\left( x\right)\) 在区间 \(\left\lbrack  {-\frac{\pi }{4},\frac{\pi }{4}}\right\rbrack\) 上单调递增；
+
+ \circled{3}  当 \(x \in  \left\lbrack  {-\frac{\pi }{6},\frac{\pi }{3}}\right\rbrack\) 时， \(f\left( x\right)\) 的取值范围为 \(\left\lbrack  {-\frac{\sqrt{3}}{4},\frac{\sqrt{3}}{4}}\right\rbrack\) ；  \circled{4}  \(f\left( x\right)\) 的图像可以由函数 \(g\left( x\right)  = \frac{1}{2}\sin \left( {{2x} + \frac{\pi }{4}}\right)\) 的图像向左平移 \(\frac{\pi }{8}\) 个单位长度得到.
+
+其中正确结论的个数为 ( )
+
+A. 1 B. 2 C. 3 D. 4
+
+\section*{第 II 卷}
+
+二、填空题(本大题共 6 小题, 每小题 5 分, 共 30 分. 试题中包含两个空的, 答对 1 个的给 3 分, 全部答对的给 5 分)
+
+10. 已知 \(\mathrm{i}\) 是虚数单位，化简 \(\frac{{11} - 3\mathrm{i}}{1 + 2\mathrm{i}}\) 的结果为\_\_\_\_\_.
+
+11. 在 \({\left( \sqrt{x} + \frac{3}{{x}^{2}}\right) }^{5}\) 的展开式中,常数项是\_\_\_\_\_.
+
+12. 若直线 \(x - y + m = 0\left( {m > 0}\right)\) 被圆 \({\left( x - 1\right) }^{2} + {\left( y - 1\right) }^{2} = 3\) 截得的弦长等于 \(m\) ，则 \(m\) 的值为\_\_\_\_\_.
+
+13. 现有 52 张扑克牌(去掉大小王)，每次取一张，取后不放回,则两次都抽到 A 的概率为\_\_\_\_\_；在第一次抽到 A 的条件下，第二次也抽到 A 的概率是\_\_\_\_\_.
+
+14. 在 \(\bigtriangleup {ABC}\) 中,点 \(D\) 为 \({AC}\) 的中点,点 \(E\) 满足 \(\overrightarrow{CB} = \; 2\overrightarrow{BE}\) . 记 \(\overrightarrow{CA} = \mathbf{a},\overrightarrow{CB} = \mathbf{b}\) ,用 \(\mathbf{a},\mathbf{b}\) 表示 \(\overrightarrow{DE} =\) \_\_\_\_\_；若 \({AB} \bot  {DE}\) ，则 \(\angle {ACB}\) 的最大值为\_\_\_\_\_.
+
+15. 设 \(a \in  \mathbf{R}\) . 对任意实数 \(x\) ,用 \(f\left( x\right)\) 表示 \(\left| x\right|  - 2,{x}^{2} - {ax} + \; {3a} - 5\) 中的较小者. 若函数 \(f\left( x\right)\) 至少有 3 个零点,则 \(a\) 的取值范围为\_\_\_\_\_.
+
+\section*{三、解答题(本大题共 5 小题, 共 75 分. 解答应写出文字 说明、证明过程或演算步骤)}
+
+16. (本小题满分 14 分) 在 \(\bigtriangleup {ABC}\) 中,角 \(A,B,C\) 所对的边分别为 \(a,b,c\) . 已知 \(a = \sqrt{6},b = {2c},\cos A =  - \frac{1}{4}\) .
+
+(1)求 \(c\) 的值；
+
+(2)求 \(\sin B\) 的值；
+
+(3)求 \(\sin \left( {{2A} - B}\right)\) 的值.
+
+17. (本小题满分 15 分) 如图,在直三棱柱 \({ABC} - {A}_{1}{B}_{1}{C}_{1}\) 中, \({AC} \bot  {AB}\) ,点 \(D,E,F\) 分别为 \({A}_{1}{B}_{1},A{A}_{1},{CD}\) 的中点, \({AB} = {AC} = A{A}_{1} = 2\) .
+
+(1)求证: \({EF}//\) 平面 \({ABC}\) ；
+
+(2)求直线 \({BE}\) 与平面 \(C{C}_{1}D\) 所成角的正弦值；
+
+(3)求平面 \({A}_{1}{CD}\) 与平面 \(C{C}_{1}D\) 夹角的余弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_81_390_330_228_219_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+18. (本小题满分 15 分) 设 \(\left\{  {a}_{n}\right\}\) 为等差数列, \(\left\{  {b}_{n}\right\}\) 为等比数列,且 \({a}_{1} = {b}_{1} = {a}_{2} - {b}_{2} = {a}_{3} - {b}_{3} = 1\) .
+
+(1)求 \(\left\{  {a}_{n}\right\}\) 和 \(\left\{  {b}_{n}\right\}\) 的通项公式；
+
+(2)记 \(\left\{  {a}_{n}\right\}\) 的前 \(n\) 项和为 \({S}_{n}\) . 求证: \(\left( {{S}_{n + 1} + {a}_{n + 1}}\right) {b}_{n} = \; {S}_{n + 1}{b}_{n + 1} - {S}_{n}{b}_{n};\)
+
+(3) 求 \(\mathop{\sum }\limits_{{k = 1}}^{{2n}}\left\lbrack  {{a}_{k + 1} - {\left( -1\right) }^{k}{a}_{k}}\right\rbrack  {b}_{k}\) .
+
+19. (本小题满分 15 分) 椭圆 \(\frac{{x}^{2}}{{a}^{2}} + \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > b > 0}\right)\) 的右焦点 \(F\) 、右顶点 \(A\) 和上顶点 \(B\) 满足 \(\frac{\left| BF\right| }{\left| AB\right| } = \frac{\sqrt{3}}{2}\) .
+
+(1)求椭圆的离心率；
+
+(2)直线 \(l\) 与椭圆有唯一公共点 \(M\) ,与 \(y\) 轴相交于点 \(N\left( {N\text{ 异于 }M}\right)\) . 记 \(O\) 为原点,若 \(\left| {OM}\right|  = \left| {ON}\right|\) ,且 \(\bigtriangleup {MON}\) 的面积为 \(\sqrt{3}\) ，求椭圆的方程.
+
+20. (本小题满分 16 分) 已知 \(a,b \in  \mathbf{R}\) ,函数 \(f\left( x\right)  = {\mathrm{e}}^{x} - \; a\sin x,g\left( x\right)  = b\sqrt{x}.\)
+
+(1)求曲线 \(y = f\left( x\right)\) 在点 \(\left( {0,f\left( 0\right) }\right)\) 处的切线方程；
+
+(2)若曲线 \(y = f\left( x\right)\) 与 \(y = g\left( x\right)\) 有公共点,
+
+( i ) 当 \(a = 0\) 时,求 \(b\) 的取值范围;
+
+( ii ) 求证: \({a}^{2} + {b}^{2} > \mathrm{e}\) .
+
+卷 14-2022 年普通高等学校招生全国统一考试(上海卷)
+
+\section*{数 学}
+
+本试卷满分 150 分, 考试时间 120 分钟.
+
+一、填空题:本题共 12 小题, 第 1\textasciitilde 6 题每小题 4 分, 第 7\textasciitilde 12 题每小题 5 分，共 54 分。
+
+1. 已知复数 \(z = 1 + \mathrm{i}\) (其中 \(\mathrm{i}\) 为虚数单位),则 \(2\bar{z} =\) \_\_\_\_\_.
+
+2. 双曲线 \(\frac{{x}^{2} - {y}^{2}}{9} = 1\) 的实轴长为\_\_\_\_\_.
+
+3. 函数 \(y = {\cos }^{2}x - {\sin }^{2}x + 1\) 的最小正周期为\_\_\_\_\_.
+
+4. 设 \(a\) 为常数,若行列式 \(\left| \begin{array}{ll} a & 1 \\  3 & 2 \end{array}\right|\) 的值与行列式 \(\left| \begin{array}{ll} a & 0 \\  4 & 1 \end{array}\right|\) 的值相等，则 \(a =\) \_\_\_\_\_.
+
+5. 若圆柱的高为 4，底面积为 \({9\pi }\) ，则该圆柱的侧面积为\_\_\_\_\_.
+
+6. 若实数 \(x,y\) 满足 \(x - y \leq  0,x + y - 1 \geq  0\) ,则 \(z = x + {2y}\) 的最小值为\_\_\_\_\_.
+
+7. 在 \({\left( 3 + x\right) }^{n}\) 的二项展开式中,若 \({x}^{2}\) 的系数是常数项的 5 倍,则 \(n =\)
+
+8. 设 \(a\) 为常数,若函数 \(y = \left\{  \begin{array}{l} {a}^{2}x - 1,x < 0, \\  x + a,x > 0 \end{array}\right.\) 为奇函数,则 \(a =\) \_\_\_\_\_.
+
+9. 为了检测学生的身体素质指标, 需从游泳类 1 项, 球类 3 项, 田径类 4 项, 共 8 项项目中随机抽取 4 项进行检测，每一类都被抽到的概率为\_\_\_\_\_. (结果用最简分数表示)
+
+10. 已知等差数列 \(\left\{  {a}_{n}\right\}\) 的公差不为零, \({S}_{n}\) 为其前 \(n\) 项和. 若 \({S}_{5} = 0\) ,则 \({S}_{1},{S}_{2},\cdots ,{S}_{100}\) 这 100 个数中所有不同数值的个数为\_\_\_\_\_.
+
+11. 已知平面非零向量 \(\mathbf{a},\mathbf{b},\mathbf{c}\) 的模均为 \(\lambda\) ,若 \(\mathbf{a} \cdot  \mathbf{b} = 0,\mathbf{a} \cdot \; \mathbf{c} = 2,\mathbf{b} \cdot  \mathbf{c} = 1\) ,则 \(\lambda  =\) \_\_\_\_\_.
+
+12. 设函数 \(f\left( x\right)\) ，定义域为 \(\lbrack 0, + \infty )\) ，值域为 \(A\) ，且对定义域中任意实数 \(x\) ， \(f\left( x\right)  = f\left( \frac{1}{x + 1}\right)\) 均成立. 若 \(\left\{  {y \mid  y = f\left( x\right) ,x \in  }\right. \; \left\lbrack  {0,a}\right\rbrack  \}  = A\) ,则实数 \(a\) 的取值范围是
+
+二、选择题:本题共有 4 小题, 每小题 5 分, 共 20 分。
+
+13. 若集合 \(A = \lbrack  - 1,2),B = \mathbf{Z}\) ,则 \(A \cap  B =\) ( )
+
+A. \(\{  - 2, - 1,0,1\}\) B. \(\{  - 1,0,1\}\)
+
+C. \(\{  - 1,0\}\) D. \(\{  - 1\}\)
+
+14. 若实数 \(a,b\) 满足 \(a > b > 0\) ,则下列不等式中,恒成立的是 ( )
+
+A. \(a + b > 2\sqrt{ab}\) B. \(a + b < 2\sqrt{ab}\)
+
+C. \(\frac{a}{2} + {2b} > 2\sqrt{ab}\) D. \(\frac{a}{2} + {2b} < 2\sqrt{ab}\)
+
+15. 如图,在正方体 \({ABCD} - {A}_{1}{B}_{1}{C}_{1}{D}_{1}\) 中, \(P,Q,R,S\) 分别为棱 \({AB},{BC},B{B}_{1},{CD}\) 的中点,连接 \({A}_{1}S,{B}_{1}D\) . 对于空间任意两点 \(M,N\) ,若线段 \({MN}\) 上不存在也在线段 \({A}_{1}S,{B}_{1}D\) 上的点,则称 \(M,N\) 两点 “可视”,下列选项中与点 \({D}_{1}\) “可视”的点为 ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_82_774_896_211_194_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+A. 点 \(P\) B. 点 \(B\)
+
+C. 点 \(R\) D. 点 \(Q\)
+
+16. 在平面直角坐标系中,设点集 \(\Omega  = \left\{  {\left( {x,y}\right)  \mid  {\left( x - k\right) }^{2} + }\right. \; {\left( y - {k}^{2}\right) }^{2} = 4\left| k\right| ,k \in  \mathbf{Z}\}\) ,有结论:
+
+ \circled{1} 存在直线 \(l\) ，使得 \(\Omega\) 中不存在点在 \(l\) 上，但存在点在 \(l\) 两侧;
+
+ \circled{2} 存在直线 \(l\) ，使得 \(\Omega\) 中存在无数个点在 \(l\) 上. 关于以上两个结论,正确的判断是 ( )
+
+A.  \circled{1} 成立， \circled{2} 成立 B.  \circled{1} 成立， \circled{2} 不成立
+
+C.  \circled{1} 不成立， \circled{2} 成立 D.  \circled{1} 不成立， \circled{2} 不成立
+
+三、解答题:共 76 分。解答应写出文字说明、证明过程或演算步骤。
+
+17. (14 分) 如图,已知三棱锥 \(P - {ABC}\) ,底面 \({ABC}\) 为等边三角形, \(O\) 为 \({AC}\) 的中点, \({AP} = {AC} = 2\) ,且 \({PO} \bot\) 底面 \({ABC}\) .
+
+(1)求三棱锥 \(P - {ABC}\) 的体积 \(V\) ；
+
+(2)若 \(M\) 为 \({BC}\) 的中点，求 \({PM}\) 与平面 \({PAC}\) 所成角的大小.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_82_1525_394_179_181_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+18.(14分)设 \(a\) 为常数， \(f\left( x\right)  = {\log }_{3}\left( {a + x}\right)  + {\log }_{3}\left( {6 - x}\right)\) .
+
+(1)若将函数 \(f\left( x\right)\) 的图像向下平移 \(m\left( {m > 0}\right)\) 个单位后,其图像经过 \(\left( {3,0}\right) ,\left( {5,0}\right)\) 两点,求实数 \(a\) 和 \(m\) 的值;
+
+(2)若 \(a >  - 3\) 且 \(a \neq  0\) ，解不等式 \(f\left( x\right)  \leq  f\left( {6 - x}\right)\) .
+
+19. (14 分) 如图, \({AD} = {BC} = 6,{AB} = {20},\angle {DAB} = \angle {ABC} = \; {120}^{ \circ  },O\) 为 \({AB}\) 的中点,曲线 \({CD}\) 上任意一点到点 \(O\) 的距离均相等, \(P,M,Q\) 为曲线 \({CD}\) 上的点,且 \({MO} \bot \; {AB}\) ,点 \(P\) 与点 \(Q\) 关于直线 \({OM}\) 对称.
+
+(1)若点 \(P\) 与点 \(C\) 重合,求 \(\angle {POB}\) 的大小.
+
+(2)点 \(P\) 在何位置时,五边形 \({CPMQD}\) 的面积 \(S\) 取到最大值? 并求出该最大值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6s1iqk601uc73e3fnj0_83_383_348_228_145_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+20. (16 分)设椭圆 \(\Gamma  : \frac{{x}^{2}}{{a}^{2}} + \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > b > 0}\right)\) ， \({F}_{1}\left( {-\sqrt{2},0}\right)\) ， \({F}_{2}\left( {\sqrt{2},0}\right)\) 为 \(\Gamma\) 的焦点， \(A\) 为 \(\Gamma\) 的下顶点， \(M\) 为直线 \(l : x + y - 4\sqrt{2} = 0\) 上一点.
+
+(1)若 \(a = 2\) ，且 \({AM}\) 的中点在 \(x\) 轴上，求点 \(M\) 的坐标； (2)若直线 \(l\) 与 \(y\) 轴交于点 \(B\) ，直线 \({AM}\) 经过点 \({F}_{2}\) ，且在 \(\bigtriangleup  {ABM}\) 中有一内角的余弦值为 \(\frac{3}{5}\) ，求 \(b\) 的值；
+
+(3)若 \(\Gamma\) 上一点 \(P\) 到 \(l\) 的距离为 \(d\) ，且 \(\left| {P{F}_{1}}\right|  + \left| {P{F}_{2}}\right|  + \; d = 6\) ,求 \(d\) 的最小值.
+
+21. (18 分) 在数列 \(\left\{  {a}_{n}\right\}\) 中, \({a}_{1} = 1,{a}_{2} = 3\) ,对任意 \(n \in  {\mathbf{N}}^{ * }\) 且 \(n \geq  2\) ,均存在正整数 \(i \in  \left\lbrack  {1,n - 1}\right\rbrack\) ,满足 \({a}_{n + 1} = \; 2{a}_{n} - {a}_{i}\) .
+
+(1)求 \({a}_{4}\) 所有可能的值;
+
+(2)命题 \(p\) :若 \({a}_{1},{a}_{2},\cdots ,{a}_{8}\) 成等差数列，则 \({a}_{9} < {30}\) ，证明 \(p\) 是真命题,同时写出 \(p\) 的逆命题 \(q\) ,并判断命题 \(q\) 是真命题还是假命题,说明理由;
+
+(3)若 \({a}_{2m} = {3}^{m}\left( {m \in  {\mathbf{N}}^{ * }}\right)\) ，求数列 \(\left\{  {a}_{n}\right\}\) 的通项公式.
+
+
+\end{document}
