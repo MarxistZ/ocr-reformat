@@ -1,0 +1,33 @@
+\documentclass{exam-zh}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+\examsetup{
+  page/size = a4paper,
+  fillin/show-answer = false,
+  solution/show-solution = hide
+}
+
+\graphicspath{{../../../assets/images/}}
+\title{<TITLE>}
+\subject{<SUBJECT>}
+
+\newcommand{\PaperDirectoryItem}[2]{\item \hyperlink{#1}{#2}}
+
+\begin{document}
+\maketitle
+
+\section*{目录}
+\begin{itemize}
+  \PaperDirectoryItem{paper:1}{卷 1：<PAPER_1_TITLE>}
+  \PaperDirectoryItem{paper:2}{卷 2：<PAPER_2_TITLE>}
+\end{itemize}
+
+\clearpage
+\input{paper1.tex}
+\input{paper2.tex}
+
+\end{document}
+

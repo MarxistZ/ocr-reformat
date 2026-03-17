@@ -1,0 +1,21 @@
+\hypertarget{paper:<PAPER_ID>}{}
+\section*{卷 <PAPER_ID>：<PAPER_TITLE>}
+
+\subsection*{一、选择题}
+
+\begin{questions}
+  \question[<POINTS>] <QUESTION_TEXT>
+\end{questions}
+
+\subsection*{二、填空题}
+
+\begin{questions}
+  \question[<POINTS>] <FILLIN_TEXT>
+\end{questions}
+
+\subsection*{三、解答题}
+
+\begin{questions}
+  \question[<POINTS>] <PROBLEM_TEXT>
+\end{questions}
+

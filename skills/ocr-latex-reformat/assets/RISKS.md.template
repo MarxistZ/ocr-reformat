@@ -1,0 +1,25 @@
+# <UNIT> 风险记录
+
+## 当前状态
+
+- 主文件：`work/<collection>/<unit>/main.tex`
+- 子文件：`paper1.tex` 到 `paperN.tex`
+- 输出文件：`dist/<artifact>`
+
+## 已知风险
+
+### 1. <问题标题>
+
+- 文件位置：`work/<collection>/<unit>/<file>`
+- 问题描述：
+  - <描述>
+- 风险影响：
+  - <影响>
+- 处理建议：
+  - <建议>
+
+## 后续优先级
+
+1. <优先事项 1>
+2. <优先事项 2>
+

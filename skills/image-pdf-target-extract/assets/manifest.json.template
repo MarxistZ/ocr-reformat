@@ -1,0 +1,18 @@
+{
+  "input_pdf": "<INPUT_PDF>",
+  "page_count": 0,
+  "detect_dpi": 0,
+  "process_dpi": 0,
+  "segments": [
+    {
+      "segment_id": 1,
+      "start_page": 0,
+      "end_page": 0,
+      "page_count": 0,
+      "raw_pdf": "<RAW_SEGMENT_PDF>",
+      "fixed_pdf": "<FIXED_SEGMENT_PDF>",
+      "pages_dir": "<PAGES_DIR>"
+    }
+  ]
+}
+
