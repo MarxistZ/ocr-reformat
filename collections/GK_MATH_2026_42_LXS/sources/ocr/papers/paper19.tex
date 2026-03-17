@@ -1,0 +1,216 @@
+\documentclass[10pt]{article}
+\usepackage[verbose, a4paper, hmargin=2.5cm, vmargin=2.5cm]{geometry}
+
+\usepackage{fontspec}
+\usepackage{ctex}
+\usepackage{paratype}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{esint}
+\usepackage{stmaryrd}
+
+\usepackage[mathbf=sym]{unicode-math}
+\setmainfont{STIX Two Text}
+\setmathfont{STIX Two Math}
+
+\setsansfont{Arial}
+\setmonofont{Courier New}
+
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{mdframed}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, filecolor=magenta, urlcolor=cyan,}
+\urlstyle{same}
+\usepackage[most]{tcolorbox}
+\definecolor{mygray}{RGB}{240,240,240}
+\tcbset{
+  colback=mygray,
+  boxrule=0pt,
+}
+\graphicspath{ {./images/} }
+\newcommand{\HRule}{\begin{center}\rule{0.9\linewidth}{0.2mm}\end{center}}
+\newcommand{\customfootnote}[1]{
+  \let\thefootnote\relax\footnotetext{#1}
+}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\setcounter{MaxMatrixCols}{256}
+\begin{document}
+\section*{卷 1941IIT省青岛市 2025 年高三年级调研检测}
+
+题给出的四个选项中, 只有一项是符合题目要求的.
+
+1. 已知集合 \(A = \{ x \mid  y = \ln \left( {4 - x}\right) \} ,B = \{ 1,2,3,4,5\}\) ,则 \(A \cap  B =\) ( )
+
+A. \(\{ 5\}\) B. \(\{ 1,2,3\}\)
+
+C. \(\{ 1,2,3,4\}\) D. \(\{ 1,2,3,4,5\}\)
+
+2. 已知复数 \(z\) 满足 \(\left( {1 + 2\mathrm{i}}\right) \bar{z} = 4 + 3\mathrm{i}\) ，则 \(z\) 的虚部为( )
+
+A. 1 B. -1
+
+C. i D. \(- \mathrm{i}\)
+
+3. 已知命题 \(p : \forall \alpha  \in  \mathbf{R},\sin \left( {\frac{\pi }{4} - \alpha }\right)  = \cos \left( {\frac{\pi }{4} + \alpha }\right)\) ,则 \(\neg p\) 为 ( )
+
+A. \(\forall \alpha  \in  \mathbf{R},\sin \left( {\frac{\pi }{4} - \alpha }\right)  \neq  \cos \left( {\frac{\pi }{4} + \alpha }\right)\)
+
+B. \(\exists \alpha  \in  \mathbf{R},\sin \left( {\frac{\pi }{4} - \alpha }\right)  \neq  \cos \left( {\frac{\pi }{4} + \alpha }\right)\)
+
+C. \(\forall \alpha  \notin  \mathbf{R},\sin \left( {\frac{\pi }{4} - \alpha }\right)  = \cos \left( {\frac{\pi }{4} + \alpha }\right)\)
+
+D. \(\exists \alpha  \notin  \mathbf{R},\sin \left( {\frac{\pi }{4} - \alpha }\right)  = \cos \left( {\frac{\pi }{4} + \alpha }\right)\)
+
+4. 等差数列 \(\left\{  {a}_{n}\right\}\) 的首项为 -1,公差不为 0,若 \({a}_{2},{a}_{3},{a}_{6}\) 成等比数列,则 \(\left\{  {a}_{n}\right\}\) 的前 6 项和为 ( )
+
+A. -1 B. 3
+
+C. -24 D. 24
+
+5. 在平面直角坐标系 \({xOy}\) 中,角 \(\alpha\) 与角 \(\beta\) 均以 \(x\) 轴的非负半轴为始边,它们的终边关于 \(x\) 轴对称. 若 \(\cos \alpha  = \; - \frac{1}{3}\) ,则 \(\cos \left( {\alpha  - \beta }\right)  =\) ( )
+
+A. \(\frac{1}{9}\) B. \(- \frac{7}{9}\)
+
+C. 1
+
+D. \(\frac{7}{9}\)
+
+一、选择题:本题共 8 小题，每小题 5 分，共40 分. 在每小 6 . 两个粒子 \(A\) ， \(B\) 从同一发射源发射出来，在某一时刻，
+
+它们的位移分别为 \({s}_{A} = \left( {1,2}\right) ,{s}_{B} = \left( {4,3}\right)\) . 粒子 \(B\) 相对粒子 \(A\) 的位移为 \(s\) ,则 \(s\) 在 \({s}_{A}\) 上的投影向量为( )
+
+A. \(\left( {\frac{\sqrt{5}}{5},\frac{2\sqrt{5}}{5}}\right)\)
+
+B. \(\left( {\sqrt{5},2\sqrt{5}}\right)\)
+
+C. \(\left( {1,2}\right)\)
+
+D. \(\left( {2,1}\right)\)
+
+7. 设 \(f\left( x\right)  = \left\{  \begin{array}{l} {\left( x + a\right) }^{2},x \leq  0, \\  x + \frac{1}{x} + a,x > 0, \end{array}\right.\) 若 \(f\left( 0\right)\) 是 \(f\left( x\right)\) 的最小值,则 \(a\) 的取值范围为 ( )
+
+A. \(\left\lbrack  {-1,0}\right\rbrack\)
+
+B. \(\left\lbrack  {-1,2}\right\rbrack\)
+
+C. \(\left\lbrack  {-2, - 1}\right\rbrack\)
+
+D. \(\left\lbrack  {-2,0}\right\rbrack\)
+
+8. 已知双曲线 \(C : \frac{{x}^{2}}{{a}^{2}} - \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > 0,b > 0}\right)\) 的左、右焦点分别为 \({F}_{1},{F}_{2}\) . 以 \({F}_{1}{F}_{2}\) 为直径的圆和 \(C\) 的渐近线在第一象限交于 \(A\) 点,直线 \(A{F}_{1}\) 交 \(C\) 的另一条渐近线于点 \(B\) , \(\overrightarrow{{F}_{1}B} = \overrightarrow{BA}\) ,则 \(C\) 的离心率为 ( )
+
+A. \(\sqrt{2}\) B. \(\sqrt{3}\)
+
+C. 2 D. 3
+
+二、选择题:本题共 3 小题, 每小题 6 分, 共 18 分. 在每小题给出的选项中, 有多项符合题目要求. 全部选对的得 6 分, 部分选对的得部分分, 有选错的得 0 分.
+
+9. 一组数据: \({x}_{1}\) ， \({x}_{2}\) ，而是公差为 -2 的等差数列，去掉首末两项 \({x}_{1}\) ， \({x}_{10}\) 后得到一组新数据，则 ( )
+
+A. 两组数据的极差相同
+
+B. 两组数据的中位数相同
+
+C. 两组数据的平均数相同
+
+D. 两组数据的标准差相同
+
+10. 平面 \(\alpha\) 过正方体 \({ABCD} - {A}_{1}{B}_{1}{C}_{1}{D}_{1}\) 的顶点 \(A\) ,平面 \(\alpha //\) 平面 \(C{B}_{1}{D}_{1}\) ,平面 \(\alpha  \cap\) 平面 \({ABCD} = m\) ,平面 \(\alpha  \cap\) 平面 \({AB}{B}_{1}{A}_{1} = n\) ,则 ( )
+
+A. \({B}_{1}{D}_{1}//m\)
+
+B. \({A}_{1}B//\) 平面 \(\alpha\)
+
+C. \(n \bot\) 平面 \({AD}{C}_{1}{B}_{1}\)
+
+D. \(m,n\) 所成的角为 \(\frac{\pi }{6}\)
+
+11. 设数列 \(\left\{  {a}_{n}\right\}\) 和 \(\left\{  {b}_{n}\right\}\) 的项数均为 \(m\) ,称
+
+\(\mathop{\sum }\limits_{{i = 1}}^{m}\left| {{a}_{i} - {b}_{i}}\right|\) 为数列 \(\left\{  {a}_{n}\right\}\) 和 \(\left\{  {b}_{n}\right\}\) 的距离.
+
+记满足 \({a}_{n + 1} = \frac{1 + {a}_{n}}{1 - {a}_{n}}\) 的所有数列 \(\left\{  {a}_{n}\right\}\) 构成的
+
+集合为 \(C\) . 已知数列 \(\left\{  {A}_{n}\right\}\) 和 \(\left\{  {B}_{n}\right\}\) 为 \(C\) 中的两个元素,项数均为 \(m\) ,下列说法正确的有 ( )
+
+A. 数列1,3,5,7和数列2,4,6,8的距离为 4
+
+B. 若 \(m = {4p}\left( {p \in  {\mathbf{N}}^{ * }}\right)\) ,则 \({A}_{1}{A}_{2}\cdots {A}_{m} = {B}_{1}{B}_{2}\cdots {B}_{m}\)
+
+C. 若 \(m = {4p}\left( {p \in  {\mathbf{N}}^{ * }}\right)\) ,则 \(\mathop{\sum }\limits_{{i = 1}}^{m}\left| {A}_{i}\right|  \leq  m\)
+
+D. 若 \({A}_{1} = 2,{B}_{1} = 3\) ,数列 \(\left\{  {A}_{n}\right\}\) 和 \(\left\{  {B}_{n}\right\}\) 的距离小于 2017,则 \(m\) 的最大值为 3456
+
+\section*{三、填空题:本题共 3 小题, 每小题 5 分, 共 15 分.}
+
+12. 若曲线 \(y = {ax}\cos x\) 在点 \(\left( {0,0}\right)\) 处的切线斜率为 -1,则 \(a = 2\)
+
+13. 若 \({x}_{1} = \frac{\pi }{3},{x}_{2} = \pi\) 是函数 \(f\left( x\right)  = \sin {\omega x}\left( {\omega  > 0}\right)\) 的两个相邻极值点,则 \(\omega  =\)
+
+14. 正方体 \({ABCD} - {A}_{1}{B}_{1}{C}_{1}{D}_{1}\) 的棱长为 \(3,P\) 是侧面 \({AD}{D}_{1}{A}_{1}\) (包括边界) 上一动点, \(E\) 是棱 \({CD}\) 上一点,若 \(\angle {APB} = \angle {DPE}\) ,且 \(\bigtriangleup {APB}\) 的面积是 \(\bigtriangleup {DPE}\) 面积的 9 倍，则三棱锥 \(P - {ABE}\) 体积的最大值是\_\_\_\_\_.
+
+\section*{四、解答题:本题共 5 小题, 共 77 分. 解答应写出文字说 明、证明过程或演算步骤.}
+
+15. (13 分)
+
+甲、乙两人在每次猜谜活动中各猜一个谜语, 若一方猜对且另一方猜错, 则猜对的一方获胜, 否则本次平局. 已知每次活动中, 甲、乙猜对的概率分别为 \(\frac{2}{3}\) 和 \(\frac{1}{2}\) ,且每次活动甲、乙猜对与否互不影响,各次活动也互不影响.
+
+(1)求在一次猜谜活动中，有一方获胜的概率；
+
+(2)若有一方获胜则猜谜活动结束，否则猜谜继续， 猜谜最多进行 3 次，求猜谜次数 \(X\) 的分布列和期望.
+
+16. (15 分)
+
+已知 \(\bigtriangleup {ABC}\) 的内角 \(A,B,C\) 的对边分别为 \(a,b\) , \(c,\sqrt{2}\left( {c\cos B + b\cos C}\right)  = \frac{a}{\cos A}.\)
+
+(1)求A；
+
+(2)若 \({AB}\) 边上的高等于 \(\frac{1}{3}c\) ，求 \(\sin C\) .
+
+17. (15 分)
+
+如图,在四棱锥 \(P - {ABCD}\) 中,底面四边形 \({ABCD}\) 是正方形, \({PD} = {DC},{PD} \bot\) 底面 \({ABCD},E\) 是线段 \({PC}\) 的中点, \(F\) 在线段 \({PB}\) 上, \({EF} \bot  {PB}\) .
+
+(1)证明: \({PB} \bot\) 平面 \({DEF}\) ；
+
+(2)G在线段 \({PB}\) 上， \({EG}\) 与 \({PA}\) 所成的角为 \({45}^{ \circ  }\) ，求平面 \({DEF}\) 与平面 \({DEG}\) 夹角的余弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_43_953_322_210_197_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+18.(17 分)
+
+已知双曲线 \(C : 4{x}^{2} - {y}^{2} = m\) ,点 \({P}_{1}\left( {1,1}\right)\) 在 \(C\) 上, 按如下方式构造点 \({P}_{n}\left( {n \geq  2}\right.\) 且 \(\left. {n \in  {\mathbf{N}}^{ * }}\right)\) . 过点 \({P}_{n - 1}\) 作斜率为 1 的直线与 \(C\) 的左支交于点 \({Q}_{n - 1}\) ,点 \({Q}_{n - 1}\) 关于 \(y\) 轴的对称点为 \({P}_{n}\) ,记点 \({P}_{n}\) 的坐标为 \(\left( {{x}_{n},{y}_{n}}\right)\) .
+
+(1)求点 \({P}_{2},{P}_{3}\) 的坐标；
+
+(2)记 \({a}_{n} = 2{x}_{n} - {y}_{n}\) ，证明:数列 \(\left\{  {a}_{n}\right\}\) 为等比数列；
+
+(3) \(O\) 为坐标原点， \(G\) ， \(H\) 分别为线段 \({P}_{n}{P}_{n + 2}\) ， \({P}_{n + 1}{P}_{n + 3}\) 的中点,记 \(\bigtriangleup O{P}_{n + 1}{P}_{n + 2},\bigtriangleup {OGH}\) 的面积分别为 \({S}_{1},{S}_{2}\) , 求 \(\frac{{S}_{1}}{{S}_{2}}\) 的值.
+
+19. (17 分)
+
+已知函数 \(f\left( x\right)\) 的定义域为 \(I,D \subseteq  I\) ,若 \(\forall x \in  D\) , \(\exists t \in  D\) ,当 \(x < t\) 时,都有 \(f\left( x\right)  < f\left( t\right)\) ,则称 \(t\) 为 \(f\left( x\right)\) 在 \(D\) 上的“ \(\Omega\) 点”.
+
+(1) 设函数 \(f\left( x\right)  = \left( {2 + {ax}}\right) \ln \left( {1 + x}\right)  - {2x}\) .
+
+( i ) 当 \(a = 0\) 时,求 \(f\left( x\right)\) 在 \(\left( {-1, + \infty }\right)\) 上的最大“ \(\Omega\) 点”；
+
+(ii) 若 \(f\left( x\right)\) 在 \(\left\lbrack  {0,1}\right\rbrack\) 上不存在 “ \(\Omega\) 点”,求 \(a\) 的取值范围.
+
+(2)设 \(D = \{ 1,2,\cdots ,m\} \left( {m \in  {\mathbf{N}}^{ * }}\right)\) ，且 \(f\left( 1\right)  = 0\) ， \(f\left( x\right)  - \; f\left( {x - 1}\right)  \leq  1\) . 证明: \(f\left( x\right)\) 在 \(D\) 上的 “ \(\Omega\) 点” 个数不小于 \(f\left( m\right)\) .
+
+
+\end{document}

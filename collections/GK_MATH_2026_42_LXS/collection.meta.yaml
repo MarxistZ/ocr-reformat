@@ -1,0 +1,19 @@
+id: GK_MATH_2026_42_LXS
+title: 理想树-高考必刷卷-数学-42套模拟题
+subject: math
+stage: senior_high
+origin_type: exam
+template: exam-zh
+source_type: ocr_latex
+subcollection_key: level
+entry_format: tex
+source_files:
+  - sources/original/2026《理想树·高考必刷卷42套》.pdf
+  - sources/original/2026《理想树·高考必刷卷42套》极简解题法.pdf
+  - sources/original/2026《理想树·高考必刷卷42套》答案.pdf
+  - sources/ocr/2026《理想树·高考必刷卷42套》.tex
+subcollections:
+  - intro
+  - basic
+  - intermediate
+  - advanced

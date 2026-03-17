@@ -1,0 +1,197 @@
+\documentclass[10pt]{article}
+\usepackage[verbose, a4paper, hmargin=2.5cm, vmargin=2.5cm]{geometry}
+
+\usepackage{fontspec}
+\usepackage{ctex}
+\usepackage{paratype}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{esint}
+\usepackage{stmaryrd}
+
+\usepackage[mathbf=sym]{unicode-math}
+\setmainfont{STIX Two Text}
+\setmathfont{STIX Two Math}
+
+\setsansfont{Arial}
+\setmonofont{Courier New}
+
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{mdframed}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, filecolor=magenta, urlcolor=cyan,}
+\urlstyle{same}
+\usepackage[most]{tcolorbox}
+\definecolor{mygray}{RGB}{240,240,240}
+\tcbset{
+  colback=mygray,
+  boxrule=0pt,
+}
+\graphicspath{ {./images/} }
+\newcommand{\HRule}{\begin{center}\rule{0.9\linewidth}{0.2mm}\end{center}}
+\newcommand{\customfootnote}[1]{
+  \let\thefootnote\relax\footnotetext{#1}
+}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\setcounter{MaxMatrixCols}{256}
+\begin{document}
+\section*{卷 39 2024 年普通高等学校招生全国统一考试(全国新课标I卷)}
+
+本试卷满分 150 分, 考试时间 120 分钟.
+
+\section*{一、选择题: 本题共 8 小题, 每小题 5 分, 共 40 分. 在每 小题给出的四个选项中, 只有一项是符合题目要 求的.}
+
+1. 已知集合 \(A = \left\{  {x \mid   - 5 < {x}^{3} < 5}\right\}  ,B = \{  - 3, - 1,0,2,3\}\) ,则 \(A \cap  B =\) ( )
+
+A. \(\{  - 1,0\}\) B. \(\{ 2,3\}\)
+
+C. \(\{  - 3, - 1,0\}\) D. \(\{  - 1,0,2\}\)
+
+2. 若 \(\frac{z}{z - 1} = 1 + \mathrm{i}\) ,则 \(z =\) ( )
+
+A. \(- 1 - \mathrm{i}\) B. \(- 1 + \mathrm{i}\)
+
+C. 1-i D. 1+i
+
+3. 已知向量 \(\mathbf{a} = \left( {0,1}\right) ,\mathbf{b} = \left( {2,x}\right)\) ,若 \(\mathbf{b} \bot  \left( {\mathbf{b} - 4\mathbf{a}}\right)\) ,则 \(x =\) ( )
+
+A. -2 B. -1
+
+C. 1 D. 2
+
+4. 已知 \(\cos \left( {\alpha  + \beta }\right)  = m,\tan \alpha \tan \beta  = 2\) ,则 \(\cos \left( {\alpha  - \beta }\right)  =\) ( )
+
+A. \(- {3m}\)
+
+B. \(- \frac{m}{3}\)
+
+C. \(\frac{m}{3}\) D. \({3m}\)
+
+5. 已知圆柱和圆锥的底面半径相等, 侧面积相等, 且它们的高均为 \(\sqrt{3}\) ,则圆锥的体积为 ( )
+
+A. \(2\sqrt{3}\pi\) B. \(3\sqrt{3}\pi\)
+
+C. \(6\sqrt{3}\pi\) D. \(9\sqrt{3}\pi\)
+
+6. 已知函数 \(f\left( x\right)  = \left\{  \begin{array}{l}  - {x}^{2} - {2ax} - a,x < 0, \\  {\mathrm{e}}^{x} + \ln \left( {x + 1}\right) ,x \geq  0 \end{array}\right.\) 在 \(\mathbf{R}\) 上单调递增, 则 \(a\) 的取值范围是 ( )
+
+A. \(( - \infty ,0\rbrack\) B. \(\left\lbrack  {-1,0}\right\rbrack\)
+
+C. \(\lbrack  - 1,1\rbrack\) D. \(\lbrack 0, + \infty )\)
+
+7. 当 \(x \in  \left\lbrack  {0,{2\pi }}\right\rbrack\) 时,曲线 \(y = \sin x\) 与 \(y = 2\sin \left( {{3x} - \frac{\pi }{6}}\right)\) 的交点个数为 ( )
+
+A. 3 B. 4
+
+C. 6 D. 8
+
+8. 已知函数 \(f\left( x\right)\) 的定义域为 \(\mathbf{R},f\left( x\right)  > f\left( {x - 1}\right)  + f\left( {x - 2}\right)\) , 且当 \(x < 3\) 时 \(f\left( x\right)  = x\) ,则下列结论中一定正确的是 ( )
+
+A. \(f\left( {10}\right)  > {100}\) B. \(f\left( {20}\right)  > {1000}\)
+
+C. \(f\left( {10}\right)  < {1000}\) D. \(f\left( {20}\right)  < {10000}\)
+
+二、选择题:本题共 3 小题, 每小题 6 分, 共 18 分. 在每小题给出的选项中, 有多项符合题目要求. 全部选对的得 6 分, 部分选对的得部分分, 有选错的得 0 分.
+
+9. 随着“一带一路”国际合作的深入，某茶叶种植区多措并举推动茶叶出口. 为了解推动出口后的亩收入 (单位:万元)情况，从该种植区抽取样本，得到推动出口后亩收入的样本均值 \(\bar{x} = {2.1}\) ,样本方差 \({s}^{2} = {0.01}\) . 已知该种植区以往的亩收入 \(X\) 服从正态分布 \(N({1.8}\) , \(\left. {0.1}^{2}\right)\) ,假设推动出口后的亩收入 \(Y\) 服从正态分布 \(N\left( {\mu ,{\sigma }^{2}}\right)\) , \(N\left( {\bar{x},{s}^{2}}\right)\) ,则 (若随机变量 \(Z\) 服从正态分布 \(N\left( {\mu ,{\sigma }^{2}}\right)\) , 则 \(P\left( {Z < \mu  + \sigma }\right)  \approx  {0.8413}\) ) ( )
+
+A. \(P\left( {X > 2}\right)  > {0.2}\) B. \(P\left( {X > 2}\right)  < {0.5}\)
+
+C. \(P\left( {Y > 2}\right)  > {0.5}\) D. \(P\left( {Y > 2}\right)  < {0.8}\)
+
+10. 设函数 \(f\left( x\right)  = {\left( x - 1\right) }^{2}\left( {x - 4}\right)\) ,则
+
+A. \(x = 3\) 是 \(f\left( x\right)\) 的极小值点
+
+B. 当 \(0 < x < 1\) 时, \(f\left( x\right)  < f\left( {x}^{2}\right)\)
+
+C. 当 \(1 < x < 2\) 时, \(- 4 < f\left( {{2x} - 1}\right)  < 0\)
+
+D. 当 \(- 1 < x < 0\) 时, \(f\left( {2 - x}\right)  > f\left( x\right)\)
+
+11. 设计一条美丽的丝带,其造型“Y”可以看作图中的曲线 \(C\) 的一部分. 已知 \(C\) 过坐标原点 \(O\) ，且 \(C\) 上的点满足:横坐标大于 -2；到点 \(F\left( {2,0}\right)\) 的距离与到定直线 \(x = a\left( {a < 0}\right)\) 的距离之积为 4 . 则 ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_82_1607_483_109_219_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+A. \(a =  - 2\)
+
+B. 点 \(\left( {2\sqrt{2},0}\right)\) 在 \(C\) 上
+
+C. \(C\) 在第一象限的点的纵坐标的最大值为 1
+
+D. 当点 \(\left( {{x}_{0},{y}_{0}}\right)\) 在 \(C\) 上时, \({y}_{0} \leq  \frac{4}{{x}_{0} + 2}\)
+
+\section*{三、填空题:本题共 3 小题, 每小题 5 分, 共 15 分.}
+
+12. 设双曲线 \(C : \frac{{x}^{2}}{{a}^{2}} - \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > 0,b > 0}\right)\) 的左、右焦点分别为 \({F}_{1},{F}_{2}\) ,过 \({F}_{2}\) 作平行于 \(y\) 轴的直线交 \(C\) 于 \(A,B\) 两点. 若 \(\left| {{F}_{1}A}\right|  = {13},\left| {AB}\right|  = {10}\) ,则 \(C\) 的离心率为\_\_\_\_\_.
+
+13. 若曲线 \(y = {\mathrm{e}}^{x} + x\) 在点 \(\left( {0,1}\right)\) 处的切线也是曲线 \(y = \; \ln \left( {x + 1}\right)  + a\) 的切线,则 \(a =\)
+
+14. 甲、乙两人各有四张卡片, 每张卡片上标有一个数字,甲的卡片上分别标有数字1,3,5,7,乙的卡片上分别标有数字2,4,6,8. 两人进行四轮比赛,在每轮比赛中, 两人各自从自己持有的卡片中随机选一张, 并比较所选卡片上数字的大小, 数字大的人得 1 分, 数字小的人得 0 分，然后各自弃置此轮所选的卡片(弃置的卡片在此后的轮次中不能使用). 则四轮比赛后, 甲的总得分不小于 2 的概率为
+
+( )四、解答题:本题共 5 小题, 共 77 分. 解答应写出文字说明、证明过程或演算步骤.
+
+15. (13 分)
+
+记 \(\bigtriangleup  {ABC}\) 的内角 \(A,B,C\) 的对边分别为 \(a,b,c\) . 已知 \(\sin C = \sqrt{2}\cos B,{a}^{2} + {b}^{2} - {c}^{2} = \sqrt{2}{ab}\) .
+
+(1)求 \(B\) ；
+
+(2)若 \(\bigtriangleup  {ABC}\) 的面积为 \(3 + \sqrt{3}\) ，求 \(c\) .
+
+16. (15 分)
+
+已知 \(A\left( {0,3}\right)\) 和 \(P\left( {3,\frac{3}{2}}\right)\) 为椭圆 \(C : \frac{{x}^{2}}{{a}^{2}} + \frac{{y}^{2}}{{b}^{2}} = 1(a > \; b > 0)\) 上两点.
+
+(1)求 \(C\) 的离心率；
+
+(2)若过 \(P\) 的直线 \(l\) 交 \(C\) 于另一点 \(B\) ，且 \(\bigtriangleup  {ABP}\) 的面积为 9 ，求 \(l\) 的方程.
+
+17. (15 分)
+
+如图,四棱锥 \(P - {ABCD}\) 中, \({PA} \bot\) 底面 \({ABCD}\) , \({PA} = {AC} = 2,{BC} = 1,{AB} = \sqrt{3}\) .
+
+(1)若 \({AD}\bot {PB}\) ，证明: \({AD}//\) 平面 \({PBC}\) ；
+
+(2)若 \({AD} \bot  {DC}\) ，且二面角 \(A - {CP} - D\) 的正弦值为 \(\frac{\sqrt{42}}{7}\) ,求 \({AD}\) .
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_83_1002_367_165_161_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+18.(17分)
+
+已知函数 \(f\left( x\right)  = \ln \frac{x}{2 - x} + {ax} + b{\left( x - 1\right) }^{3}\) .
+
+(1)若 \(b = 0\) ，且 \({f}^{\prime }\left( x\right)  \geq  0\) ，求 \(a\) 的最小值；
+
+(2)证明:曲线 \(y = f\left( x\right)\) 是中心对称图形；
+
+(3)若 \(f\left( x\right)  >  - 2\) 当且仅当 \(1 < x < 2\) ,求 \(b\) 的取值范围.
+
+19. (17 分)
+
+设 \(m\) 为正整数,数列 \({a}_{1},{a}_{2},\cdots ,{a}_{{4m} + 2}\) 是公差不为 0 的等差数列,若从中删去两项 \({a}_{i}\) 和 \({a}_{j}\left( {i < j}\right)\) 后剩余的 \({4m}\) 项可被平均分为 \(m\) 组,且每组的 4 个数都能构成等差数列,则称数列 \({a}_{1},{a}_{2},\cdots ,{a}_{{4m} + 2}\) 是 \(\left( {i,j}\right)\) -可分数列.
+
+(1) 写出所有的 \(\left( {i,j}\right) ,1 \leq  i < j \leq  6\) ,使得数列 \({a}_{1}\) , \({a}_{2},\cdots ,{a}_{6}\) 是 \(\left( {i,j}\right)\) -可分数列;
+
+(2)当 \(m \geq  3\) 时,证明:数列 \({a}_{1},{a}_{2},\cdots ,{a}_{{4m} + 2}\) 是 \(\left( {2,{13}}\right)  -\) 可分数列;
+
+(3)从 \(1,2,\cdots ,{4m} + 2\) 中一次任取两个数 \(i\) 和 \(j\left( {i < j}\right)\) ， 记数列 \({a}_{1},{a}_{2},\cdots ,{a}_{{4m} + 2}\) 是 \(\left( {i,j}\right)\) -可分数列的概率为 \({P}_{m}\) ,证明: \({P}_{m} > \frac{1}{8}\) .
+
+
+\end{document}

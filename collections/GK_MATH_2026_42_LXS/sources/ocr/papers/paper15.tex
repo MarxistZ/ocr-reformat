@@ -1,0 +1,227 @@
+\documentclass[10pt]{article}
+\usepackage[verbose, a4paper, hmargin=2.5cm, vmargin=2.5cm]{geometry}
+
+\usepackage{fontspec}
+\usepackage{ctex}
+\usepackage{paratype}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{esint}
+\usepackage{stmaryrd}
+
+\usepackage[mathbf=sym]{unicode-math}
+\setmainfont{STIX Two Text}
+\setmathfont{STIX Two Math}
+
+\setsansfont{Arial}
+\setmonofont{Courier New}
+
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{mdframed}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, filecolor=magenta, urlcolor=cyan,}
+\urlstyle{same}
+\usepackage[most]{tcolorbox}
+\definecolor{mygray}{RGB}{240,240,240}
+\tcbset{
+  colback=mygray,
+  boxrule=0pt,
+}
+\graphicspath{ {./images/} }
+\newcommand{\HRule}{\begin{center}\rule{0.9\linewidth}{0.2mm}\end{center}}
+\newcommand{\customfootnote}[1]{
+  \let\thefootnote\relax\footnotetext{#1}
+}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\setcounter{MaxMatrixCols}{256}
+\begin{document}
+鄂南高中 黄冈中学 黄石二中 荆州中学
+
+卷 15 脚北省 龙泉中学 武汉二中学感高中 襄阳四中十一校2025年高三第一次联考
+
+襄阳五中 宜昌一中 夷陵中学本试卷满分 150 分, 考试时间 120 分钟.
+
+\section*{一、选择题: 本题共 8 小题, 每小题 5 分, 共 40 分. 在每小 题给出的四个选项中,只有一项是符合题目要求的.}
+
+1. 若集合 \(A = \{  - 1, - 2, - 3\} ,B = \{ x + y \mid  x \in  A,y \in  A\}\) ,则 \(A \cap  B =\) ( )
+
+A. \(\{  - 2\}\) B. \(\{  - 3\}\)
+
+C. \(\{  - 2, - 3\}\) D. \(\{  - 1, - 2, - 3\}\)
+
+2. 若复数 \(z\) 满足 \(\frac{z + 1 - \mathrm{i}}{z} = 1 + 2\mathrm{i}\) ,则 \(z =\) ( )
+
+A. \(- \frac{1}{2} - \frac{1}{2}\mathrm{i}\) B. \(- \frac{1}{2} + \frac{1}{2}\mathrm{i}\)
+
+C. \(- 1 + \mathrm{i}\) D. \(- 1 - \mathrm{i}\)
+
+3. 已知非零向量 \(\mathbf{a} = \left( {0,t}\right) ,\mathbf{b} = \left( {1, - 4}\right)\) ,若向量 \(\mathbf{b}\) 在 \(\mathbf{a}\) 方向上的投影向量为 \({2a}\) ,则 \(t =\) ( )
+
+A. -2 B. -4
+
+C. 2 D. 4
+
+4. 某工厂生产了 500 件产品, 质检人员测量其长度 (单位:cm)，将测量数据分成 6 组，整理得到如图所示的频率分布直方图. 如果要让 90\% 的产品长度不超过 \(a\mathrm{\;{cm}}\) ，根据直方图估计，下列最接近 \(a\) 的数是 ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_34_172_947_284_191_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+A. 93.5 B. 94.1 C. 94.7 D. 95.5
+
+5. 下列选项中,与 \(\tan {55}^{ \circ  }\) 不相等的是 ( )
+
+A. \(\frac{1 + \sin {20}^{ \circ  }}{\cos {20}^{ \circ  }}\) B. \(- \tan {125}^{ \circ  }\)
+
+C. \(\frac{1}{\tan {35}^{ \circ  }}\) D. \(\frac{1 - \tan {10}^{ \circ  }}{1 + \tan {10}^{ \circ  }}\)
+
+6. 已知直三棱柱 \({ABC} - {A}_{1}{B}_{1}{C}_{1}\) 中， \({AB} = {AC} = 2,\angle {BAC} = \frac{2\pi }{3}\) ， 点 \(C\) 到直线 \({A}_{1}{B}_{1}\) 的距离为 \(\sqrt{7}\) ,则三棱柱 \({ABC} - {A}_{1}{B}_{1}{C}_{1}\) 的外接球表面积为 ( )
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_34_797_248_161_139_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+A. \({12\pi }\) B. \({16\pi }\) C. \({20\pi }\) D. \({24\pi }\)
+
+7. 蒙日是法国著名的数学家, 他首先发现椭圆的两条相互垂直的切线的交点的轨迹是圆, 这个圆被称为 “蒙日圆”. 已知椭圆 \(C : \frac{{x}^{2}}{m} + \frac{{y}^{2}}{3} = 1\left( {m > 0}\right)\) 的焦点在 \(x\) 轴上, \(A,B\) 为椭圆上任意两点,动点 \(P\) 在直线 \(x - \sqrt{2}y - 6 = 0\) 上. 若 \(\angle {APB}\) 恒为锐角,根据蒙日圆的相关知识得椭圆 \(C\) 的离心率的取值范围为 ( )
+
+A. \(\left( {0,\frac{\sqrt{3}}{3}}\right)\) B. \(\left( {0,\frac{\sqrt{6}}{3}}\right)\) C. \(\left( {\frac{\sqrt{3}}{3},1}\right)\) D. \(\left( {\frac{\sqrt{6}}{3},1}\right)\)
+
+8. 已知函数 \(f\left( x\right) ,g\left( x\right)\) 的定义域为 \(\mathbf{R},{g}^{\prime }\left( x\right)\) 是 \(g\left( x\right)\) 的导数,且 \(f\left( x\right)  + {g}^{\prime }\left( x\right)  = 5,f\left( {x - 1}\right)  - {g}^{\prime }\left( {5 - x}\right)  = 5\) ,若 \(g\left( x\right)\) 为偶函数,则 \(\mathop{\sum }\limits_{{k = 1}}^{{15}}f\left( k\right)  =\) ( )
+
+A. 80 B. 75 C. 70 D. 65
+
+二、选择题:本题共 3 小题, 每小题 6 分, 共 18 分. 在每小题给出的选项中, 有多项符合题目要求. 全部选对的得 6 分, 部分选对的得部分分, 有选错的得 0 分.
+
+9. 已知函数 \(f\left( x\right)  = 2\sin \left( {{3x} - \frac{\pi }{6}}\right)\) ,下列说法正确的是
+
+( )
+
+A. \(f\left( {x - \frac{2\pi }{3}}\right)  = f\left( x\right)\)
+
+B. 函数 \(f\left( x\right)\) 的图象关于点 \(\left( {\frac{\pi }{18},0}\right)\) 中心对称
+
+C. 将 \(f\left( x\right)\) 的图象向左平移 \(\frac{\pi }{6}\) 个单位长度,可得到 \(g\left( x\right)  = 2\sin {3x}\) 的图象
+
+D. 函数 \(f\left( x\right)\) 在区间 \(\left( {0,\frac{\pi }{3}}\right)\) 上单调递增
+
+10. 已知函数 \(f\left( x\right)  = \ln x - 1 - \frac{2}{x - 1}\) ,定义域为 \(D\) ,则下列结论正确的是 ( )
+
+A. 若 \(a,b \in  D\) 且 \(a < b\) ,则 \(f\left( a\right)  < f\left( b\right)\)
+
+B. 已知 \(a,b \in  D\) 且 \(a \neq  b\) ,则 “ \({ab} = 1\) ” 是 “ \(f\left( a\right)  + f\left( b\right)  =\) 0 ”的充分条件
+
+C. 方程 \(f\left( {f\left( x\right) }\right)  = 0\) 有 4 个不同的实数解
+
+D. 若 \(a \in  \left( {1,2}\right)\) ,则 \(f\left( {a - 1}\right)  > f\left( a\right)\)
+
+11. 双纽线是卡西尼卵形线的一类分支, 在数学曲线领域占有至关重要的地位, 同时也具有特殊的有价值的艺术美. 双纽线的图形轮廓像 “∞” ，是许多艺术家设计作品的主要几何元素. 已知在平面直角坐标系中, \({F}_{1}( - 2\) , \(0),{F}_{2}\left( {2,0}\right)\) ,满足 \(\left| {P{F}_{1}}\right|  \cdot  \left| {P{F}_{2}}\right|  = 4\) 的动点 \(P\) 的轨迹为曲线 \(C\) . 则下列结论正确的是 ( )
+
+A. 曲线 \(C\) 既是中心对称图形又是轴对称图形
+
+B. 曲线 \(C\) 上满足 \(\left| {P{F}_{1}}\right|  = \left| {P{F}_{2}}\right|\) 的点 \(P\) 有 2 个
+
+C. \(\left| {OP}\right|  \leq  2\sqrt{2}\)
+
+D. 曲线 \(C\) 上存在四个不同的点,使曲线在该点处切线的斜率为 0
+
+\section*{三、填空题:本题共 3 小题, 每小题 5 分, 共 15 分.}
+
+12. 已知数列 \(\left\{  {a}_{n}\right\}\) 是等差数列,且其前 \(n\) 项和为 \({S}_{n}\) . 若 \({S}_{3} = 9,{S}_{6} = {36}\) ,则 \({a}_{1} =\) \_\_\_\_\_.
+
+13. 若直线 \(y = {2x}\) 为曲线 \(y = {\mathrm{e}}^{{ax} + b}\) 的一条切线,则 \({ab}\) 的最大值为\_\_\_\_\_.
+
+14. 克罗狄斯 - 托勒密是希腊数学家, 他博学多才, 既是天文学权威, 也是地理学大师. 托勒密定理是平面几何中非常著名的定理, 它揭示了圆内接四边形的对角线与边长的内在联系, 该定理的内容为: 圆的内接四边形中,两条对角线长的乘积等于两组对边长的乘积之和. 已知四边形 \({ABCD}\) 是圆 \(O\) 的内接四边形,且 \({AC} = \; \sqrt{3}{BD},\angle {ADC} = 2\angle {BAD}\) . 若 \({AB} \cdot  {CD} + {BC} \cdot  {AD} = \; 4\sqrt{3}\) ,则
+
+(1)圆 \(O\) 的半径是\_\_\_\_\_；
+
+(2)四边形 \({ABCD}\) 面积的取值范围是\_\_\_\_\_.
+
+四、解答题:本题共 5 小题, 共 77 分. 解答应写出文字说明、证明过程或演算步骤.
+
+15. (13 分)
+
+如图，在直三棱柱 \({ABC} - {A}_{1}{B}_{1}{C}_{1}\) 中， \(\bigtriangleup  {ABC}\) 是边长为 2 的正三角形, \(A{A}_{1} = 3,D\) 为 \({AC}\) 中点,点 \(E\) 在棱 \(C{C}_{1}\) 上,且 \(\overrightarrow{CE} = \lambda \overrightarrow{C{C}_{1}},0 < \lambda  < 1\) .
+
+(1) 当 \(\lambda  = \frac{2}{3}\) 时,求证: \({A}_{1}E \bot\) 平面 \({BDE}\) ;
+
+(2)当 \(\lambda  = \frac{1}{3}\) 时，求直线 \({A}_{1}{B}_{1}\) 与平面 \({BDE}\) 所成角的正弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_34_2123_459_144_223_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+16. (15 分)
+
+已知双曲线 \(C : \frac{{x}^{2}}{{a}^{2}} - \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > 0,b > 0}\right)\) 的左顶点为 \(A\) ,右焦点为 \(F\) ,动点 \(B\) 在双曲线 \(C\) 上. 当 \({BF} \bot  {AF}\) 时, \(\left| {AF}\right|  = \left| {BF}\right|\) .
+
+(1)求 \(C\) 的离心率；
+
+(2)已知 \(a = 1,M,N\) 两点在双曲线的渐近线上,且分别位于第一、四象限. 若 \(\overrightarrow{MB} = 2\overrightarrow{BN}\) ,求 \(\bigtriangleup {MON}\) 的面积.
+
+17. (15 分)
+
+2024 年 7 月 13 日, 国际汽车博览会在长春举行, 已知某汽车模型公司共有 25 个汽车模型, 其外观和内饰的颜色分布如下表所示:
+
+\begin{center}
+\adjustbox{max width=\textwidth}{
+\begin{tabular}{|c|c|c|}
+\hline
+\phantom{X} & 红色外观 & 蓝色外观 \\
+\cline{1-3}
+棕色内饰 & 12 & 8 \\
+\cline{1-3}
+米色内饰 & 2 & 3 \\
+\cline{1-3}
+\hline
+\end{tabular}
+}
+\end{center}
+
+(1)若小明从这些模型中随机拿一个模型,记事件 \(A\) 为小明取到红色外观的模型,事件 \(B\) 为小明取到米色内饰的模型,求 \(P\left( B\right)\) 和 \(P\left( {B \mid  A}\right)\) ,并判断事件 \(A\) 和事件 \(B\) 是否独立.
+
+(2)该公司举行了一个抽奖活动，规定在一次抽奖中，每人可以一次性从这些模型中拿两个汽车模型， 给出以下假设:
+
+假设 1: 拿到的两个模型会出现三种结果, 即外观和内饰均为同色、外观和内饰都异色以及仅外观或仅内饰同色;
+
+假设 2: 按结果的可能性大小,概率越小奖项越高;
+
+假设 3: 该抽奖活动的奖金额为: 一等奖 600 元, 二等奖 300 元, 三等奖 150 元.
+
+请你分析奖项对应的结果,设 \(X\) 为奖金额,写出 \(X\) 的分布列并求出 \(X\) 的数学期望.
+
+18. (17 分)
+
+已知函数 \(h\left( x\right)  = {2x} + \cos x,g\left( x\right)  = {\mathrm{e}}^{x} - a{x}^{2} + 1\) .
+
+(1)当 \(a = 1\) 时，判断函数 \(g\left( x\right)\) 的单调性；
+
+(2)对任意的 \(x \geq  0\) 时 \({g}^{\prime }\left( x\right)  \geq  h\left( x\right)\) 恒成立,求实数 \(a\) 的取值范围;
+
+(3) 记 \(f\left( x\right)  = h\left( x\right)  - \frac{1}{\pi }{x}^{2}\) ,若 \(f\left( {x}_{1}\right)  = f\left( {x}_{2}\right)\) ,且 \(0 < \; {x}_{1} < {x}_{2} < \pi\) ,求证: \({f}^{\prime }\left( \frac{{x}_{1} + {x}_{2}}{2}\right)  < 0\) . (参考公式: \(\cos \theta  - \; \cos \varphi  =  - 2\sin \frac{\theta  + \varphi }{2}\sin \frac{\theta  - \varphi }{2})\)
+
+19. (17 分)
+
+已知数列 \(\left\{  {a}_{n}\right\}\) 的前 \(n\) 项和为 \({S}_{n}\) . 若对每一个 \(n \in  {\mathbf{N}}^{ * }\) ,有且仅有一个 \(m \in  {\mathbf{N}}^{ * }\) ,使得 \({S}_{m} \leq  {a}_{n} < {S}_{m + 1}\) ,则称 \(\left\{  {a}_{n}\right\}\) 为 “ \(X\) 数列”. 记 \({b}_{n} = {S}_{m + 1} - {a}_{n},n \in  {\mathbf{N}}^{ * }\) ,称数列 \(\left\{  {b}_{n}\right\}\) 为 \(\left\{  {a}_{n}\right\}\) 的 “余项数列”.
+
+(1)若 \(\left\{  {a}_{n}\right\}\) 的前四项依次为 0,1,-1,2，试判断 \(\left\{  {a}_{n}\right\}\) 是否为 “ \(X\) 数列”，并说明理由；
+
+(2)若 \({S}_{n} = {2}^{n + 1}\) ，证明 \(\left\{  {a}_{n}\right\}\) 为 “ \(X\) 数列”，并求它的“余项数列”的通项公式;
+
+(3)已知 \({a}_{1} = 1\) 的正项数列 \(\left\{  {a}_{n}\right\}\) 为“ \(X\) 数列”,且 \(\left\{  {a}_{n}\right\}\) 的“余项数列”为等差数列,证明 \({S}_{n} \leq  1 + {2}^{n - 2}\) .
+
+
+\end{document}

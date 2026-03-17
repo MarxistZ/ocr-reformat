@@ -1,0 +1,236 @@
+\documentclass[10pt]{article}
+\usepackage[verbose, a4paper, hmargin=2.5cm, vmargin=2.5cm]{geometry}
+
+\usepackage{fontspec}
+\usepackage{ctex}
+\usepackage{paratype}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{esint}
+\usepackage{stmaryrd}
+
+\usepackage[mathbf=sym]{unicode-math}
+\setmainfont{STIX Two Text}
+\setmathfont{STIX Two Math}
+
+\setsansfont{Arial}
+\setmonofont{Courier New}
+
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{mdframed}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, filecolor=magenta, urlcolor=cyan,}
+\urlstyle{same}
+\usepackage[most]{tcolorbox}
+\definecolor{mygray}{RGB}{240,240,240}
+\tcbset{
+  colback=mygray,
+  boxrule=0pt,
+}
+\graphicspath{ {./images/} }
+\newcommand{\HRule}{\begin{center}\rule{0.9\linewidth}{0.2mm}\end{center}}
+\newcommand{\customfootnote}[1]{
+  \let\thefootnote\relax\footnotetext{#1}
+}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\setcounter{MaxMatrixCols}{256}
+\begin{document}
+\section*{卷 40 2024 年普通高等学校招生全国统一考试(全国新课标II卷)}
+
+本试卷满分 150 分, 考试时间 120 分钟.
+
+\section*{一、选择题: 本题共 8 小题, 每小题 5 分, 共 40 分. 在每 小题给出的四个选项中, 只有一项是符合题目要 求的.}
+
+1. 已知 \(z =  - 1 - \mathrm{i}\) ,则 \(\left| z\right|  =\) ( )
+
+A. 0 B. 1
+
+C. \(\sqrt{2}\) D. 2
+
+2. 已知命题 \(p : \forall x \in  \mathbf{R},\left| {x + 1}\right|  > 1\) ; 命题 \(q : \exists x > 0,{x}^{3} = x\) . 则 ( )
+
+A. \(p\) 和 \(q\) 都是真命题
+
+B. \(\neg p\) 和 \(q\) 都是真命题
+
+C. \(p\) 和 \(\neg q\) 都是真命题
+
+D. \(\neg p\) 和 \(\neg q\) 都是真命题
+
+3. 已知向量 \(\mathbf{a},\mathbf{b}\) 满足 \(\left| \mathbf{a}\right|  = 1,\left| {\mathbf{a} + 2\mathbf{b}}\right|  = 2\) ,且 \(\left( {\mathbf{b} - 2\mathbf{a}}\right)  \bot  \mathbf{b}\) , 则 \(\left| \mathbf{b}\right|  =\) ( )
+
+A. \(\frac{1}{2}\) B. \(\frac{\sqrt{2}}{2}\)
+
+C. \(\frac{\sqrt{3}}{2}\) D. 1
+
+4. 某农业研究部门在面积相等的 100 块稻田上种植一种新型水稻, 得到各块稻田的亩产量 (单位: kg) 并整理得下表:
+
+\begin{center}
+\adjustbox{max width=\textwidth}{
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+亩产量 & \makecell{ [900, \\ 950) } & \makecell{ [950, \\ 1 000) } & \makecell{ \(\lbrack {1000}\) , \\ 1050) } & \makecell{ [1050, \\ 1 100) } & \makecell{ \(\lbrack {1100}\) \\ 1 150) } & \makecell{ \(\lbrack {1150},\) \\ 1200) } \\
+\cline{1-7}
+频数 & 6 & 12 & 18 & 30 & 24 & 10 \\
+\cline{1-7}
+\hline
+\end{tabular}
+}
+\end{center}
+
+根据表中数据, 下列结论中正确的是 ( )
+
+A. 100 块稻田亩产量的中位数小于 \({1050}\mathrm{\;{kg}}\)
+
+B. 100 块稻田中亩产量低于 \({1100}\mathrm{\;{kg}}\) 的稻田所占比例超过 80\%
+
+C. 100 块稻田亩产量的极差介于 \({200}\mathrm{\;{kg}}\) 至 \({300}\mathrm{\;{kg}}\) 之间
+
+D. 100 块稻田亩产量的平均值介于 \({900}\mathrm{\;{kg}}\) 至 1000 kg 之间
+
+5. 已知曲线 \(C : {x}^{2} + {y}^{2} = {16}\left( {y > 0}\right)\) ,从 \(C\) 上任意一点 \(P\) 向 \(x\) 轴作垂线段 \(P{P}^{\prime },{P}^{\prime }\) 为垂足,则线段 \(P{P}^{\prime }\) 的中点 \(M\) 的轨迹方程为 ( )
+
+A. \(\frac{{x}^{2}}{16} + \frac{{y}^{2}}{4} = 1\left( {y > 0}\right)\) B. \(\frac{{x}^{2}}{16} + \frac{{y}^{2}}{8} = 1\left( {y > 0}\right)\)
+
+C. \(\frac{{y}^{2}}{16} + \frac{{x}^{2}}{4} = 1\left( {y > 0}\right)\) D. \(\frac{{y}^{2}}{16} + \frac{{x}^{2}}{8} = 1\left( {y > 0}\right)\)
+
+6. 设函数 \(f\left( x\right)  = a{\left( x + 1\right) }^{2} - 1,g\left( x\right)  = \cos x + {2ax}\) . 当 \(x \in \; \left( {-1,1}\right)\) 时,曲线 \(y = f\left( x\right)\) 与 \(y = g\left( x\right)\) 恰有一个交点,则 \(a =\) ( )
+
+A. -1
+
+B. \(\frac{1}{2}\)
+
+C. 1 D. 2
+
+7. 已知正三棱台 \({ABC} - {A}_{1}{B}_{1}{C}_{1}\) 的体积为 \(\frac{52}{3},{AB} = 6,{A}_{1}{B}_{1} = 2\) ， 则 \({A}_{1}A\) 与平面 \({ABC}\) 所成角的正切值为 ( )
+
+A. \(\frac{1}{2}\) B. 1
+
+C. 2 D. 3
+
+8. 设函数 \(f\left( x\right)  = \left( {x + a}\right) \ln \left( {x + b}\right)\) . 若 \(f\left( x\right)  \geq  0\) ,则 \({a}^{2} + {b}^{2}\) 的最小值为 ( )
+
+A. \(\frac{1}{8}\) B. \(\frac{1}{4}\) C. \(\frac{1}{2}\) D. 1
+
+二、选择题:本题共 3 小题, 每小题 6 分, 共 18 分. 在每小题给出的选项中,有多项符合题目要求. 全部选对的得 6 分, 部分选对的得部分分, 有选错的得 0 分.
+
+9. 对于函数 \(f\left( x\right)  = \sin {2x}\) 和 \(g\left( x\right)  = \sin \left( {{2x} - \frac{\pi }{4}}\right)\) ,下列说法中正确的有 ( )
+
+A. \(f\left( x\right)\) 与 \(g\left( x\right)\) 有相同的零点
+
+B. \(f\left( x\right)\) 与 \(g\left( x\right)\) 有相同的最大值
+
+C. \(f\left( x\right)\) 与 \(g\left( x\right)\) 有相同的最小正周期
+
+D. \(f\left( x\right)\) 与 \(g\left( x\right)\) 的图象有相同的对称轴
+
+10. 抛物线 \(C : {y}^{2} = {4x}\) 的准线为 \(l,P\) 为 \(C\) 上动点. 过 \(P\) 作 \(\odot  A : {x}^{2} + {\left( y - 4\right) }^{2} = 1\) 的一条切线, \(Q\) 为切点. 过 \(P\) 作 \(l\) 的垂线,垂足为 \(B\) . 则 ( )
+
+A. \(l\) 与 \(\odot  A\) 相切
+
+B. 当 \(P,A,B\) 三点共线时, \(\left| {PQ}\right|  = \sqrt{15}\)
+
+C. 当 \(\left| {PB}\right|  = 2\) 时, \({PA} \bot  {AB}\)
+
+D. 满足 \(\left| {PA}\right|  = \left| {PB}\right|\) 的点 \(P\) 有且仅有 2 个
+
+11. 设函数 \(f\left( x\right)  = 2{x}^{3} - {3a}{x}^{2} + 1\) ,则 ( )
+
+A. 当 \(a > 1\) 时, \(f\left( x\right)\) 有三个零点
+
+B. 当 \(a < 0\) 时, \(x = 0\) 是 \(f\left( x\right)\) 的极大值点
+
+C. 存在 \(a,b\) ,使得 \(x = b\) 为曲线 \(y = f\left( x\right)\) 的对称轴
+
+D. 存在 \(a\) ,使得点 \(\left( {1,f\left( 1\right) }\right)\) 为曲线 \(y = f\left( x\right)\) 的对称中心
+
+\section*{三、填空题:本题共 3 小题, 每小题 5 分, 共 15 分.}
+
+12. 记 \({S}_{n}\) 为等差数列 \(\left\{  {a}_{n}\right\}\) 的前 \(n\) 项和,若 \({a}_{3} + {a}_{4} = 7,3{a}_{2} + \; {a}_{5} = 5\) ，则 \({S}_{10} =\) \_\_\_\_\_.
+
+13. 已知 \(\alpha\) 为第一象限角， \(\beta\) 为第三象限角， \(\tan \alpha  + \tan \beta  =\) 4, \(\tan \alpha \tan \beta  = \sqrt{2} + 1\) ,则 \(\sin \left( {\alpha  + \beta }\right)  =\) \_\_\_\_\_.
+
+14. 在如图的 \(4 \times  4\) 的方格表中选 4 个方格,要求每行和每列均恰有一个方格被选中, 则共有\_\_\_\_\_种选法. 在所有符合上述要求的选法中, 选中方格中的 4 个数之和的最大值是\_\_\_\_\_.
+
+\begin{center}
+\adjustbox{max width=\textwidth}{
+\begin{tabular}{|c|c|c|c|}
+\hline
+11 & 21 & 31 & 40 \\
+\cline{1-4}
+12 & 22 & 33 & 42 \\
+\cline{1-4}
+13 & 22 & 33 & 43 \\
+\cline{1-4}
+15 & 24 & 34 & 44 \\
+\cline{1-4}
+\hline
+\end{tabular}
+}
+\end{center}
+
+四、解答题:本题共 5 小题, 共 77 分. 解答应写出文字说明、证明过程或演算步骤.
+
+15. (13 分)
+
+记 \(\bigtriangleup  {ABC}\) 的内角 \(A,B,C\) 的对边分别为 \(a,b,c\) ， 已知 \(\sin A + \sqrt{3}\cos A = 2\) .
+
+(1)求 \(A\) ；
+
+(2)若 \(a = 2,\sqrt{2}b\sin C = c\sin {2B}\) ，求 \(\bigtriangleup  {ABC}\) 的周长.
+
+16. (15 分)
+
+已知函数 \(f\left( x\right)  = {\mathrm{e}}^{x} - {ax} - {a}^{3}\) .
+
+(1)当 \(a = 1\) 时,求曲线 \(y = f\left( x\right)\) 在点 \(\left( {1,f\left( 1\right) }\right)\) 处的切线方程;
+
+(2)若 \(f\left( x\right)\) 有极小值,且极小值小于 0,求 \(a\) 的取值范围.
+
+17. (15 分)
+
+如图，平面四边形 \({ABCD}\) 中， \({AB} = 8,{CD} = 3,{AD} = \; 5\sqrt{3},\angle {ADC} = {90}^{ \circ  },\angle {BAD} = {30}^{ \circ  }\) ,点 \(E,F\) 满足 \(\overrightarrow{AE} = \; \frac{2}{5}\overrightarrow{AD},\overrightarrow{AF} = \frac{1}{2}\overrightarrow{AB}\) ,将 \(\bigtriangleup {AEF}\) 沿 \({EF}\) 翻折至 \(\bigtriangleup {PEF}\) ,使得 \({PC} = 4\sqrt{3}\) .
+
+(1)证明: \({EF}\bot {PD}\) ；
+
+(2)求面 \({PCD}\) 与面 \({PBF}\) 所成的二面角的正弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_85_962_374_209_152_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+18. (17 分)
+
+某投篮比赛分为两个阶段，每个参赛队由两名队员组成. 比赛具体规则如下: 第一阶段由参赛队中一名队员投篮 3 次, 若 3 次都未投中, 则该队被淘汰, 比赛成绩为 0 分; 若至少投中一次, 则该队进入第二阶段. 第二阶段由该队的另一名队员投篮 3 次, 每次投篮投中得 5 分，未投中得 0 分，该队的比赛成绩为第二阶段的得分总和. 某参赛队由甲、乙两名队员组成，设甲每次投中的概率为 \(p\) ，乙每次投中的概率为 \(q\) ，各次投中与否相互独立.
+
+(1)若 \(p = {0.4}\) ， \(q = {0.5}\) ，甲参加第一阶段比赛，求甲、 乙所在队的比赛成绩不少于 5 分的概率;
+
+(2)假设 \(0 < p < q\) .
+
+(i) 为使得甲、乙所在队的比赛成绩为 15 分的概率最大，应该由谁参加第一阶段比赛?
+
+(ii) 为使得甲、乙所在队的比赛成绩的数学期望最大, 应该由谁参加第一阶段比赛?
+
+19. (17 分)
+
+已知双曲线 \(C : {x}^{2} - {y}^{2} = m\left( {m > 0}\right)\) ,点 \({P}_{1}\left( {5,4}\right)\) 在 \(C\) 上, \(k\) 为常数, \(0 < k < 1\) . 按照如下方式依次构造点 \({P}_{n}\left( {n = 2,3,\cdots }\right)\) : 过 \({P}_{n - 1}\) 作斜率为 \(k\) 的直线与 \(C\) 的左支交于点 \({Q}_{n - 1}\) ,令 \({P}_{n}\) 为 \({Q}_{n - 1}\) 关于 \(y\) 轴的对称点. 记 \({P}_{n}\) 的坐标为 \(\left( {{x}_{n},{y}_{n}}\right)\) .
+
+(1) 若 \(k = \frac{1}{2}\) ,求 \({x}_{2},{y}_{2}\) ;
+
+(2)证明:数列 \(\left\{  {{x}_{n} - {y}_{n}}\right\}\) 是公比为 \(\frac{1 + k}{1 - k}\) 的等比数列；
+
+(3)设 \({S}_{n}\) 为 \(\bigtriangleup {P}_{n}{P}_{n + 1}{P}_{n + 2}\) 的面积. 证明:对任意正整数 \(n,{S}_{n} = {S}_{n + 1}\) .
+
+
+\end{document}

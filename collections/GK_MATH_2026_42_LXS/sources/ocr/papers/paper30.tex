@@ -1,0 +1,202 @@
+\documentclass[10pt]{article}
+\usepackage[verbose, a4paper, hmargin=2.5cm, vmargin=2.5cm]{geometry}
+
+\usepackage{fontspec}
+\usepackage{ctex}
+\usepackage{paratype}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{esint}
+\usepackage{stmaryrd}
+
+\usepackage[mathbf=sym]{unicode-math}
+\setmainfont{STIX Two Text}
+\setmathfont{STIX Two Math}
+
+\setsansfont{Arial}
+\setmonofont{Courier New}
+
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{mdframed}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, filecolor=magenta, urlcolor=cyan,}
+\urlstyle{same}
+\usepackage[most]{tcolorbox}
+\definecolor{mygray}{RGB}{240,240,240}
+\tcbset{
+  colback=mygray,
+  boxrule=0pt,
+}
+\graphicspath{ {./images/} }
+\newcommand{\HRule}{\begin{center}\rule{0.9\linewidth}{0.2mm}\end{center}}
+\newcommand{\customfootnote}[1]{
+  \let\thefootnote\relax\footnotetext{#1}
+}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\setcounter{MaxMatrixCols}{256}
+\begin{document}
+\section*{卷 30 ●重庆市九龙坡区高 2025 年学业质量调研抽测 (第一次)}
+
+本试卷满分 150 分, 考试时间 120 分钟.
+
+一、选择题: 本题共 8 小题, 每小题 5 分, 共 40 分. 在每小题给出的四个选项中, 只有一项是符合题目要求的.
+
+1. 已知集合 \(M = \{  - 1,3\} ,N = \left\{  {x \mid  {\log }_{3}x \leq  1}\right\}\) ,则 \(M \cap  N =\) ( )
+
+A. \(\varnothing\) B. \(\{  - 1\}\) C. \(\{ 3\}\) D. \(\{  - 1,3\}\)
+
+2. 已知双曲线 \(\frac{{x}^{2}}{{a}^{2}} - \frac{{y}^{2}}{{b}^{2}} = 1\) 的一条渐近线方程为 \(\sqrt{3}x - y = 0\) , 则该双曲线的离心率为 ( )
+
+A. \(\sqrt{5}\) B. 2 C. \(\sqrt{3}\) D. \(\sqrt{2}\)
+
+3. 有 4 位同学各掷骰子 5 次 (骰子出现的点数可能为 1 , \(2,3,4,5,6)\) ，分别记录自己每次掷出的点数，4 位同学根据统计结果，并对自己的试验数据分别做了如下描述, 可以判断一定没有出现点数 1 的是 ( )
+
+A. 平均数为 3 , 中位数为 4
+
+B. 中位数为 3 , 众数为 5
+
+C. 平均数为 4 , 方差为 1.2
+
+D. 中位数为 4 , 方差为 1.6
+
+4. 已知 \(a,b\) 是空间中的两条直线, \(\alpha ,\beta\) 是两个平面,则 ( )
+
+A. 若 \(a \subset  \alpha ,b \subset  \beta\) ,则 \(a,b\) 是异面直线
+
+B. 若 \(a \subset  \alpha ,b \subset  \alpha ,a//\beta ,b//\beta\) ,则 \(\alpha //\beta\)
+
+C. 若 \(a \subset  \alpha ,b \subset  \beta ,\alpha //\beta\) ,则 \(a//b\)
+
+D. 若 \(a \bot  \alpha ,b \bot  \beta ,\alpha //\beta\) ,则 \(a//b\)
+
+5. 某校数学建模兴趣小组收集了一组恒温动物体重 \(W\) (单位: 克) 与心率 \(f\) (单位: 次/分钟) 的对应数据 \(\left( {{W}_{i},{f}_{i}}\right) \left( {i = 1,2,\cdots ,8}\right)\) . 根据生物学常识和散点图得出 \(f\) 与 \(W\) 近似满足 \(f = c{W}^{k}\left( {c,k\text{ 为参数 }}\right)\) ,令 \({x}_{i} = \; \ln {W}_{i},{y}_{i} = \ln {f}_{i}\) ,计算得到 \(\bar{x} = 7,\bar{y} = 4\) . 由最小二乘法得到经验回归方程为 \(\widehat{y} = \widehat{b}x + {6.8}\) ,则 \(k\) 的值为( )
+
+A. -0.4 B. 0.4 C. -0.2 D.0.2
+
+6. 在平行四边形 \({ABCD}\) 中, \(\overrightarrow{AE} = \frac{1}{4}\overrightarrow{AB},\overrightarrow{AF} = \frac{1}{3}\overrightarrow{AD},{CE}\) 与 \({BF}\) 相交于点 \(G\) ,若 \(\overrightarrow{AB} = \mathbf{a},\overrightarrow{AD} = \mathbf{b}\) ,则 \(\overrightarrow{AG} =\) ( )
+
+A. \(\frac{2}{5}\mathbf{a} + \frac{1}{5}\mathbf{b}\) B. \(\frac{2}{5}\mathbf{a} + \frac{3}{5}\mathbf{b}\)
+
+C. \(\frac{3}{7}\mathbf{a} + \frac{1}{7}\mathbf{b}\) D. \(\frac{4}{7}\mathbf{a} + \frac{2}{7}\mathbf{b}\)
+
+7. 已知 \(a > 0,b > 0\) ,则使 \(\frac{1}{a} + \frac{1}{b} \geq  4\) 成立的一个必要不充分条件是 ( )
+
+A. \({a}^{2} + {b}^{2} = 1\) B. \(a + b \geq  {4ab}\)
+
+C. \(a + b = 1\)
+
+D. \(\frac{1}{{a}^{2}} + \frac{1}{{b}^{2}} \geq  8\)
+
+8. 已知函数 \(y = f\left( x\right)\) 满足: \(\left( 1\right) y = f\left( {-1 - x}\right)\) 是偶函数;  \circled{2} 在 \(( - \infty , - 1\rbrack\) 上单调递增. 若 \({x}_{1} < \; 0,{x}_{2} > 0\) 且 \({x}_{1} + {x}_{2} + 2 > 0\) ,则 \(f\left( {x}_{1}\right)\) 与 \(f\left( {x}_{2}\right)\) 的大
+
+小关系是 ( )
+
+A. \(f\left( {x}_{1}\right)  > f\left( {x}_{2}\right)\) B. \(f\left( {x}_{1}\right)  < f\left( {x}_{2}\right)\)
+
+C. \(f\left( {x}_{1}\right)  = f\left( {x}_{2}\right)\) D. 无法确定
+
+二、选择题: 本题共 3 小题, 每小题 6 分, 共 18 分. 在每小题给出的选项中, 有多项符合题目要求. 全部选对的得 6 分, 部分选对的得部分分, 有选错的得 0 分.
+
+9. 已知函数 \(f\left( x\right)  = 2\sin \left( {{\omega x} + \frac{\pi }{6}}\right) \left( {\omega  > 0}\right)\) 的最小正周期为 \(\frac{\pi }{2}\) ,则 ( )
+
+A. \(f\left( 0\right)  = 1\)
+
+B. \(\omega  = 2\)
+
+C. \(f\left( x\right)\) 的单调递增区间为 \(\left\lbrack  {-\frac{\pi }{6} + \frac{k\pi }{2},\frac{\pi }{12} + \frac{k\pi }{2}}\right\rbrack  ,k \in  \mathbf{Z}\)
+
+D. 将函数 \(f\left( x\right)\) 的图象向右平移 \(\frac{\pi }{6}\) 个单位长度后,再将得到的图象上各点的横坐标伸长到原来的 4 倍, 纵坐标不变,得到函数 \(g\left( x\right)\) 的图象,则 \(g\left( x\right)  = \; - 2\cos x\)
+
+10. 已知数列 \(\left\{  {a}_{n}\right\}\) 满足 \({a}_{1} = 1,{a}_{n} = {a}_{n + 1}\left( {1 + 3{a}_{n}}\right) ,n \in  {\mathbf{N}}^{ * }\) , 则 ( )
+
+A. 数列 \(\left\{  \frac{1}{{a}_{n}}\right\}\) 是等差数列
+
+B. \({a}_{n} = {3n} - 2\)
+
+C. 若 \({a}_{1}{a}_{2} + {a}_{2}{a}_{3} + \cdots  + {a}_{n}{a}_{n + 1} = \frac{16}{49}\) ,则 \(n = {16}\)
+
+D. \({a}_{1} + {a}_{2} + {a}_{3} + \cdots  + {a}_{n - 1} + {a}_{n} = \frac{n\left( {{3n} - 1}\right) }{2}\)
+
+11. 已知抛物线 \(C : {y}^{2} = {4x}\) 的焦点为 \(F\) ,过 \(F\) 作两条互相垂直的直线 \({l}_{1},{l}_{2},{l}_{1}\) 与 \(C\) 交于 \(P,Q\) 两点, \({l}_{2}\) 与 \(C\) 交于 \(M,N\) 两点,线段 \({PQ}\) 的中点为 \(G\) ,线段 \({MN}\) 的中点为 \(H\) ,则 ( )
+
+A. 当直线 \({l}_{1}\) 的斜率为 \(\sqrt{3}\) 时, \(\left| {PQ}\right|  = \frac{16}{3}\)
+
+B. 当 \(\left| {PF}\right|  = 2\left| {QF}\right|\) 时, \(\left| {MN}\right|  = {36}\)
+
+C. \(\left| {PQ}\right|  + \left| {MN}\right|\) 的最小值为 18
+
+D. \(\bigtriangleup  {FGH}\) 的面积最小值为 4
+
+\section*{三、填空题: 本题共 3 小题, 每小题 5 分, 共 15 分.}
+
+12. 若 \(\frac{3 + b\mathrm{i}}{1 - \mathrm{i}} = a + b\mathrm{i}\) ( \(a,b\) 为实数, \(\mathrm{i}\) 为虚数单位),则 \(a + \; b =\)
+
+13. 酒驾是严重危害交通安全的违法行为. 为了保障交通安全，根据国家有关规定:100ml血液中酒精含量大于或者等于 \({20}\mathrm{{mg}}\) 且小于 \({80}\mathrm{{mg}}\) 认定为饮酒驾车， 大于或者等于 \({80}\mathrm{{mg}}\) 认定为醉酒驾车. 假设某驾驶员喝了一定量的酒后, 其血液中的酒精含量上升到了 \({0.6}\mathrm{{mg}}/\mathrm{{ml}}\) . 如果停止喝酒以后,他血液中酒精含量会以每小时 30\% 的速度减少，那么他至少经过\_\_\_\_\_个小时后才能驾驶汽车. (结果取整数. 参考数据: \(\lg 3 \approx  {0.48},\lg 7 \approx  {0.85}\) )
+
+14. 若 \(a > 0,b > 0\) ,且 \(a + b = 1\) ,则 \(\frac{2a}{{a}^{2} + b} + \frac{b}{a + {b}^{2}}\) 的最大值是\_\_\_\_\_.
+
+\section*{四、解答题:本题共 5 小题, 共 77 分. 解答应写出文字说 明、证明过程或演算步骤.}
+
+15. (13 分)
+
+在 \(\bigtriangleup {ABC}\) 中,内角 \(A,B,C\) 的对边分别为 \(a,b,c\) , 已知 \({b}^{2} = {ac}\) ,且 \(\cos B = \frac{2}{3}\) .
+
+(1)求 \(\frac{\sin B}{\sin A\sin C}\) 的值；
+
+(2)设 \(\overrightarrow{BA} \cdot  \overrightarrow{BC} = \frac{3}{2}\) ，求 \(a + c\) 的值.
+
+16. (15 分)
+
+已知函数 \(f\left( x\right)  = a{x}^{4}\ln x + b{x}^{4} - c\) 的图象在 \(x = \mathrm{e}\) 处的切线方程为 \(y = {48}{\mathrm{e}}^{3}x - {39}{\mathrm{e}}^{4} - c\) ,其中 \(a,b,c\) 为常数, e 为自然对数的底数.
+
+(1)试确定 \(a,b\) 的值；
+
+(2)求函数 \(f\left( x\right)\) 的单调区间；
+
+(3)若对任意 \(x > 0\) ，不等式 \(f\left( x\right)  \geq   - 4{c}^{2}\) 恒成立，求 \(c\) 的取值范围.
+
+17.(15 分)
+
+如图，在斜三棱柱 \({ABC} - {A}_{1}{B}_{1}{C}_{1}\) 中， \(B{A}_{1} \bot  A{C}_{1}\) ， \({BC} \bot  {C{C}_{1}},{AC} = {BC} = 4,{A}_{1}\) 在底面 \({ABC}\) 上的射影恰为 \({AC}\) 的中点 \(D\) .
+
+(1)证明: \({BC}\bot\) 平面 \({AC}{C}_{1}{A}_{1}\) ；
+
+(2)求二面角 \(A - {A}_{1}B - C\) 的正弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_65_956_282_216_152_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+18.(17 分)
+
+已知椭圆 \(C : \frac{{x}^{2}}{{a}^{2}} + \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > b > 0}\right)\) 的离心率为 \(\frac{1}{2}\) , 其左焦点到点 \(P\left( {3,3}\right)\) 的距离为 5 .
+
+(1)求椭圆 \(C\) 的方程；
+
+(2)若直线 \(l : y = {kx} + m\) 与椭圆 \(C\) 相交于 \(A,B\) 两点(A， \(B\) 不是左、右顶点),且以 \({AB}\) 为直径的圆过椭圆 \(C\) 的左顶点,求证: 直线 \(l\) 过定点,并求出该定点的坐标.
+
+19. (17 分)
+
+在某场乒乓球比赛中, 甲、乙两名运动员进入到了比赛决胜局, 且在该局中的比分为 10:10, 接下来比赛规则如下: 两人轮流各发一个球, 谁赢此球谁就获得 1 分, 直到有一方得分超过对方 2 分时即可获得该局的胜利. 已知甲先发球, 且甲此球取胜的概率为 0.6 . 比赛既是实力的较量, 也是心态的比拼, 以后每球比赛, 若上一球甲获胜, 则甲在下一球比赛中获胜的概率为 0.8 , 若上一球乙获胜, 则甲在下一球比赛中获胜的概率为 \(p\left( {0 < p < 1}\right)\) .
+
+(1)求甲以 12:10 的比分赢得比赛的概率;
+
+(2)若要使甲运动员以后每球比赛获胜的概率都大于 0.6,求 \(p\) 的取值范围;
+
+(3)若 \(p = {0.55}\) ，设甲运动员在第 \(n\) 球比赛中获胜的概率为 \({P}_{n}\) ,数列 \(\left\{  {b}_{n}\right\}\) 满足 \({b}_{n} = \frac{32}{\left| {15}{P}_{n} - {11}\right| } - 4\) ,求证: \(\frac{n}{4} - \frac{1}{4} < \frac{{b}_{1}}{{b}_{2}} + \frac{{b}_{2}}{{b}_{3}} + \frac{{b}_{3}}{{b}_{4}} + \cdots  + \frac{{b}_{n}}{{b}_{n + 1}} < \frac{n}{4}.\)
+
+(参考知识:当 \(c \in  \left( {0,1}\right)\) 时,若 \(n \rightarrow   + \infty\) ,则 \({c}^{n} \rightarrow  0\) )
+
+
+\end{document}

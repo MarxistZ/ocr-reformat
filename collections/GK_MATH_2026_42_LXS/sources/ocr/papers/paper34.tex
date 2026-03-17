@@ -1,0 +1,198 @@
+\documentclass[10pt]{article}
+\usepackage[verbose, a4paper, hmargin=2.5cm, vmargin=2.5cm]{geometry}
+
+\usepackage{fontspec}
+\usepackage{ctex}
+\usepackage{paratype}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{esint}
+\usepackage{stmaryrd}
+
+\usepackage[mathbf=sym]{unicode-math}
+\setmainfont{STIX Two Text}
+\setmathfont{STIX Two Math}
+
+\setsansfont{Arial}
+\setmonofont{Courier New}
+
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{mdframed}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, filecolor=magenta, urlcolor=cyan,}
+\urlstyle{same}
+\usepackage[most]{tcolorbox}
+\definecolor{mygray}{RGB}{240,240,240}
+\tcbset{
+  colback=mygray,
+  boxrule=0pt,
+}
+\graphicspath{ {./images/} }
+\newcommand{\HRule}{\begin{center}\rule{0.9\linewidth}{0.2mm}\end{center}}
+\newcommand{\customfootnote}[1]{
+  \let\thefootnote\relax\footnotetext{#1}
+}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\setcounter{MaxMatrixCols}{256}
+\begin{document}
+\section*{卷 34 9河北省石家庄市 2025 年普通高中毕业年级教学质量检测(一)}
+
+本试卷满分 150 分，考试时间 120 分钟.
+
+\section*{一、选择题: 本题共 8 小题, 每小题 5 分, 共 40 分. 在每小 题给出的四个选项中, 只有一项是符合题目要求的.}
+
+1. 设集合 \(A = \{ x \mid  \left| {x - 1}\right|  \leq  2\} ,B = \left\{  {x \mid  {2}^{x} \geq  1}\right\}\) ,则 \(A \cap  B =\)
+
+A. \(\left( {-1,0}\right)\) B. \(\left\lbrack  {-1,3}\right\rbrack\)
+
+C. \(\left\lbrack  {0,3}\right\rbrack\) D. \(\left\lbrack  {-1,2}\right\rbrack\)
+
+2. 某同学记录了 3 月 1 日到 3 月 8 日每天的最高气温(单位:℃)，分别为13,9,13,10,8,8,15,14，则该组数据的第 80 百分位数为 ( )
+
+A. 10 B. 13 C. 13.5 D. 14
+
+3. 已知函数 \(f\left( x\right)\) 是定义在 \(\mathbf{R}\) 上的奇函数,当 \(x < 0\) 时, \(f\left( x\right)  = {\mathrm{e}}^{x}\) ,则 \(f\left( {\ln 3}\right)  =\) ( )
+
+A. \(- \frac{1}{3}\) B. 3 C. -3
+
+D. \(\frac{1}{3}\)
+
+4. 已知 \(x \in  \left( {0,4}\right)\) ,则 \(f\left( x\right)  = \frac{1}{x} + \frac{16}{4 - x}\) 的最小值为 ( )
+
+A. \(\frac{49}{3}\) B. \(\frac{17}{2}\)
+
+C. \(\frac{19}{3}\) D. \(\frac{25}{4}\)
+
+5. 已知角 \(\alpha\) 的始边与 \(x\) 轴的非负半轴重合,终边经过点 \(P\left( {\cos \theta ,2\sin \theta }\right)\) ,且 \(\cos \alpha  = \frac{1}{3}\) ,则 \(\cos {2\theta } =\) ( )
+
+A. \(- \frac{2\sqrt{2}}{3}\) B. \(\frac{2\sqrt{2}}{3}\)
+
+C. \(- \frac{1}{3}\) D. \(\frac{1}{3}\)
+
+6. 已知函数 \(y = f\left( x\right)\) 的高阶导数为 \(y = {f}^{\left( n\right) }\left( x\right)\) ,即对函数 \(f\left( x\right)\) 连续求 \(n\) 阶导数. 例如 \(f\left( x\right)  = \sin x\) ,则 \({f}^{\prime }\left( x\right)  = \; \cos x,{f}^{\prime \prime }\left( x\right)  =  - \sin x,{f}^{\prime \prime \prime }\left( x\right)  =  - \cos x,{f}^{\left( 4\right) }\left( x\right)  = \sin x\) , \({f}^{\left( 5\right) }\left( x\right)  = \cos x,\cdots\) ,若 \(f\left( x\right)  = g\left( x\right) h\left( x\right)\) ,则 \({f}^{\left( {10}\right) }\left( x\right)\) 的展开式中 \({g}^{\left( 4\right) }\left( x\right) {h}^{\left( 6\right) }\left( x\right)\) 的系数是 ( )
+
+A. 210 B. 255 C. 280 D. 360
+
+( ) 7. 在数字通信中, 信号是由数字 0 和 1 组成的序列. 由于随机因素的干扰, 发送的信号 0 或 1 有可能被错误地接收为 1 或 0 . 已知发送信号 0 时, 接收为 0 和 1 的概率分别为 0.9 和 0.1 ; 发送信号 1 时, 接收为 1 和 0 的概率分别为 0.95 和 0.05 . 假设发送信号 0 和 1 是等可能的,已知接收到的信号为 0 ,则发送的信号是 1 的概率为 ( )
+
+A. \(\frac{1}{20}\) B. \(\frac{1}{19}\)
+
+C. \(\frac{19}{20}\) D. \(\frac{18}{19}\)
+
+8. 在平面直角坐标系 \({xOy}\) 中,点 \(A\left( {0, - 1}\right) ,B\left( {-2,3}\right)\) ,向量 \(\overrightarrow{OP} = s\overrightarrow{OA} + t\overrightarrow{OB}\) ,且 \(s - t + 3 = 0\left( {s,t \in  \mathbf{R}}\right)\) ,若 \(Q\) 为抛物线 \({x}^{2} =  - {2y}\) 上一点,则 \(\left| {PQ}\right|\) 的最小值为 ( )
+
+A. \(\frac{\sqrt{2}}{2}\) B. \(\frac{3\sqrt{2}}{4}\)
+
+C. \(\sqrt{2}\)
+
+D. \(\frac{5\sqrt{2}}{4}\)
+
+二、选择题: 本题共 3 小题, 每小题 6 分, 共 18 分. 在每小题给出的选项中, 有多项符合题目要求. 全部选对的得 6 分, 部分选对的得部分分, 有选错的得 0 分.
+
+9. 已知 \(\mathrm{i}\) 为虚数单位,以下选项正确的是 ( )
+
+A. 若 \(m,n \in  \mathbf{R}\) ,则 \(m + n\mathrm{i} = 2 + \mathrm{i}\) 的充要条件是 \(m = 2,n = 1\)
+
+B. 若复数 \({z}_{1},{z}_{2},{z}_{3}\) 满足 \({z}_{1}{z}_{2} = {z}_{2}{z}_{3}\) ,则 \({z}_{1} = {z}_{3}\)
+
+C. \(i + {i}^{2} + {i}^{3} + \cdots  + {i}^{2025} = i\)
+
+D. 若复数 \(z\) 满足 \(\left| z\right|  = 1\) ,则 \(\left| {z - 3 + {4i}}\right|\) 的最大值为 6
+
+10. 在正方体 \({ABCD} - {A}_{1}{B}_{1}{C}_{1}{D}_{1}\) 中, \({AB} = 2,E,F\) 分别是 \({AD},C{C}_{1}\) 的中点,下列说法正确的是 ( )
+
+A. \({EF}//\) 平面 \({AB}{C}_{1}{D}_{1}\)
+
+B. 异面直线 \({EF}\) 与 \({C}_{1}{D}_{1}\) 所成角的余弦值为 \(\frac{\sqrt{6}}{3}\)
+
+C. 过 \(B,E,F\) 三点的平面截正方体所得截面图形的周长为 \(\frac{7\sqrt{5}}{2}\)
+
+D. 若点 \(M\) 在正方体 \({ABCD} - {A}_{1}{B}_{1}{C}_{1}{D}_{1}\) 表面上运动, 且点 \(M\) 到点 \(A\) 的距离与到点 \(E\) 的距离之比为 \(\sqrt{2}\) , 则点 \(M\) 的轨迹长度为 \(\frac{3\sqrt{2}}{2}\pi\)
+
+11. 在 \(n\) 重伯努利试验中,每次试验事件 \(A\) 发生的概率为 \(p\left( {0 < p < 1}\right)\) ,事件 \(A\) 发生的次数超过一半的概率为 \(P\left( B\right)\) ,下列叙述中正确的是 ( )
+
+A. 若 \(p = \frac{1}{2},n\) 为奇数时, \(P\left( B\right)  > \frac{1}{2}\)
+
+B. 若 \(p = \frac{1}{2},n\) 为偶数时, \(P\left( B\right)  < \frac{1}{2}\)
+
+C. 若 \(0 < p < \frac{1}{2},n\) 为奇数时, \(P\left( B\right)\) 随着 \(n\) 的增大而增大
+
+D. 若 \(0 < p < \frac{1}{2},n\) 为偶数时, \(P\left( B\right)\) 随着 \(p\) 的增大而增大
+
+三、填空题:本题共 3 小题, 每小题 5 分, 共 15 分.
+
+12. 已知 \(f\left( x\right)\) 为幂函数,且 \(f\left( 2\right)  = 4\) ,则 \({\log }_{2}f\left( \frac{1}{2}\right)  =\) \_\_\_\_\_.
+
+13. 已知双曲线 \({x}^{2} - \frac{{y}^{2}}{8} = 1\) 的左、右焦点分别为 \({F}_{1},{F}_{2}\) ,过点 \({F}_{2}\) 且斜率为 \(- 2\sqrt{6}\) 的直线与双曲线交于 \(A,B\) 两点,其中点 \(A\) 在 \(x\) 轴上方,设 \(\bigtriangleup A{F}_{1}{F}_{2}\) 与 \(\bigtriangleup B{F}_{1}{F}_{2}\) 的面积分别为 \({S}_{1},{S}_{2}\) ,则 \(\frac{{S}_{1}}{{S}_{2}} =\) \_\_\_\_\_.
+
+14. 已知方程 \(\left| {4{x}^{2} - {2ax} + 1}\right|  + a{x}^{2} - x = 0\) 有且仅 \(□\) 有两个不相等的正实数根,则实数 \(a\) 的取值范围是\_\_\_\_\_.
+
+\section*{四、解答题:本题共 5 小题, 共 77 分. 解答应写出文字说 明、证明过程或演算步骤.}
+
+15. (13 分)
+
+在 \(\bigtriangleup {ABC}\) 中,角 \(A,B,C\) 的对边分别为 \(a,b,c\) , \({a}^{2} - {c}^{2} = b\left( {{2a}\cos {2A} - b}\right) .\)
+
+(1)求证: \(C = {2A}\) ；
+
+(2)若 \(a = 4,b = 5\) ，求 \(\bigtriangleup  {ABC}\) 的面积.
+
+16. (15 分)
+
+已知函数 \(f\left( x\right)  = {\mathrm{e}}^{2x} - {ax},a \in  \mathbf{R}\) .
+
+(1)讨论 \(y = f\left( x\right)\) 的极值点个数;
+
+(2)若存在实数 \(b\) 使得 \(x\) 轴为曲线 \(g\left( x\right)  = f\left( x\right)  - b\) 的切线,求 \(b\) 的最大值.
+
+17. (15 分)
+
+在三棱柱 \({ABC} - {A}_{1}{B}_{1}{C}_{1}\) 中， \({A{A}_{1}} = {AB} = {AC} = {BC} =\) 2, \(\angle {A}_{1}{AC} = \angle {A}_{1}{AB} = {60}^{ \circ  }\) ,点 \(D\) 为 \({CA}\) 的延长线上一点,且满足 \({DA} = {AC}\) .
+
+(1)从 \(A,B,C,{B}_{1},{C}_{1}\) 这 5 个点中任取 4 个点，可以构成多少个不同的三棱锥? 并列举所有符合条件的三棱锥.
+
+(2)证明: \({BC} \bot  A{A}_{1}\) .
+
+(3)求直线 \({A}_{1}B\) 与平面 \({DB}{B}_{1}\) 所成的角.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_73_985_454_194_133_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+18. (17 分)
+
+已知椭圆 \(C : \frac{{x}^{2}}{{a}^{2}} + \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > b > 0}\right)\) 的一个焦点为 \(F\left( {-2,0}\right)\) ,短轴长为 \(2\sqrt{2}\) .
+
+(1)求椭圆 \(C\) 的标准方程.
+
+(2)直线 \(l : x =  - \frac{{a}^{2}}{2}\) 与 \(x\) 轴交于点 \(Q\) ，过焦点 \(F\left( {-2,0}\right)\) 的直线与椭圆交于 \(M,N\) 两点.
+
+(i) 证明: 点 \(Q\) 在以 \({MN}\) 为直径的圆外.
+
+(ii) 在 \(l\) 上是否存在点 \(E\) 使得 \(\bigtriangleup {EMN}\) 是等边三角形? 若存在,求出直线 \({MN}\) 的方程; 若不存在,请说明理由.
+
+19. (17 分)
+
+已知数列 \(\left\{  {a}_{n}\right\}\) ,其中 \({a}_{n} \in  \mathbf{Z},n \in  {\mathbf{N}}^{ * }\) .
+
+(1)若 \({a}_{n} = n\left( {n \in  {\mathbf{N}}^{ * }}\right)\) ,集合 \({A}_{n} = \left\{  {{a}_{1},{a}_{2},\cdots ,{a}_{n}}\right\}  ,{B}_{n}\) 表示集合 \({A}_{n}\) 的非空子集个数,集合 \({A}_{n}\) 的第 \(i\) 个非空子集中的所有元素之和记为 \({b}_{i}\left( {i = 1,2,\cdots ,{B}_{n}}\right)\) ,设 \({S}_{n} = \mathop{\sum }\limits_{{i = 1}}^{{B}_{n}}{b}_{i},{C}_{n} = \frac{{B}_{n} + 1}{{S}_{n}}\) .
+
+(i) 直接写出 \({C}_{1},{C}_{2},{C}_{3}\) ;
+
+(ii) 计算数列 \(\left\{  {C}_{n}\right\}\) 的前 \(n\) 项和 \({T}_{n}\) .
+
+(2)取 \(n = 5\) ，在数列 \(\left\{  {a}_{n}\right\}\) 中至少有一项为负值，且 \(\mathop{\sum }\limits_{{i = 1}}^{5}{a}_{i} > 0\) ,将数列 \(\left\{  {a}_{n}\right\}\) 各项依次放在正五边形各顶点上,每个顶点一项,任意相邻三个顶点的三项为 \({a}_{i}\) , \({a}_{j},{a}_{k}\) ,若中间项 \({a}_{j} < 0\) ,则进行如下交换,将 \({a}_{i},{a}_{j},{a}_{k}\) 变换为 \({a}_{i} + {a}_{j}, - {a}_{j},{a}_{k} + {a}_{j}\) ,直到正五边形各顶点上的数均为非负时变换终止. 求证: 对任何符合条件的 \(\left\{  {a}_{n}\right\}\) ,上述变换终止只需进行有限多次.
+
+
+\end{document}

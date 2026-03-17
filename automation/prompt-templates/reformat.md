@@ -14,6 +14,13 @@
 执行要求：
 
 - `main.tex` 只做装配，不承载正文
+- `main.tex` 必须设计并启用自定义页脚，不得只使用模板默认页码：
+  - 应使用 `fancyhdr` 或等效方案
+  - 应提供类似 `\SetPaperFooterTitle{...}` 的切换宏
+  - 目录页、各卷正文页应显示不同页脚标题
+  - 在每个 `\input{paper*.tex}` 前显式设置当前卷页脚标题，例如：
+    - `\SetPaperFooterTitle{卷 1：...}`
+    - `\input{paper1.tex}`
 - 正文必须进入 `paper*.tex`
 - `metainfo.yaml` 由重排 agent 生成，但必须是强约束结构化产物，不得自由发挥
 - 若使用 `exam-zh`，必须按渐进式披露顺序参照：

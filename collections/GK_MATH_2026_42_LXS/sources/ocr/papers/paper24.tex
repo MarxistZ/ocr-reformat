@@ -1,0 +1,229 @@
+\documentclass[10pt]{article}
+\usepackage[verbose, a4paper, hmargin=2.5cm, vmargin=2.5cm]{geometry}
+
+\usepackage{fontspec}
+\usepackage{ctex}
+\usepackage{paratype}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{esint}
+\usepackage{stmaryrd}
+
+\usepackage[mathbf=sym]{unicode-math}
+\setmainfont{STIX Two Text}
+\setmathfont{STIX Two Math}
+
+\setsansfont{Arial}
+\setmonofont{Courier New}
+
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{mdframed}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, filecolor=magenta, urlcolor=cyan,}
+\urlstyle{same}
+\usepackage[most]{tcolorbox}
+\definecolor{mygray}{RGB}{240,240,240}
+\tcbset{
+  colback=mygray,
+  boxrule=0pt,
+}
+\graphicspath{ {./images/} }
+\newcommand{\HRule}{\begin{center}\rule{0.9\linewidth}{0.2mm}\end{center}}
+\newcommand{\customfootnote}[1]{
+  \let\thefootnote\relax\footnotetext{#1}
+}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\setcounter{MaxMatrixCols}{256}
+\begin{document}
+\section*{卷 24 陕西省 2025 年高考适应性检测(二)}
+
+本试卷满分 150 分, 考试时间 120 分钟.
+
+\section*{一、选择题: 本题共 8 小题, 每小题 5 分, 共 40 分. 在每 小题给出的四个选项中, 只有一项是符合题目要 求的.}
+
+1. 已知复数 \(z = \left( {1 - \mathrm{i}}\right) \left( {2 - \mathrm{i}}\right) {\mathrm{i}}^{3}\) ,则复数 \(z\) 在复平面内所对应的点的坐标为 ( )
+
+A. \(\left( {3,1}\right)\) B. \(\left( {-3, - 1}\right)\)
+
+C. \(\left( {3, - 1}\right)\) D. \(\left( {-3,1}\right)\)
+
+2. 已知集合 \(A = \{ \left( {x,y}\right) \left| {y = {x}^{2} - {2x} - 1\} ,B = \{ \left( {x,y}\right) }\right| y = \; {2x} - 5\}\) ,则 \(A \cap  B\) 的元素个数是 ( )
+
+A. 0 B. 1 C. 2 D. 无数
+
+3. 已知向量 \(\mathbf{a} = \left( {1, - 1}\right) ,\mathbf{b} = \left( {m,2}\right)\) ,若 \(\left( {\mathbf{a} - 2\mathbf{b}}\right)  \cdot  \mathbf{a} = 0\) ,则 \(\mathbf{a} \cdot  \mathbf{b} =\) ( )
+
+A. -8 B. -16 C. 1 D. -20
+
+4. 甲、乙进行射击训练. 已知甲、乙射中 10 环的概率分别为 0.5 和 0.4 , 且两人是否射中 10 环互不影响. 甲、 乙各射击 1 次, 若 10 环被射中, 则只被甲射中的概率为 ( )
+
+A. \(\frac{3}{8}\) B. \(\frac{1}{4}\) C. \(\frac{3}{7}\) D. \(\frac{2}{7}\)
+
+5. 2025 年 1 月西藏定日发生 6.8 级地震,已知 \(M\) (里氏震级) 的计算公式为 \(M = \lg A - \lg {A}_{0}\) (其中 \(A\) 是被测地震最大振幅，常数 \({A}_{0}\) 是 “标准地震” 的振幅), 5 级地震给人的震感已比较明显，则定日这次地震的最大振幅大约是 5 级地震最大振幅的 (参考数据: \({10}^{1.8} \approx  {63}\) ) ( )
+
+A. 1.8 倍 B. 18 倍 C. 63 倍 D. 128 倍
+
+6. 已知一个圆锥的底面圆半径为 2 , 其侧面展开图是一个圆心角为 \(\frac{2\pi }{3}\) 的扇形,则该圆锥的体积为( )
+
+A. \(2\sqrt{2}\pi\) B. \(\frac{2\pi }{3}\) C. \(\frac{{16}\sqrt{2}\pi }{3}\) D. \(\frac{4\sqrt{35}\pi }{3}\)
+
+7. 在 \(\bigtriangleup {ABC}\) 中,角 \(A,B,C\) 所对的边分别为 \(a,b,c\) ,且 \({\sin }^{2}A{\sin }^{2}B + {\cos }^{2}A{\cos }^{2}B - \frac{1}{2}{\cos }^{2}C = \frac{1}{4},A = \frac{11}{24}\pi\) ,则 \(C =\) ( )
+
+A. \(\frac{\pi }{3}\) B. \(\frac{\pi }{6}\) C. \(\frac{\pi }{2}\) D. \(\frac{\pi }{4}\)
+
+8. 设 \(M\) 是椭圆 \(C : \frac{{x}^{2}}{{a}^{2}} + \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > b > 0}\right)\) 的上顶点, \(P\) 是 \(C\) 上的一个动点. 当 \(P\) 运动到下顶点时, \(\left| {PM}\right|\) 取得最大值,则 \(C\) 的离心率的取值范围是 ( )
+
+A. \(\left\lbrack  {\frac{\sqrt{2}}{2},1}\right)\) B. \(\left( {0,\frac{1}{2}}\right\rbrack\)
+
+C. \(\left\lbrack  {\frac{1}{2},1}\right)\) D. \(\left( {0,\frac{\sqrt{2}}{2}}\right\rbrack\)
+
+二、选择题: 本题共 3 小题, 每小题 6 分, 共 18 分. 在每小题给出的选项中, 有多项符合题目要求. 全部选对的得 6 分, 部分选对的得部分分, 有选错的得 0 分.
+
+9. 已知函数 \(f\left( x\right)  = \frac{1}{2}\sin \left( {{2x} - \frac{\pi }{3}}\right)\) ,则下列说法正确的是 ( ) A. \(f\left( x\right)\) 的最小正周期为 \({2\pi }\)
+
+B. 直线 \(x = \frac{17\pi }{12}\) 是函数 \(y = f\left( x\right)\) 的图象的一条对称轴
+
+C. 函数 \(y = f\left( x\right)\) 的图象向左平移 \(\frac{\pi }{6}\) 个单位长度后关于原点对称
+
+D. \(f\left( x\right)\) 在区间 \(\left\lbrack  {0,\frac{\pi }{3}}\right\rbrack\) 上单调递增
+
+10. 下列说法正确的是 ( )
+
+A. 在一元线性回归分析中,如果回归系数 \(\widehat{b}\) 的值为正,说明变量间存在正相关关系
+
+B. \(y = {\sin }^{2}x - {2x}\) 的最小正周期为 \({2\pi }\)
+
+C. 决定系数 \({R}^{2}\) 越接近 1,则残差平方和越小,说明拟合效果好
+
+D. 在一元线性回归分析中,如果 \(r\) 的值为 -0.98,说明变量间存在微弱相关关系
+
+11. 已知函数 \(y = f\left( {2 + {x}^{3}}\right)\) 为奇函数,函数 \(y = \; f\left( x\right)\) 的图象关于直线 \(y = x\) 对称,且当 \(1 \leq \; x \leq  2\) 时, \(f\left( x\right)  = \sin \frac{\pi x}{2}\) ,则下列说法正确的是 ( )
+
+A. \(f\left( x\right)\) 的最小正周期为 4
+
+B. \(f\left( 0\right)  = 2\)
+
+C. \(f\left( \frac{7}{2}\right)  =  - \frac{5}{3}\)
+
+D. 函数 \(y = f\left( x\right)\) 的图象关于点 \(\left( {2,0}\right)\) 对称
+
+\section*{三、填空题:本题共 3 小题, 每小题 5 分, 共 15 分.}
+
+12. 记 \({S}_{n}\) 为数列 \(\left\{  {a}_{n}\right\}\) 的前 \(n\) 项和,若 \({S}_{n} = 2{a}_{n} - 1\) ,则 \({a}_{7} =\) \_\_\_\_\_.
+
+13. \({\left( x + y + {2z}\right) }^{5}\) 的展开式中， \(x{y}^{2}{z}^{2}\) 的系数是\_\_\_\_\_.
+
+14. 已知函数 \(f\left( x\right)  = 2\sin x - {\mathrm{e}}^{x} + {\mathrm{e}}^{-x}\) ,则关于 \(x\) 的不等式 \(f\left( {{x}^{2} - 4}\right)  + f\left( {3x}\right)  < 0\) 的解集为\_\_\_\_\_.
+
+四、解答题:本题共 5 小题, 共 77 分. 解答应写出文字说明、证明过程或演算步骤.
+
+15. (13 分)
+
+某工厂生产优质钢索, 现需要通过不同场次进行钢索检测抽查. 现从 \(A,B\) 机器内随机选取了 40 组 \(\left( {A,B\text{ 各 20 组 }}\right)\) ,记录了他们的不同长度 (单位: cm),并将数据整理如表所示:
+
+\begin{center}
+\adjustbox{max width=\textwidth}{
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+\makecell{ 长度 \\ 组别 } & 0\textasciitilde 20 & 21\textasciitilde 50 & 51\textasciitilde 80 & 81\textasciitilde 100 & >100 \\
+\cline{1-6}
+\(A\) & 1 & 2 & 3 & 8 & 6 \\
+\cline{1-6}
+\(B\) & 0 & 3 & 7 & 8 & 2 \\
+\cline{1-6}
+\hline
+\end{tabular}
+}
+\end{center}
+
+长度超过 \({80}\mathrm{\;{cm}}\) 被系统评定为 “优质”,否则被系统评定为“备选”.
+
+(1)利用样本估计总体的思想，试估计该工厂生产的钢索中长度超过 \({100}\mathrm{\;{cm}}\) 的概率;
+
+(2)根据题意完成下面的 \(2 \times  2\) 列联表,并据此判断能否有 90\% 的把握认为 “评定类型” 与 “组别” 有关?
+
+\begin{center}
+\adjustbox{max width=\textwidth}{
+\begin{tabular}{|c|c|c|c|}
+\hline
+\phantom{X} & 优质 & 备选 & 总计 \\
+\cline{1-4}
+\(A\) & \phantom{X} & \phantom{X} & \phantom{X} \\
+\cline{1-4}
+\(B\) & \phantom{X} & \phantom{X} & \phantom{X} \\
+\cline{1-4}
+总计 & \phantom{X} & \phantom{X} & \phantom{X} \\
+\cline{1-4}
+\hline
+\end{tabular}
+}
+\end{center}
+
+附: \({\chi }^{2} = \frac{n{\left( ad - bc\right) }^{2}}{\left( {a + b}\right) \left( {c + d}\right) \left( {a + c}\right) \left( {b + d}\right) }\) ，其中 \(n = a + b + c + d\) .
+
+\begin{center}
+\adjustbox{max width=\textwidth}{
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+\(\alpha\) & 0.100 & 0.050 & 0.010 & 0.005 & 0.001 \\
+\cline{1-6}
+\({x}_{\alpha }\) & 2.706 & 3.841 & 6.635 & 7.879 & 10.828 \\
+\cline{1-6}
+\hline
+\end{tabular}
+}
+\end{center}
+
+16. (15 分)
+
+已知数列 \(\left\{  {a}_{n}\right\}\) 满足 \({a}_{1} = 1,{a}_{n} = 3{a}_{n - 1} + 4\left( {n \geq  2}\right)\) . 设 \({b}_{n} = {\log }_{3}\left( {{a}_{n} + 2}\right)\) .
+
+(1)求证:数列 \(\left\{  {{a}_{n} + 2}\right\}\) 是等比数列,并求数列 \(\left\{  {a}_{n}\right\}\) 的通项公式;
+
+(2)设数列 \({c}_{n} = \frac{{3}^{{b}_{n}}}{{a}_{n} \cdot  {a}_{n + 1}}\) ，且对任意正整数 \(n\) ，不等式 \({c}_{n} \leq  \lambda\) 恒成立,求实数 \(\lambda\) 的取值范围.
+
+17. (15 分)
+
+已知函数 \(f\left( x\right)  = \left( {{ax} + 1}\right) \ln x - \left( {a + 1}\right) x\) ,其中 \(a \neq  0\) .
+
+(1)若 \(a > 0\) ，判断 \({f}^{\prime }\left( x\right)\) 的单调性；
+
+(2)当 \(a < 0\) 时，若函数 \(f\left( x\right)\) 有两个零点，求实数 \(a\) 的取值范围.
+
+18. (17 分)
+
+如图所示,三棱柱 \({ABC} - {A}_{1}{B}_{1}{C}_{1}\) 所有棱长都为 \(2,O\) 为 \({BC}\) 中点, \(D\) 为 \({A}_{1}C\) 与 \(A{C}_{1}\) 交点, \(\angle {B}_{1}{BC} = \; {60}^{ \circ  }\) .
+
+(1)证明: \({CD}//\) 平面 \({AO}{B}_{1}\) ；
+
+(2)证明:平面 \({BCD} \bot\) 平面 \(A{B}_{1}{C}_{1}\) ；
+
+(3)若直线 \(D{B}_{1}\) 与平面 \({AO}{B}_{1}\) 所成角的余弦值为 \(\frac{3\sqrt{13}}{13}\) ,求平面 \({A}_{1}C{B}_{1}\) 与平面 \(C{B}_{1}{C}_{1}\) 的夹角的余弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_53_1513_497_213_164_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+19. (17 分)
+
+阅读以下材料:已知在平面直角坐标系 \({xOy}\) 中， 将点 \(P\left( {x,y}\right)\) 绕原点 \(O\) 按逆时针方向旋转 \(\alpha\) 角,利用公式 \(\left\{  \begin{array}{l} {x}^{\prime } = x\cos \alpha  - y\sin \alpha , \\  {y}^{\prime } = x\sin \alpha  + y\cos \alpha , \end{array}\right.\) 可得到点 \({P}^{\prime }\left( {{x}^{\prime },{y}^{\prime }}\right)\) . 现将双曲线 \({xy} = 2\) 绕原点 \(O\) 按逆时针方向旋转 \(\frac{3\pi }{4}\) 得到双曲线 \(E\) .
+
+(1)求双曲线 \(E\) 的标准方程.
+
+(2)通过对上述材料的学习，某数学兴趣小组在研究 \(f\left( x\right)  = \frac{\sqrt{3}}{3}\left( {x + \frac{6}{x}}\right)\) 的图象和性质时,发现该函数的图象是双曲线,求其离心率是多少?
+
+(3)若 \(A\left( {m,n}\right)\) 是 \(E\) 上一动点,直线 \({mx} - {ny} = 8\) 与 \(E\) 交于 \(B,C\) 两点,证明:三角形 \({ABC}\) 的面积为定值.
+
+
+\end{document}

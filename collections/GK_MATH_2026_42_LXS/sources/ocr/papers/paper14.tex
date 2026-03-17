@@ -1,0 +1,200 @@
+\documentclass[10pt]{article}
+\usepackage[verbose, a4paper, hmargin=2.5cm, vmargin=2.5cm]{geometry}
+
+\usepackage{fontspec}
+\usepackage{ctex}
+\usepackage{paratype}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{esint}
+\usepackage{stmaryrd}
+
+\usepackage[mathbf=sym]{unicode-math}
+\setmainfont{STIX Two Text}
+\setmathfont{STIX Two Math}
+
+\setsansfont{Arial}
+\setmonofont{Courier New}
+
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{mdframed}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, filecolor=magenta, urlcolor=cyan,}
+\urlstyle{same}
+\usepackage[most]{tcolorbox}
+\definecolor{mygray}{RGB}{240,240,240}
+\tcbset{
+  colback=mygray,
+  boxrule=0pt,
+}
+\graphicspath{ {./images/} }
+\newcommand{\HRule}{\begin{center}\rule{0.9\linewidth}{0.2mm}\end{center}}
+\newcommand{\customfootnote}[1]{
+  \let\thefootnote\relax\footnotetext{#1}
+}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\setcounter{MaxMatrixCols}{256}
+\begin{document}
+卷 14 东北三省三校
+
+东北师大附中 2025 年高三第一次联合模拟考试辽宁省实验中学
+
+本试卷满分 150 分，考试时间 120 分钟.
+
+\section*{一、选择题:本题共 8 小题, 每小题 5 分, 共 40 分. 在每小 题给出的四个选项中,只有一项是符合题目要求的.}
+
+1. 已知集合 \(A = \{ x \mid  x > 2\} ,B = \left\{  {x\left| {\;{\log }_{2}x > \frac{1}{2}}\right. }\right\}\) ,则()
+
+A. \(A \cup  B = \mathbf{R}\) B. \(A \cap  B = \varnothing\)
+
+C. \(B \subseteq  A\) D. \(A \subseteq  B\)
+
+2. 若复数 \(z\) 满足 \(\mathrm{i}z = 1 - \mathrm{i}\) ,则 \(z\) 的虚部为 ( )
+
+A. -1 B. -i
+
+C. 1 D. i
+
+3. 已知命题 \(p : \forall x \geq  0,x + \frac{1}{x + 1} \geq  1;q : \exists x \geq  0,x + \frac{1}{x + 1} \leq  1\) , 下列判断正确的是 ( )
+
+A. \(p,q\) 均为真命题
+
+B. \(p\) 为真命题, \(q\) 为假命题
+
+C. \(p\) 为假命题, \(q\) 为真命题
+
+D. \(p,q\) 均为假命题
+
+4. 已知向量 \(\mathbf{a} = \left( {x,2}\right) ,\mathbf{b} = \left( {1,y}\right)\) ,则下列等式中,有且仅有一组实数 \(x,y\) 使其成立的是 ( )
+
+A. \(\mathbf{a}//\left( {\mathbf{a} + \mathbf{b}}\right)\) B. \(\mathbf{a} \bot  \mathbf{b}\)
+
+C. \(\left| \mathbf{a}\right|  + \left| \mathbf{b}\right|  = 3\) D. \(\left| {\mathbf{a} + 2\mathbf{b}}\right|  = 1\)
+
+5. 已知 \(\frac{\pi }{3}\) 为曲线 \(y = \cos x\) 与 \(y = \sin \left( {{2x} + \varphi }\right) \left( {0 \leq  \varphi  < \pi }\right)\) 的一个交点的横坐标,则函数 \(f\left( x\right)  = \sin \left( {{2x} + \varphi }\right)\) 的一个单调递增区间为 ( )
+
+A. \(\left\lbrack  {-\frac{\pi }{3},\frac{\pi }{4}}\right\rbrack\) B. \(\left\lbrack  {\frac{2\pi }{3},\frac{7\pi }{6}}\right\rbrack\)
+
+C. \(\left\lbrack  {-\frac{\pi }{6},\frac{\pi }{3}}\right\rbrack\) D. \(\left\lbrack  {-\pi , - \frac{2\pi }{3}}\right\rbrack\)
+
+6. 已知在 \(A,B,C\) 三个地区暴发了流感,这三个地区分别有 6\%, 5\%, 4\% 的人患了流感. 假设这三个地区人口数量的比为 \(3 : 2 : 1\) ,现从这三个地区中任意选取一个人，则这个人患流感的概率为 ( )
+
+A. \(\frac{7}{150}\) B. \(\frac{31}{600}\)
+
+C. \(\frac{4}{75}\) D. \(\frac{8}{25}\)
+
+7. 已知圆台的母线与下底面所成角的正弦值为 \(\frac{\sqrt{3}}{2}\) ,则此圆台的表面积与其内切球 (与圆台的上下底面及每条母线都相切的球) 的表面积之比为 ( )
+
+A. \(\frac{4}{3}\) B. \(\frac{3}{2}\)
+
+C. \(\frac{8}{3}\) D. \(\frac{13}{6}\)
+
+8. 已知点 \(F\left( {0,1}\right)\) ,圆 \(M : {x}^{2} + {\left( y + 1\right) }^{2} = 1\) 上一动点 \(P\) ,以 \({PF}\) 为直径的圆 \(N\) 交 \(x\) 轴于 \(A,B\) 两点,则 \(\left| {MN}\right|\) 的取值范围是 ( )
+
+A. \(\left\lbrack  {\frac{1}{2},\frac{3}{2}}\right\rbrack\) B. \(\left\lbrack  {\frac{1}{2},\frac{3}{2}}\right)\)
+
+C. \(\left( {\frac{1}{2},1}\right)\) D. \(\left\lbrack  {\frac{1}{2},1}\right\rbrack\)
+
+二、选择题: 本题共 3 小题, 每小题 6 分, 共 18 分. 在每小题给出的选项中,有多项符合题目要求. 全部选对的得 6 分, 部分选对的得部分分, 有选错的得 0 分.
+
+9. 下列说法正确的是 ( )
+
+A. 已知一组各不相同的数据 \({x}_{i}\left( {1 \leq  i \leq  {30},i \in  \mathbf{N}}\right)\) ,去掉其中最大和最小两个数据后，剩下的 28 个数据的 22\% 分位数不等于原来数据的 22\% 分位数
+
+B. 若事件 \(A,B\) 满足 \(0 < P\left( A\right)  < 1,0 < P\left( B\right)  < 1\) ,且 \(P\left( {A\bar{B}}\right)  = P\left( A\right) \left\lbrack  {1 - P\left( B\right) }\right\rbrack\) ,则事件 \(A,B\) 相互独立
+
+C. 若随机变量 \(X\) 服从正态分布 \(N\left( {3,{\sigma }^{2}}\right)\) ,且 \(P(X \leq \; 4) = {0.6}\) ,则 \(P\left( {3 < X < 4}\right)  = {0.2}\)
+
+D. 已知具有线性相关关系的变量 \(x,y\) ,其经验回归方程为 \(\widehat{y} = {0.4x} - {2m}\) ,若样本点的中心为 \(\left( {m,{3.2}}\right)\) ,则 \(m =  - 4\)
+
+10. 已知数列 \(\left\{  {a}_{n}\right\}\) 是首项为 2 的等比数列,其前 \(n\) 项和为 \({S}_{n}\) ,若 \(2{a}_{2} + 6 = {S}_{3}\) ,则 ( )
+
+A. \({a}_{n} \geq  0\)
+
+B. \({S}_{n} \geq  0\)
+
+C. \({a}_{n + 2} \geq  {a}_{n},{S}_{n + 2} \geq  {S}_{n}\)
+
+D. \({a}_{n} = 2{S}_{n} - 2\)
+
+11. 已知函数 \(f\left( x\right)\) 的定义域为 \(\mathbf{R},f\left( {x + y}\right)  - f\left( {x - y}\right)  = \; f\left( {x + \frac{1}{2}}\right) f\left( {y + \frac{1}{2}}\right) ,f\left( 0\right)  \neq  0\) ,则下列说法正确的是 ( )
+
+A. \(f\left( 1\right)  = 2\)
+
+B. \(f\left( 0\right)  =  - 2\)
+
+C. \(f\left( \frac{1}{2}\right)  = 2\)
+
+D. \(f\left( x\right)\) 是偶函数
+
+\section*{三、填空题:本题共 3 小题, 每小题 5 分, 共 15 分.}
+
+12. 已知函数 \(f\left( x\right)  = {x}^{3} + {2a}{x}^{2} + {a}^{2}x\) 在 \(x = 1\) 处取得极小值, 则 \(a =\)
+
+13. 已知 \(\tan \left( {\alpha  + \frac{\pi }{4}}\right)  = 2\) ,则 \(\sin \left( {{2\alpha } + \frac{\pi }{4}}\right)\) 的值为\_\_\_\_\_.
+
+14. 已知抛物线 \(C : {y}^{2} = {4x}\) 的焦点为 \(F\) ,过点 \(Q\left( {1,{y}_{0}}\right)\) 作抛物线的两条切线,切点分别为 \(A,B\) ,若 \(\bigtriangleup {FAB}\) 的面积小于 4,则四边形 QAFB 面积的取值范围是
+
+\section*{四、解答题:本题共 5 小题, 共 77 分. 解答应写出文字说 明、证明过程或演算步骤.}
+
+15. (13 分)
+
+如图，在四棱锥 \(Q - {ABCD}\) 中，四边形 \({ABCD}\) 为直角梯形, \({CD}//{AB},{BC} \bot  {AB},{QA} = {QD} = {AD} = {AB} = \; {2CD} = 2\) .
+
+(1)证明: \({BQ}\bot {AD}\) ；
+
+(2)若 \({QB} = \sqrt{6}\) ，求平面 \({QAD}\) 与平面 \({QBC}\) 夹角的余弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_32_2104_432_181_123_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+16. (15 分)
+
+已知函数 \(f\left( x\right)  = \frac{1}{2}\ln \frac{x}{2 - x},g\left( x\right)  = m\left( {x - 1}\right)\) .
+
+(1)求曲线 \(y = f\left( x\right)\) 在点 \(\left( {1,f\left( 1\right) }\right)\) 处的切线方程；
+
+(2)若当 \(x \in  \lbrack 1,2)\) 时，恒有 \(f\left( x\right)  \geq  g\left( x\right)\) ，求实数 \(m\) 的取值范围.
+
+17. (15 分)
+
+记锐角三角形 \({ABC}\) 的内角 \(A,B,C\) 的对边分别为 \(a,b,c\) ,已知 \({ab}\left( {{a}^{2} + {b}^{2} - {c}^{2}}\right)  = 4\overrightarrow{AC} \cdot  \overrightarrow{BC}\) .
+
+(1)求 \({ab}\) ；
+
+(2)若 \({\sin }^{2}A + {\sin }^{2}B + {\sin }^{2}C = 2 + \cos A\cos B\) ，求 \(\bigtriangleup  {ABC}\) 的面积.
+
+18. (17 分)
+
+已知点 \(A,B\) 分别为双曲线 \(\Gamma  : \frac{{x}^{2}}{{a}^{2}} - \frac{{y}^{2}}{{b}^{2}} = 1(a > 0,b >\) 0) 的左、右顶点, \(\Gamma\) 的离心率为 2,过点 \(B\) 作垂直于 \(x\) 轴的直线 \(l,P\) 为直线 \(l\) 上一点, \(D\) 为双曲线右支上一点,直线 \({PD}\) 交双曲线左支于 \(C\) 点,直线 \({AD},{AC}\) 分别交直线 \({OP}\left( O\right.\) 为坐标原点 \()\) 于点 \(E,F\) ,当点 \(P\) 的坐标为 \(\left( {a,b}\right)\) 时, \(\overrightarrow{PA} \cdot  \overrightarrow{PB} = 3\) .
+
+(1)求双曲线 \(\Gamma\) 的方程；
+
+(2)求 \(\frac{\left| OE\right| }{\left| OF\right| }\) 的值.
+
+19. (17 分)
+
+如果数列 \(\left\{  {x}_{n}\right\}\) 满足: 存在实数 \({G}_{1},{G}_{2}\) ,使得对任意 \(n \in  {\mathbf{N}}^{ * }\) ,有 \({G}_{1} \leq  {x}_{n} \leq  {G}_{2}\) ,那么称数列 \(\left\{  {x}_{n}\right\}\) 有界,其中 \({G}_{1}\) 为 \(\left\{  {x}_{n}\right\}\) 的下界, \({G}_{2}\) 为 \(\left\{  {x}_{n}\right\}\) 的上界.
+
+(1)写出数列 \(\left\{  {x}_{n}\right\}\) 无界的定义.
+
+(2)已知 \({a}_{n} = \frac{1}{{n}^{2}},{b}_{n} = \frac{1}{n}\) ，数列 \(\left\{  {a}_{n}\right\}\) ， \(\left\{  {b}_{n}\right\}\) 的前 \(n\) 项和分别为 \({A}_{n},{B}_{n}\) ,讨论数列 \(\left\{  {A}_{n}\right\}  ,\left\{  {B}_{n}\right\}\) 的有界性.
+
+(3)两个整数数列 \(\left\{  {a}_{n}\right\}  ,\left\{  {b}_{n}\right\}\) 满足方程 \(\left( {{a}_{n} - }\right. \; \left. {a}_{n - 1}\right)  \cdot  \left( {{a}_{n} - {a}_{n - 2}}\right)  + \left( {{b}_{n} - {b}_{n - 1}}\right) \left( {{b}_{n} - {b}_{n - 2}}\right)  = 0(n = 3,4\) , \(5,\cdots )\) .
+
+证明: 存在 \(k \in  {\mathbf{N}}^{ * }\) ,使得 \({a}_{k} = {a}_{k + 2}\) .
+
+
+\end{document}

@@ -1,0 +1,225 @@
+\documentclass[10pt]{article}
+\usepackage[verbose, a4paper, hmargin=2.5cm, vmargin=2.5cm]{geometry}
+
+\usepackage{fontspec}
+\usepackage{ctex}
+\usepackage{paratype}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{esint}
+\usepackage{stmaryrd}
+
+\usepackage[mathbf=sym]{unicode-math}
+\setmainfont{STIX Two Text}
+\setmathfont{STIX Two Math}
+
+\setsansfont{Arial}
+\setmonofont{Courier New}
+
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{mdframed}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, filecolor=magenta, urlcolor=cyan,}
+\urlstyle{same}
+\usepackage[most]{tcolorbox}
+\definecolor{mygray}{RGB}{240,240,240}
+\tcbset{
+  colback=mygray,
+  boxrule=0pt,
+}
+\graphicspath{ {./images/} }
+\newcommand{\HRule}{\begin{center}\rule{0.9\linewidth}{0.2mm}\end{center}}
+\newcommand{\customfootnote}[1]{
+  \let\thefootnote\relax\footnotetext{#1}
+}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\setcounter{MaxMatrixCols}{256}
+\begin{document}
+\section*{卷 2 重庆市 2025 年高三第一次联合诊断检测}
+
+本试卷满分 150 分, 考试时间 120 分钟.
+
+\section*{一、选择题:本题共 8 小题, 每小题 5 分, 共 40 分. 在每 小题给出的四个选项中, 只有一项是符合题目要 求的.}
+
+1. 已知集合 \(A = \{ x\left| {3 < x < 6\} ,B = \{ x}\right| x \leq  4\}\) ,则 \(A \cup  B =\) ( )
+
+A. \(\{ x \mid  3 < x \leq  4\}\) B. \(\{ x \mid  x < 6\}\)
+
+C. \(\{ x \mid  4 \leq  x < 6\}\) D. \(\{ x \mid  x \leq  4\}\)
+
+2. 已知 \(a \in  \mathbf{R}\) ,则 “ \({x}^{2} + {2x} + a > 0\) 的解集为 \(\mathbf{R}\) ” 是 “ \(a > 0\) ” 的 ( )
+
+A. 充分不必要条件
+
+B. 必要不充分条件
+
+C. 充要条件
+
+D. 既不充分也不必要条件
+
+3. 已知 \(O\) 为坐标原点,点 \(A\left( {1,\sqrt{3}}\right)\) ,将 \(\overrightarrow{OA}\) 绕点 \(O\) 按逆时针方向旋转 \(\frac{\pi }{3}\) 得到 \(\overrightarrow{O{A}^{\prime }}\) ,则 \(\overrightarrow{OA} - \overrightarrow{O{A}^{\prime }}\) 的模等于 ( )
+
+A. 2 B. \(2\sqrt{2}\)
+
+C. \(2\sqrt{3}\) D. 4
+
+4. 已知平行六面体 \({ABCD} - {A}_{1}{B}_{1}{C}_{1}{D}_{1}\) 的体积为 1,若将其截去三棱锥 \(A - {A}_{1}{B}_{1}{D}_{1}\) ,则剩余部分几何体的体积为 ( )
+
+A. \(\frac{7}{12}\) B. \(\frac{2}{3}\)
+
+C. \(\frac{3}{4}\) D. \(\frac{5}{6}\)
+
+5. 若 \({\sin }^{2}\theta  = \cos \theta\) ,则 \(\cos {2\theta } =\) ( )
+
+A. \(\sqrt{5} - 3\) B. \(2 - \sqrt{5}\)
+
+C. \(\sqrt{5} - 2\) D. \(3 - \sqrt{5}\)
+
+6. 已知 \(\bigtriangleup {ABC}\) 的内角 \(A,B,C\) 的对边分别为 \(a,b,c\) ,若 \(a = 1,b + c = 2,A = \frac{\pi }{4}\) ,则 \(\sin B + \sin C =\) ( )
+
+A. \(\frac{\sqrt{2}}{2}\) B. \(\frac{2\sqrt{2}}{3}\)
+
+C. 1 D. \(\sqrt{2}\)
+
+7. 已知双曲线 \(E : \frac{{x}^{2}}{{a}^{2}} - \frac{{y}^{2}}{{b}^{2}} = 1\left( {a > 0,b > 0}\right)\) 的右焦点为 \(F(c\) , \(0),A,B\) 是其一条渐近线上的两点,且 \(\left| {AB}\right|  = {2a}\) ,若 \(\bigtriangleup {ABF}\) 的面积等于 \(c\) ,则 \(c\) 的最小值为 ( )
+
+A. \(\sqrt{2}\) B. 2
+
+C. \(2\sqrt{2}\) D. 4
+
+8. 已知数列 \(\left\{  {a}_{n}\right\}\) 的通项 \({a}_{n} = {n}^{2} + {\lambda n}\left( {\lambda  \in  \mathbf{R}}\right)\) ,若 \(\exists p,q \in \; {\mathbf{N}}^{ * }\) ,且 \(p \neq  q\) ,使得 \({a}_{p} = {a}_{q} =  - {120}\) ,则 \(\lambda\) 的取值个数为 ( )
+
+A. 0 B. 1
+
+C. 8 D. 无数
+
+\section*{二、选择题:本题共 3 小题, 每小题 6 分, 共 18 分. 在每 小题给出的选项中, 有多项符合题目要求. 全部选对 的得 6 分, 部分选对的得部分分, 有选错的得 0 分.}
+
+9. 某科研院所共有科研人员 200 人，统计得到如下数据:
+
+\begin{center}
+\adjustbox{max width=\textwidth}{
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+\makecell{ 研究学科 \\ 性别 } & 数学 & 物理 & 化学 & 生物 & 合计 \\
+\cline{1-6}
+女 & 15 & 10 & 24 & 31 & 80 \\
+\cline{1-6}
+男 & 45 & 40 & 18 & 17 & 120 \\
+\cline{1-6}
+合计 & 60 & 50 & 42 & 48 & 200 \\
+\cline{1-6}
+\hline
+\end{tabular}
+}
+\end{center}
+
+欲了解该所科研人员的创新能力，决定抽取 40 名科研人员进行调查，那么 ( )
+
+A. 若按照研究学科进行分层随机抽样 (按比例分配), 则数学学科科研人员一定被抽取 12 人
+
+B. 若按照性别进行分层随机抽样 (按比例分配), 则男性科研人员可能被抽取 20 人
+
+C. 若按照简单随机抽样, 则女性科研人员一定被抽取 10 人
+
+D. 若按照简单随机抽样, 则可能抽出的均为数学学科科研人员
+
+10. 声音源于物体振动所产生的、能够激发听觉的波动. 为了有效地消除噪声, 人类研发了主动降噪的技术, 该技术的原理是通过电子设备模拟产生一种与目标噪声频率、振幅完全相同，但相位恰好相反(即相位差为 \(\pi\) 的奇数倍)的声音，理论上就可以和噪声完全抵消. 某一目标噪声的数学函数模型是 \(f\left( x\right)  = \; \frac{3}{4}\sin \left( {\frac{2}{3}x - \frac{\pi }{6}}\right)\) ,则可以作为降噪模拟声的数学函数模型有 ( )
+
+A. \(g\left( x\right)  =  - \frac{3}{4}\sin \left( {\frac{2}{3}x - \frac{\pi }{6}}\right)\)
+
+B. \(g\left( x\right)  = \frac{3}{4}\cos \left( {\frac{2}{3}x + \frac{\pi }{3}}\right)\)
+
+C. \(g\left( x\right)  = \frac{3}{4}\cos \left( {\frac{2}{3}x}\right)\)
+
+D. \(g\left( x\right)  = \frac{3}{4}\cos \left( {\frac{2}{3}x - \frac{\pi }{6}}\right)\)
+
+11. 在平面直角坐标系 \({xOy}\) 中,已知点 \({F}_{1}\left( {-1,0}\right) ,{F}_{2}(1\) , \(0)\) ,若满足 \(\left| {P{F}_{1}}\right|  \cdot  \left| {P{F}_{2}}\right|  = a\) ( \(a\) 为正常数) 的动点 \(P\left( {x,y}\right)\) 的轨迹为 \(C\) ,则下列说法正确的是 ( )
+
+A. \(\exists a > 0\) ,使得曲线 \(C\) 经过原点 \(O\)
+
+B. \(\forall a > 1\) ,曲线 \(C\) 既是轴对称图形,也是中心对称图形
+
+C. 当 \(a = {1.2}\) 时, \(\bigtriangleup P{F}_{1}{F}_{2}\) 面积的最大值为 \(\frac{\sqrt{5}}{5}\)
+
+D. 当 \(a = 8\) 时,曲线 \(C\) 围成的面积大于曲线 \(E : \frac{{x}^{2}}{8} + \; \frac{{y}^{2}}{7} = 1\) 围成的面积
+
+\section*{三、填空题:本题共 3 小题, 每小题 5 分, 共 15 分.}
+
+12. 已知 \({\mathrm{i}}^{2} =  - 1\) ,若复数 \(z = \left( {1 + \mathrm{i}}\right) \left( {1 - \mathrm{i}}\right)  + 2\mathrm{i}\) ,则 \(\left| z\right|  =\)
+
+13. 已知圆 \({C}_{1} : {x}^{2} + {y}^{2} + {2x} = 0,{C}_{2} : {x}^{2} + {y}^{2} - {4x} - {8y} + 4 = 0,P,Q\) 分别是 \({C}_{1},{C}_{2}\) 上的动点,则 \(\left| {PQ}\right|\) 的最大值为\_\_\_\_\_.
+
+14. 若函数 \(f\left( x\right)  = x\left( {{2}^{-x} - a}\right)  - \left| {x - 1}\right|\) 有且仅有一个零点 \({x}_{0}\) ,且 \({x}_{0} > 0\) ,则实数 \(a\) 的取值集合为\_\_\_\_\_.
+
+四、解答题: 本题共 5 小题, 共 77 分. 解答应写出文字说明、证明过程或演算步骤.
+
+15. (13 分)
+
+已知函数 \(f\left( x\right)  = {2x} + {2a}\ln x - \frac{1}{x}\left( {a \in  \mathbf{R}}\right)\) .
+
+(1)当 \(a =  - 1\) 时,求曲线 \(y = f\left( x\right)\) 在点 \(\left( {1,f\left( 1\right) }\right)\) 处的切线方程;
+
+(2)已知 \(a\) 为整数，若 \(f\left( x\right)\) 在 \(\left( {2,3}\right)\) 上单调递减，且在 \(\left( {4, + \infty }\right)\) 上单调递增,求 \(a\) .
+
+16. (15 分)
+
+如图,在四棱锥 \(P - {ABCD}\) 中, \({PA} \bot\) 底面 \({ABCD}\) , 四边形 \({ABCD}\) 为矩形, \({AB} = {AD} = \frac{\sqrt{2}}{2}{PD}\) ,点 \(E\) 在棱 \({PB}\) 上,且直线 \({PD}\) 与 \({CE}\) 所成的角为 \(\frac{\pi }{6}\) .
+
+(1)证明: \(E\) 为棱 \({PB}\) 的中点；
+
+(2)求直线 \({CD}\) 与平面 \({ACE}\) 所成角的正弦值.
+
+\begin{center}
+\includegraphics[max width=0.2\textwidth]{images/bo_d6siaev7aajc739gq8s0_9_415_344_192_178_0.jpg}
+\end{center}
+\hspace*{3em} 
+
+17. (15 分)
+
+已知抛物线 \(C : {y}^{2} = {4x}\) ,过点 \(F\left( {1,0}\right)\) 的直线 \(l\) 与抛物线交于 \(A,B\) 两点,点 \(A\) 在 \(x\) 轴上方, \({AM},{BN}\) 均垂直于 \(C\) 的准线,垂足分别为 \(M,N\) .
+
+(1)当 \(\left| {AB}\right|  = 3\left| {BN}\right|\) 时，求直线 \(l\) 的方程；
+
+(2)已知 \(O\) 为坐标原点，证明: \(\left| {OA}\right|  \cdot  \left| {OB}\right|  = \; \left| {OM}\right|  \cdot  \left| {ON}\right|\) .
+
+18. (17 分)
+
+2019 年 7 月 30 日国家市场监督管理总局第 11 次局务会议审议通过《食品安全抽样检验管理办法》, 自 2019 年 10 月 1 日起实施. 某地市场监管部门对当地一食品厂生产的水果罐头开展固形物含量抽样检验, 按照国家标准规定, 在一瓶水果罐头中, 固形物含量不低于 55\% 为优级品, 固形物含量低于 55\%且不低于 50\% 为一级品, 固形物含量低于 50\% 为二级品或不合格品.
+
+(1)现有 6 瓶水果罐头, 已知其中 2 瓶为优级品, 4 瓶为一级品.
+
+ \circled{1} 若每次从中随机取出 1 瓶, 取出的罐头不放回, 求在第 1 次抽到优级品的条件下, 第 2 次抽到一级品的概率;
+
+ \circled{2} 对这 6 瓶罐头依次进行检验，每次检验后不放回， 直到区分出 6 瓶罐头的等级时终止检验，记检验次数为 \(X\) ,求随机变量 \(X\) 的分布列与期望.
+
+(2)已知该食品厂生产的水果罐头的优级品率为 \(p\left( {0 < p < 1}\right)\) ,且各件产品是否为优级品相互独立,若在 10 次独立重复抽检中,至少有 8 次抽到优级品的概率不小于 \(7 \times  {0.75}^{9}\) (约为 0.5256 ),求 \(p\) 的最小值.
+
+19. (17 分)
+
+由边长为 \(1,1,\sqrt{2}\) 的等腰直角三角形出发,用两种方法构造新的直角三角形:
+
+ \circled{1} 以原三角形的短直角边为新三角形的短直角边， 原三角形的斜边为新三角形的长直角边;
+
+ \circled{2} 以原三角形的长直角边为新三角形的短直角边, 原三角形的斜边为新三角形的长直角边.
+
+设 \({k}_{0} = \left( {1;1;\sqrt{2}}\right)\) ,由方法 \circled{1} , \circled{2} 均可得到 \({k}_{1} = (1;\sqrt{2}\) ; \(\sqrt{3}\) ),接下来继续使用上述两种方法,得到三角形序列 \(\left\{  {{k}_{n} \mid  {k}_{n} = \left( {{a}_{n};{b}_{n};{c}_{n}}\right) }\right\}\) (其中 \({a}_{n},{b}_{n},{c}_{n}\) 是直角三角形 \({k}_{n}\) 的三条边,且 \({a}_{n} \leq  {b}_{n},{c}_{n}\) 为斜边),满足对于任意 \(n \in  {\mathbf{N}}^{ * }\) ,有 \({k}_{2n} = \left( {{a}_{n};{c}_{n};\sqrt{{a}_{n}^{2} + {c}_{n}^{2}}}\right) ,{k}_{{2n} + 1} = \left( {{b}_{n};{c}_{n}}\right.\) ; \(\left. \sqrt{{b}_{n}^{2} + {c}_{n}^{2}}\right)\) .
+
+(1)设 \({t}_{n} = {k}_{{2}^{n - 1}}\left( {n \in  {\mathbf{N}}^{ * }}\right)\) ，求 \(\left\{  {t}_{n}\right\}\) 的通项公式；
+
+(2)若 \({k}_{n} = \left( {5;6;\sqrt{61}}\right)\) ，求 \(n\) ；
+
+(3) 证明: 在直角三角形序列 \(\left\{  {k}_{n}\right\}\) 中,若 \(i \neq  j\) ,则 \(\frac{{a}_{i}}{{b}_{i}} \neq  \frac{{a}_{j}}{{b}_{j}}\)
+
+
+\end{document}
