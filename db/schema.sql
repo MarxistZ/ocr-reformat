@@ -68,8 +68,13 @@ CREATE TABLE IF NOT EXISTS question_annotation (
 
   status TEXT NOT NULL DEFAULT 'new',
   tags_json TEXT NOT NULL DEFAULT '[]',
+  knowledge_tags_json TEXT NOT NULL DEFAULT '[]',
+  method_tags_json TEXT NOT NULL DEFAULT '[]',
+  teaching_usage_json TEXT NOT NULL DEFAULT '[]',
   note TEXT NOT NULL DEFAULT '',
   importance INTEGER NOT NULL DEFAULT 0,
+  difficulty INTEGER,
+  is_typical INTEGER NOT NULL DEFAULT 0,
 
   mastery TEXT NOT NULL DEFAULT 'unknown',
   review_count INTEGER NOT NULL DEFAULT 0,
@@ -85,6 +90,8 @@ CREATE TABLE IF NOT EXISTS question_annotation (
 
   FOREIGN KEY (question_id) REFERENCES question_core(question_id) ON DELETE CASCADE,
   CHECK (importance >= 0 AND importance <= 5),
+  CHECK (difficulty IS NULL OR (difficulty >= 1 AND difficulty <= 5)),
+  CHECK (is_typical IN (0, 1)),
   CHECK (is_starred IN (0, 1))
 );
 
@@ -103,5 +110,10 @@ CREATE INDEX IF NOT EXISTS idx_question_annotation_status
 CREATE INDEX IF NOT EXISTS idx_question_annotation_importance
   ON question_annotation(importance);
 
-COMMIT;
+CREATE INDEX IF NOT EXISTS idx_question_annotation_difficulty
+  ON question_annotation(difficulty);
 
+CREATE INDEX IF NOT EXISTS idx_question_annotation_is_typical
+  ON question_annotation(is_typical);
+
+COMMIT;

@@ -215,10 +215,24 @@
   - 默认 `new`
 - `tags_json`
   - 个人标签数组
+- `knowledge_tags_json`
+  - 知识点标签数组
+  - 用于按知识点检索相关题目
+- `method_tags_json`
+  - 方法标签数组
+  - 用于按解题方法检索相关题目
+- `teaching_usage_json`
+  - 教学用途标签数组
+  - 例如 `课堂例题`、`课后巩固`、`专题突破`
 - `note`
   - 备注、评语、注意事项
 - `importance`
   - 0-5
+- `difficulty`
+  - 1-5，可为空
+  - 用于主观难度判断
+- `is_typical`
+  - 是否为典型题
 - `mastery`
   - 默认 `unknown`
 - `review_count`
@@ -235,7 +249,8 @@
 说明：
 
 - 这张表不应在同步 `question_core` 时被覆盖
-- 当前阶段不单独拆标签表和错因表，保持简单
+- 当前阶段将知识点、方法、教学用途仍保留在 annotation 层
+- 当前阶段不单独拆标签表、错因表、知识点树表，保持简单
 
 ---
 

@@ -10,12 +10,30 @@
       "type": "array",
       "items": {"type": "string"}
     },
+    "knowledge_tags": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "method_tags": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "teaching_usage": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
     "note": {"type": "string"},
     "importance": {
       "type": "integer",
       "minimum": 0,
       "maximum": 5
     },
+    "difficulty": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 5
+    },
+    "is_typical": {"type": "boolean"},
     "mastery": {"type": "string"},
     "review_count": {
       "type": "integer",
