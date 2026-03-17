@@ -7,8 +7,10 @@
 你只能读取以下路径：
 
 - `automation/prompt-templates/reformat.md`
+- `automation/prompt-templates/review.md`
 - `docs/EXAM_ZH_AUTHORING_CONTRACT.md`
 - `docs/EXAM_ZH.md`
+- `docs/PAPER_FORMAT.md`
 - `docs/SYSTEM_SPEC.md`
 - `collections/GK_MATH_2026_10YREAL_LXS/prompts/`
 - `collections/GK_MATH_2026_10YREAL_LXS/scripts/build_subcollection.sh`
@@ -27,7 +29,9 @@
 
 - 检查顶层共享规范是否已经明确：
   - `main.tex` 只做入口
+  - `main.tex` 满足 `docs/PAPER_FORMAT.md` 中的装配、目录与特殊页脚规范
   - `paper*.tex` 承载正文
+  - `paper*.tex` 满足 `docs/PAPER_FORMAT.md` 中的标题层级与题目组织规范
   - `metainfo.yaml` 由 agent 生成
   - `questions.jsonl` 由 Python 脚本生成
   - `metainfo.yaml` 会被 Python 校验

@@ -7,8 +7,10 @@
 你只能读取以下路径：
 
 - `automation/prompt-templates/reformat.md`
+- `automation/prompt-templates/review.md`
 - `docs/EXAM_ZH_AUTHORING_CONTRACT.md`
 - `docs/EXAM_ZH.md`
+- `docs/PAPER_FORMAT.md`
 - `docs/SYSTEM_SPEC.md`
 - `collections/GK_MATH_2026_42_LXS/collection.meta.yaml`
 - `collections/GK_MATH_2026_42_LXS/prompts/`
@@ -31,6 +33,12 @@
   - `subcollection_key` 为 `level`
   - `subcollections` 为 `intro/basic/intermediate/advanced`
   - 不再保留旧年份列表
+- 检查 `main.tex` / `paper*.tex` 相关规范是否已经对齐 `docs/PAPER_FORMAT.md`：
+  - `main.tex` 只做装配
+  - `main.tex` 有目录与特殊页脚
+  - `paper*.tex` 以 `\hypertarget` 与 `\PaperTitle` 开头
+  - 大题标题使用 `\section*`
+  - 题目进入 `question/problem`
 - 检查各 level prompt 是否已经薄实例化：
   - 先引用顶层模板和协议
   - 只保留本 level OCR 输入、可写目录和构建命令
