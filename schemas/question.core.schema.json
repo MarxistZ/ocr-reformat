@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QuestionCoreRecord",
+  "type": "object",
+  "required": [
+    "question_id",
+    "collection_id",
+    "subcollection_id",
+    "paper_id",
+    "question_no",
+    "question_type",
+    "source_file",
+    "latex_source"
+  ],
+  "properties": {
+    "question_id": {"type": "string"},
+    "collection_id": {"type": "string"},
+    "subcollection_id": {"type": "string"},
+    "paper_id": {"type": "string"},
+    "question_no": {"type": "string"},
+    "question_type": {"type": "string"},
+    "source_file": {"type": "string"},
+    "source_anchor": {"type": "string"},
+    "latex_source": {"type": "string"},
+    "subject": {"type": "string"},
+    "stage": {"type": "string"},
+    "origin_type": {"type": "string"},
+    "year": {"type": ["integer", "null"]},
+    "curriculum": {"type": ["string", "null"]},
+    "paper_title": {"type": ["string", "null"]},
+    "asset_refs": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "extra_meta": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

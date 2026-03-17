@@ -2,17 +2,30 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "CollectionMeta",
   "type": "object",
-  "required": ["id", "title", "template", "subcollections"],
+  "required": [
+    "id",
+    "title",
+    "template",
+    "source_type",
+    "subcollection_key",
+    "entry_format",
+    "subcollections"
+  ],
   "properties": {
     "id": {"type": "string"},
     "title": {"type": "string"},
     "template": {"type": "string"},
     "source_type": {"type": "string"},
     "subcollection_key": {"type": "string"},
+    "entry_format": {"type": "string"},
+    "source_files": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
     "subcollections": {
       "type": "array",
       "items": {"type": "string"}
     }
-  }
+  },
+  "additionalProperties": true
 }
-

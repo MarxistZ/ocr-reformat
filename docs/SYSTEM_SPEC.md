@@ -167,8 +167,22 @@ collections/
 
 collection 专属 prompt。
 
-- `reformat-<function>.md`
+- `reformat-<subcollection>.md`
 - `review.md`
+
+全局 prompt 模板位于：
+
+- `automation/prompt-templates/reformat.md`
+- `automation/prompt-templates/review.md`
+- `automation/prompt-templates/extract-questions.md`
+- `automation/prompt-templates/annotate.md`
+
+其中：
+
+- `reformat` 用于 OCR 重排
+- `review` 用于共享质检
+- `extract-questions` 用于题目基础记录抽取
+- `annotate` 用于标注交互层设计与约束
 
 ### `scripts/`
 

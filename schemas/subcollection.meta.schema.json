@@ -2,7 +2,15 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "SubcollectionMeta",
   "type": "object",
-  "required": ["id", "collection_id", "entry", "papers", "question_index", "risks_file"],
+  "required": [
+    "id",
+    "collection_id",
+    "title",
+    "entry",
+    "papers",
+    "question_index",
+    "risks_file"
+  ],
   "properties": {
     "id": {"type": "string"},
     "collection_id": {"type": "string"},
@@ -17,12 +25,16 @@
           "id": {"type": "string"},
           "title": {"type": "string"},
           "file": {"type": "string"}
-        }
+        },
+        "additionalProperties": true
       }
     },
     "question_index": {"type": "string"},
     "risks_file": {"type": "string"},
-    "output_pdf": {"type": "string"}
-  }
+    "output_pdf": {"type": "string"},
+    "extra_meta": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
 }
-

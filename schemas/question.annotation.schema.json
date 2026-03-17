@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QuestionAnnotationRecord",
+  "type": "object",
+  "required": ["question_id"],
+  "properties": {
+    "question_id": {"type": "string"},
+    "status": {"type": "string"},
+    "tags": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "note": {"type": "string"},
+    "importance": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "mastery": {"type": "string"},
+    "review_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "last_reviewed_at": {"type": ["string", "null"]},
+    "next_review_at": {"type": ["string", "null"]},
+    "mistake_types": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "is_starred": {"type": "boolean"}
+  },
+  "additionalProperties": true
+}
