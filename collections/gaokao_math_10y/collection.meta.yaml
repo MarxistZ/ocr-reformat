@@ -1,0 +1,22 @@
+id: gaokao_math_10y
+title: 十年高考数学真题汇编
+template: exam-zh
+source_type: ocr_latex
+subcollection_key: year
+entry_format: tex
+source_files:
+  - sources/original/master.pdf
+  - sources/original/book_scan.pdf
+  - sources/ocr/master.tex
+subcollections:
+  - 2016
+  - 2017
+  - 2018
+  - 2019
+  - 2020
+  - 2021
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+

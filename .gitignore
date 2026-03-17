@@ -1,16 +1,17 @@
-# Nested repositories are managed independently for now.
-/work/
+# Archived pre-migration repository snapshot.
+/old/
+
+# Third-party and nested repositories.
 /third_party/exam-zh/
 
-# Agent run artifacts and logs.
-/automation/agents/runs/
+# Collection outputs and logs.
+/collections/*/dist/
+/collections/*/logs/
 *.log
 *.pid
 *.out
 
 # Build and generated outputs.
-/dist/
-/build/
 *.aux
 *.synctex.gz
 *.xdv
@@ -25,22 +26,14 @@ __pycache__/
 .venv/
 venv/
 
-# Extraction pipeline working data.
-/extract_answer/results/
-/extract_answer/work/
-/extract_answer/logs/
-
-# Image and other bulky binary assets are not tracked in the outer repo.
-/assets/
-/fix/*.png
+# Large original source material and bulky assets remain local by default.
+/collections/*/sources/original/
+/collections/*/sources/assets/images/
 *.jpg
 *.jpeg
 *.png
 
-# Large original source material.
-/sources/original/
-/sources/master/
-
 # OS/editor noise.
 .DS_Store
 Thumbs.db
+

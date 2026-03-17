@@ -1,0 +1,23 @@
+id: 2020
+collection_id: gaokao_math_10y
+title: 2020 年高考数学
+entry: main.tex
+papers:
+  - id: paper1
+    title: "卷 1：全国新高考 I 卷"
+    file: paper1.tex
+  - id: paper2
+    title: "卷 2：全国新高考 II 卷"
+    file: paper2.tex
+  - id: paper3
+    title: "卷 3：全国 I 卷"
+    file: paper3.tex
+  - id: paper4
+    title: "卷 4：全国 II 卷"
+    file: paper4.tex
+  - id: paper5
+    title: "卷 5：全国 III 卷"
+    file: paper5.tex
+question_index: questions.jsonl
+risks_file: RISKS.md
+output_pdf: ../../dist/2020.pdf

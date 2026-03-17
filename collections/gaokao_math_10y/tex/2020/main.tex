@@ -1,0 +1,79 @@
+\documentclass{exam-zh}
+
+\usepackage{amsmath}
+\usepackage{esint}
+\usepackage{stmaryrd}
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{fancyhdr}
+
+\examsetup{
+  page/size = a4paper,
+  fillin/show-answer = false,
+  solution/show-solution = hide
+}
+
+\graphicspath{{../../sources/assets/images/}}
+\everymath{\displaystyle}
+\setcounter{MaxMatrixCols}{256}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\title{2020 年普通高等学校招生全国统一考试数学真题汇编}
+\subject{数学}
+\newcommand{\ObjectiveScratchSpace}{\par\vspace{10\baselineskip}}
+\newcommand{\ProblemPageBreak}{\par\vspace*{\fill}\clearpage}
+\newcommand{\PaperTitle}[2]{%
+  \clearpage
+  \begin{center}
+    {\zihao{3}\bfseries \parbox{0.9\textwidth}{\centering #1}\par}
+    \vspace{0.5em}
+    {\zihao{-4}#2\par}
+  \end{center}
+  \vspace{1em}
+}
+\newcommand{\PaperDirectoryItem}[2]{\item \hyperlink{#1}{#2}}
+\newcommand{\CurrentPaperFooterTitle}{}
+\newcommand{\SetPaperFooterTitle}[1]{\gdef\CurrentPaperFooterTitle{#1}}
+\newcommand{\ApplyPaperFooterStyle}{%
+  \fancypagestyle{plain}{%
+    \fancyhf{}
+    \fancyfoot[C]{\small \CurrentPaperFooterTitle\ 第 \thepage\ 页（共 \pageref{LastPage}\ 页）}
+  }%
+  \pagestyle{plain}%
+}
+
+\begin{document}
+\ApplyPaperFooterStyle
+\maketitle
+
+\SetPaperFooterTitle{目录}
+\section*{试卷目录}
+
+\begin{itemize}
+  \PaperDirectoryItem{paper:2020:1}{卷 1：全国新高考 I 卷}
+  \PaperDirectoryItem{paper:2020:2}{卷 2：全国新高考 II 卷}
+  \PaperDirectoryItem{paper:2020:3}{卷 3：全国 I 卷}
+  \PaperDirectoryItem{paper:2020:4}{卷 4：全国 II 卷}
+  \PaperDirectoryItem{paper:2020:5}{卷 5：全国 III 卷}
+\end{itemize}
+
+\clearpage
+\SetPaperFooterTitle{卷 1：2020 全国新高考 I 卷}
+\input{paper1.tex}
+\SetPaperFooterTitle{卷 2：2020 全国新高考 II 卷}
+\input{paper2.tex}
+\SetPaperFooterTitle{卷 3：2020 全国 I 卷}
+\input{paper3.tex}
+\SetPaperFooterTitle{卷 4：2020 全国 II 卷}
+\input{paper4.tex}
+\SetPaperFooterTitle{卷 5：2020 全国 III 卷}
+\input{paper5.tex}
+
+\end{document}

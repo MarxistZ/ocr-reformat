@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QuestionIndexRecord",
+  "type": "object",
+  "required": ["question_id", "collection", "subcollection", "paper", "number", "status"],
+  "properties": {
+    "question_id": {"type": "string"},
+    "collection": {"type": "string"},
+    "subcollection": {"type": "string"},
+    "paper": {"type": "string"},
+    "number": {"type": "string"},
+    "type": {"type": "string"},
+    "source_anchor": {"type": "string"},
+    "status": {"type": "string"},
+    "tags": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  }
+}
+

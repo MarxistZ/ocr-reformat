@@ -1,0 +1,85 @@
+\documentclass{exam-zh}
+
+\usepackage{amsmath}
+\usepackage{esint}
+\usepackage{stmaryrd}
+\usepackage{makecell}
+\usepackage{wasysym}
+\usepackage{pifont}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{booktabs,array,multirow}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{fancyhdr}
+
+\examsetup{
+  page/size = a4paper,
+  fillin/show-answer = false,
+  solution/show-solution = hide
+}
+
+\graphicspath{{../../sources/assets/images/}}
+\everymath{\displaystyle}
+\setcounter{MaxMatrixCols}{256}
+\newcommand{\lt}{\mathrel{<}}
+\newcommand{\gt}{\mathrel{>}}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{\node[shape=circle,draw,inner sep=1.5pt] (char) {\small #1};}}
+\title{2023 年普通高等学校招生全国统一考试数学真题汇编}
+\subject{数学}
+\newcommand{\ObjectiveScratchSpace}{\par\vspace{10\baselineskip}}
+\newcommand{\ProblemPageBreak}{\par\vspace*{\fill}\clearpage}
+\newcommand{\PaperTitle}[2]{%
+  \clearpage
+  \begin{center}
+    {\zihao{3}\bfseries \parbox{0.9\textwidth}{\centering #1}\par}
+    \vspace{0.5em}
+    {\zihao{-4}#2\par}
+  \end{center}
+  \vspace{1em}
+}
+\newcommand{\PaperDirectoryItem}[2]{\item \hyperlink{#1}{#2}}
+\newcommand{\CurrentPaperFooterTitle}{}
+\newcommand{\SetPaperFooterTitle}[1]{\gdef\CurrentPaperFooterTitle{#1}}
+\newcommand{\ApplyPaperFooterStyle}{%
+  \fancypagestyle{plain}{%
+    \fancyhf{}
+    \fancyfoot[C]{\small \CurrentPaperFooterTitle\ 第 \thepage\ 页（共 \pageref{LastPage}\ 页）}
+  }%
+  \pagestyle{plain}%
+}
+
+\begin{document}
+\ApplyPaperFooterStyle
+\maketitle
+
+\SetPaperFooterTitle{目录}
+\section*{试卷目录}
+
+\begin{itemize}
+  \PaperDirectoryItem{paper:2023:1}{卷 1：2023 年普通高等学校招生全国统一考试（全国新课标 I 卷）}
+  \PaperDirectoryItem{paper:2023:2}{卷 2：2023 年普通高等学校招生全国统一考试（全国新课标 II 卷）}
+  \PaperDirectoryItem{paper:2023:3}{卷 3：2023 年普通高等学校招生全国统一考试（全国乙卷）}
+  \PaperDirectoryItem{paper:2023:4}{卷 4：2023 年普通高等学校招生全国统一考试（全国甲卷）}
+  \PaperDirectoryItem{paper:2023:5}{卷 5：2023 年普通高等学校招生全国统一考试（北京卷） 数学}
+  \PaperDirectoryItem{paper:2023:6}{卷 6：2023 年普通高等学校招生全国统一考试（天津卷） 数学}
+  \PaperDirectoryItem{paper:2023:7}{卷 7：2023 年普通高等学校招生全国统一考试（上海卷）}
+\end{itemize}
+
+\clearpage
+\SetPaperFooterTitle{卷 1：2023 全国新课标 I 卷}
+\input{paper1.tex}
+\SetPaperFooterTitle{卷 2：2023 全国新课标 II 卷}
+\input{paper2.tex}
+\SetPaperFooterTitle{卷 3：2023 全国乙卷}
+\input{paper3.tex}
+\SetPaperFooterTitle{卷 4：2023 全国甲卷}
+\input{paper4.tex}
+\SetPaperFooterTitle{卷 5：2023 北京卷}
+\input{paper5.tex}
+\SetPaperFooterTitle{卷 6：2023 天津卷}
+\input{paper6.tex}
+\SetPaperFooterTitle{卷 7：2023 上海卷}
+\input{paper7.tex}
+
+\end{document}

@@ -7,23 +7,25 @@
 你只能读取以下路径：
 
 - `docs/<SPEC_FILE>`
-- `sources/<RAW_PATH>`
-- `work/<BASELINE_PATH>/`
-- `work/<TARGET_PATH>/`
-- `assets/`
+- `collections/<collection_id>/sources/<RAW_PATH>`
+- `collections/<collection_id>/tex/<BASELINE_PATH>/`
+- `collections/<collection_id>/tex/<TARGET_PATH>/`
+- `collections/<collection_id>/sources/assets/`
 - `third_party/`
 - `scripts/<BUILD_SCRIPT>`
 
 你只能修改以下路径：
 
-- `work/<TARGET_PATH>/`
-- `dist/<TARGET_ARTIFACT>`
+- `collections/<collection_id>/tex/<TARGET_PATH>/`
+- `collections/<collection_id>/dist/<TARGET_ARTIFACT>`
 
 ## 必须遵守的结构
 
 - `main.tex`
 - `paper1.tex`
 - 必要时 `paper2.tex`、`paper3.tex`
+- `metainfo.yaml`
+- `questions.jsonl`
 - `RISKS.md`
 
 - `main.tex` 只允许包含导言区、目录和 `\input`
@@ -39,8 +41,7 @@
 
 ## 最终检查
 
-- `work/<TARGET_PATH>/main.tex` 存在
-- `work/<TARGET_PATH>/paper1.tex` 存在
-- `work/<TARGET_PATH>/RISKS.md` 存在
-- `dist/<TARGET_ARTIFACT>` 已生成
-
+- `collections/<collection_id>/tex/<TARGET_PATH>/main.tex` 存在
+- `collections/<collection_id>/tex/<TARGET_PATH>/paper1.tex` 存在
+- `collections/<collection_id>/tex/<TARGET_PATH>/RISKS.md` 存在
+- `collections/<collection_id>/dist/<TARGET_ARTIFACT>` 已生成
