@@ -8,7 +8,7 @@
 
 - `docs/SYSTEM_SPEC.md`
 - `collections/gaokao_math_10y/tex/2025/`
-- `scripts/build_subcollection.sh`
+- `collections/gaokao_math_10y/scripts/build_subcollection.sh`
 - `collections/<collection_id>/prompts/`
 
 你只能修改以下路径：

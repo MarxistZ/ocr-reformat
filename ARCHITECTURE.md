@@ -79,11 +79,6 @@ schemas/
   subcollection.meta.schema.json
   question.schema.json
 
-scripts/
-  split_collection.py
-  build_subcollection.sh
-  index_questions.py
-
 skills/
   ocr-latex-reformat/
   image-pdf-target-extract/
@@ -425,22 +420,24 @@ collections/gaokao_math_10y/prompts/
 
 当前：
 
-- `scripts/split_year_exams.py`
-- `scripts/build_subcollection.sh`
-- `scripts/launch_year_agents.sh`
-- `scripts/stop_year_agents.sh`
+- `collections/gaokao_math_10y/scripts/split_year_exams.py`
+- `collections/gaokao_math_10y/scripts/build_subcollection.sh`
+- `collections/gaokao_math_10y/scripts/launch_year_agents.sh`
+- `collections/gaokao_math_10y/scripts/stop_year_agents.sh`
 
 目标：
 
-- `scripts/split_collection.py`
-- `scripts/build_subcollection.sh`
-- `scripts/launch_collection_agents.sh`
-- `scripts/stop_collection_agents.sh`
+- `collections/<collection_id>/scripts/split_collection.py`
+- `collections/<collection_id>/scripts/build_subcollection.sh`
+- `collections/<collection_id>/scripts/launch_collection_agents.sh`
+- `collections/<collection_id>/scripts/stop_collection_agents.sh`
+- `collections/<collection_id>/scripts/index_questions.py`
 
 说明：
 
-- 先保留旧脚本，再逐步收敛命名
-- 脚本内部参数应从“year”泛化到“collection + subcollection”
+- 这些脚本是 collection 专属脚本，不应放在仓库顶层
+- 只有真正跨 collection 复用的逻辑，才应提升为顶层公共模块
+- 当前这批脚本已经绑定了具体 collection 路径，因此应保留在 `collections/<collection_id>/scripts/`
 
 ### 5.7 图像型抽取
 

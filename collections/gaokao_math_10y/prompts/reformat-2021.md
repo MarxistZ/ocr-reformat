@@ -12,7 +12,7 @@
 - `collections/gaokao_math_10y/tex/2021/`
 - `collections/gaokao_math_10y/sources/assets/images/`
 - `third_party/exam-zh/`
-- `scripts/build_subcollection.sh`
+- `collections/gaokao_math_10y/scripts/build_subcollection.sh`
 
 你只能修改以下路径：
 
@@ -60,7 +60,7 @@
 最后运行：
 
 ```bash
-scripts/build_subcollection.sh 2021
+collections/gaokao_math_10y/scripts/build_subcollection.sh 2021
 ```
 
 ## 交付要求

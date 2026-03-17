@@ -43,22 +43,20 @@ Produce auditable per-unit raw files first.
 
 Examples:
 
-- `collections/gaokao_math_10y/sources/ocr/subcollections/2024.tex`
-- `collections/<collection_id>/sources/ocr/subcollections/chapter-03.md`
+- `sources/yearly-raw/2024.tex`
+- `sources/chapters/chapter-03.md`
 
 Do not write cleaned output back into the raw source directory.
 
 ### 4. Structure build
 
-For each output unit, create a stable source directory:
+For each output unit, create a stable work directory:
 
 ```text
-collections/<collection>/tex/<unit>/
+work/<collection>/<unit>/
   main.tex
   paper1.tex
   paper2.tex
-  metainfo.yaml
-  questions.jsonl
   RISKS.md
 ```
 
@@ -104,7 +102,8 @@ When adapting this workflow to another educational OCR project, only replace:
 
 Keep unchanged:
 
-- raw/tex separation
+- raw/work separation
 - main-vs-paper separation
 - risk handoff file
 - one-pass final build
+

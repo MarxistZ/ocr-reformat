@@ -10,7 +10,7 @@
   solution/show-solution = hide
 }
 
-\graphicspath{{../../sources/assets/images/}}
+\graphicspath{{../../../assets/images/}}
 \title{<TITLE>}
 \subject{<SUBJECT>}
 
@@ -30,3 +30,4 @@
 \input{paper2.tex}
 
 \end{document}
+

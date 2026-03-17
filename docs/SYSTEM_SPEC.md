@@ -96,14 +96,13 @@ collection 专属 prompt。
 统一脚本：
 
 ```bash
-scripts/build_subcollection.sh <subcollection> [collection_id]
+collections/gaokao_math_10y/scripts/build_subcollection.sh <subcollection> [collection_id]
 ```
 
 例如：
 
 ```bash
-scripts/build_subcollection.sh 2024
+collections/gaokao_math_10y/scripts/build_subcollection.sh 2024
 ```
 
 默认 collection 为 `gaokao_math_10y`。
-
