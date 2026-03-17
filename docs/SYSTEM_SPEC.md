@@ -77,7 +77,7 @@
 
 ### 2. `tex` 是正式维护层
 
-仓库不再使用泛化的 `work/` 命名，而是使用 `tex/` 表达正式可维护的 LaTeX 源码层。
+仓库使用 `tex/` 表达正式可维护的 LaTeX 源码层。
 
 ### 3. `main.tex` 只做装配
 
@@ -109,29 +109,25 @@ collections/
     collection.meta.yaml
     sources/
       original/
+        source.pdf
       ocr/
-        master.tex
+        source.tex
         subcollections/
       assets/
         images/
       manifests/
     prompts/
-      reformat-2016.md
-      ...
-      reformat-2024.md
+      reformat-*.md
       review.md
     scripts/
-      split_collection.py
-      build_subcollection.sh
-      launch_collection_agents.sh
-      stop_collection_agents.sh
-      index_questions.py
+      *.py
+      *.sh
     tex/
       <subcollection_id>/
       ...
     dist/
+      *.pdf
     logs/
-      agents/
 ```
 
 ## 文件职责
@@ -171,7 +167,7 @@ collections/
 
 collection 专属 prompt。
 
-- `reformat-<subcollection>.md`
+- `reformat-<function>.md`
 - `review.md`
 
 ### `scripts/`
@@ -195,20 +191,6 @@ collection 专属脚本层。
 - 图片资源相对路径：
   - 从 `tex/<subcollection_id>/main.tex` 出发统一使用 `../../sources/assets/images/`
 
-## 构建约定
-
-统一脚本：
-
-```bash
-collections/<collection_id>/scripts/build_subcollection.sh <subcollection> [collection_id]
-```
-
-对当前 collection，例如：
-
-```bash
-collections/gaokao_math_10y/scripts/build_subcollection.sh 2024
-```
-
 ## `tex/<subcollection>/` 必备文件
 
 每个子单元目录必须具备：
@@ -228,11 +210,19 @@ tex/<subcollection_id>/
 
 1. 扫描 / OCR
 2. 将 OCR 结果整理进 `sources/`
-3. 在 `tex/` 中重排为结构化 LaTeX
-4. 构建生成 `dist/` PDF
-5. 从 `paper*.tex` 抽取题目基础记录
-6. 将题目同步进数据库
-7. 通过前端对题目进行人工标注
+3. 将 OCR 内容整理为 LaTeX 或其他可结构化文本
+4. 通过 LLM 重排到 `tex/`，并在重排过程中写入便于后续抽取的结构化信息
+5. 进行人工审阅（交互式），修正明显结构问题和 OCR 问题
+6. 提取元信息，并按 collection 自己的处理流生成交付物，例如 PDF
+7. 从 `paper*.tex` 抽取题目基础记录
+8. 将题目同步进数据库
+9. 通过前端对题目进行人工标注
+
+说明：
+
+- 第 6 步的实现方式是 collection-specific 的
+- 不同类型资料可以有不同的编译、导出、构建或整理流程
+- 系统规范只要求“能从结构化 `tex` / 文本进入可交付产物与可抽取元信息阶段”，不规定统一命令或统一脚本接口
 
 ## 当前不做的事情
 
